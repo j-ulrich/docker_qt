@@ -30,7 +30,7 @@ sonar_scanner_home=`dirname "$script_path"`/..
 # make it fully qualified
 sonar_scanner_home=`cd "$sonar_scanner_home" && pwd -P`
 
-jar_file=$sonar_scanner_home/lib/sonar-scanner-cli-7.1.0.4889.jar
+jar_file=$sonar_scanner_home/lib/sonar-scanner-cli-8.5.0.16571.jar
 
 # check that sonar_scanner_home has been correctly set
 if [ ! -f "$jar_file" ] ; then
@@ -41,11 +41,12 @@ fi
 
 use_embedded_jre=false
 if [ "$use_embedded_jre" = true ]; then
-  export JAVA_HOME="$sonar_scanner_home/jre"
-fi
-
-if [ -n "$JAVA_HOME" ]
-then
+  java_cmd="$sonar_scanner_home/jre/bin/java"
+  if [ ! -x "$java_cmd" ]; then
+    echo "ERROR: Embedded JRE not found at '$sonar_scanner_home/jre'. The distribution may be corrupted."
+    exit 1
+  fi
+elif [ -n "$JAVA_HOME" ]; then
   java_cmd="$JAVA_HOME/bin/java"
 else
   java_cmd="`\\unset -f command; \\command -v java`"
@@ -65,6 +66,7 @@ project_home=`pwd`
 
 exec "$java_cmd" \
   -Djava.awt.headless=true \
+  -Djdk.http.auth.tunneling.disabledSchemes= \
   $SONAR_SCANNER_OPTS \
   $SONAR_SCANNER_DEBUG_OPTS \
   -classpath  "$jar_file" \
