@@ -62,6 +62,18 @@
             <anchor>Error-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>ClientError</name>
+            <anchorfile>qabstractoauth.html</anchorfile>
+            <anchor>Error-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>ExpiredError</name>
+            <anchorfile>qabstractoauth.html</anchorfile>
+            <anchor>Error-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="enumeration">
             <name>Stage</name>
             <anchorfile>qabstractoauth.html</anchorfile>
@@ -408,6 +420,29 @@
         <name>QAbstractOAuth2</name>
         <filename>qabstractoauth2.html</filename>
         <base>QAbstractOAuth</base>
+        <member kind="enumeration">
+            <name>NonceMode</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>NonceMode-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Automatic</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>NonceMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Enabled</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>NonceMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Disabled</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>NonceMode-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QAbstractOAuth2</name>
@@ -494,10 +529,31 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>accessTokenAboutToExpire</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>accessTokenAboutToExpire</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>authorizationCallbackReceived</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>authorizationCallbackReceived</anchor>
             <arglist>(const QVariantMap &amp;data)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>autoRefreshChanged</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>autoRefresh-prop</anchor>
+            <arglist>(bool enable)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>clearNetworkRequestModifier</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>clearNetworkRequestModifier</anchor>
+            <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -520,12 +576,47 @@
             <anchor>expiration-prop</anchor>
             <arglist>(const QDateTime &amp;expiration)</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>grantedScopeTokensChanged</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>grantedScopeTokens-prop</anchor>
+            <arglist>(const QSet&lt;QByteArray&gt; &amp;tokens)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>idTokenChanged</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>idToken-prop</anchor>
+            <arglist>(const QString &amp;idToken)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>nonceChanged</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>nonce-prop</anchor>
+            <arglist>(const QString &amp;nonce)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>nonceModeChanged</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>nonceMode-prop</anchor>
+            <arglist>(QAbstractOAuth2::NonceMode mode)</arglist>
+        </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
             <type>virtual void</type>
             <name>prepareRequest</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>prepareRequest</anchor>
             <arglist>(QNetworkRequest *request, const QByteArray &amp;verb, const QByteArray &amp;body) override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>refreshLeadTimeChanged</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>refreshLeadTime-prop</anchor>
+            <arglist>(std::chrono::seconds leadTime)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -536,10 +627,45 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>refreshTokens</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>refreshTokens</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="protected" virtualness="non" static="no">
+            <type>void</type>
+            <name>refreshTokensImplementation</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>refreshTokensImplementation</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>requestedScopeTokensChanged</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>requestedScopeTokens-prop</anchor>
+            <arglist>(const QSet&lt;QByteArray&gt; &amp;tokens)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>scopeChanged</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>scope-prop</anchor>
             <arglist>(const QString &amp;scope)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>serverReportedErrorOccurred</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>serverReportedErrorOccurred</anchor>
+            <arglist>(const QString &amp;error, const QString &amp;errorDescription, const QUrl &amp;uri)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setAutoRefresh</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>autoRefresh-prop</anchor>
+            <arglist>(bool enable)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -550,10 +676,45 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setNetworkRequestModifier</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>setNetworkRequestModifier</anchor>
+            <arglist>(const QAbstractOAuth2::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setNonce</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>nonce-prop</anchor>
+            <arglist>(const QString &amp;nonce)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setNonceMode</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>nonceMode-prop</anchor>
+            <arglist>(QAbstractOAuth2::NonceMode mode)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setRefreshLeadTime</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>refreshLeadTime-prop</anchor>
+            <arglist>(std::chrono::seconds leadTime)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setRefreshToken</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>setRefreshToken</anchor>
             <arglist>(const QString &amp;refreshToken)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setRequestedScopeTokens</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>requestedScopeTokens-prop</anchor>
+            <arglist>(const QSet&lt;QByteArray&gt; &amp;tokens)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -578,6 +739,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setTokenUrl</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>tokenUrl-prop</anchor>
+            <arglist>(const QUrl &amp;tokenUrl)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setUserAgent</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>userAgent-prop</anchor>
@@ -599,6 +767,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>tokenUrlChanged</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>tokenUrl-prop</anchor>
+            <arglist>(const QUrl &amp;tokenUrl)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>userAgentChanged</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>userAgent-prop</anchor>
@@ -612,10 +787,31 @@
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QAbstractOAuth2::NonceMode</type>
+            <name>nonceMode</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>nonceMode-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDateTime</type>
             <name>expirationAt</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>expiration-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QSet&lt;QByteArray&gt;</type>
+            <name>grantedScopeTokens</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>grantedScopeTokens-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QSet&lt;QByteArray&gt;</type>
+            <name>requestedScopeTokens</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>requestedScopeTokens-prop</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -630,6 +826,20 @@
             <name>clientIdentifierSharedKey</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>clientIdentifierSharedKey-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>idToken</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>idToken-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>nonce</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>nonce-prop</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -667,6 +877,33 @@
             <anchor>userAgent-prop</anchor>
             <arglist>() const const</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QUrl</type>
+            <name>tokenUrl</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>tokenUrl-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>autoRefresh</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>autoRefresh-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::chrono::seconds</type>
+            <name>refreshLeadTime</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>refreshLeadTime-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="property" type="bool">
+            <name>autoRefresh</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>autoRefresh-prop</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="property" type="QString">
             <name>clientIdentifierSharedKey</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
@@ -679,6 +916,42 @@
             <anchor>expiration-prop</anchor>
             <arglist></arglist>
         </member>
+        <member kind="property" type="QSet&lt;QByteArray&gt;">
+            <name>grantedScopeTokens</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>grantedScopeTokens-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>idToken</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>idToken-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>nonce</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>nonce-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="NonceMode">
+            <name>nonceMode</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>nonceMode-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="std::chrono::seconds">
+            <name>refreshLeadTime</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>refreshLeadTime-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QSet&lt;QByteArray&gt;">
+            <name>requestedScopeTokens</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>requestedScopeTokens-prop</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="property" type="QString">
             <name>scope</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
@@ -689,6 +962,12 @@
             <name>state</name>
             <anchorfile>qabstractoauth2.html</anchorfile>
             <anchor>state-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QUrl">
+            <name>tokenUrl</name>
+            <anchorfile>qabstractoauth2.html</anchorfile>
+            <anchor>tokenUrl-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="QString">
@@ -1344,7 +1623,7 @@
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>accessTokenUrlChanged</name>
-            <anchorfile>qoauth2authorizationcodeflow.html</anchorfile>
+            <anchorfile>qoauth2authorizationcodeflow-obsolete.html</anchorfile>
             <anchor>accessTokenUrl-prop</anchor>
             <arglist>(const QUrl &amp;accessTokenUrl)</arglist>
         </member>
@@ -1360,6 +1639,13 @@
             <name>refreshAccessToken</name>
             <anchorfile>qoauth2authorizationcodeflow.html</anchorfile>
             <anchor>refreshAccessToken</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="protected" virtualness="non" static="no">
+            <type>void</type>
+            <name>refreshTokensImplementation</name>
+            <anchorfile>qoauth2authorizationcodeflow.html</anchorfile>
+            <anchor>refreshTokensImplementation</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="protected" virtualness="non" static="no">
@@ -1413,8 +1699,176 @@
         </member>
         <member kind="property" type="QUrl">
             <name>accessTokenUrl</name>
-            <anchorfile>qoauth2authorizationcodeflow.html</anchorfile>
+            <anchorfile>qoauth2authorizationcodeflow-obsolete.html</anchorfile>
             <anchor>accessTokenUrl-prop</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QOAuth2DeviceAuthorizationFlow</name>
+        <filename>qoauth2deviceauthorizationflow.html</filename>
+        <base>QAbstractOAuth2</base>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QOAuth2DeviceAuthorizationFlow</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>QOAuth2DeviceAuthorizationFlow</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QOAuth2DeviceAuthorizationFlow</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>QOAuth2DeviceAuthorizationFlow-2</anchor>
+            <arglist>(QNetworkAccessManager *manager, QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QOAuth2DeviceAuthorizationFlow</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>QOAuth2DeviceAuthorizationFlow-1</anchor>
+            <arglist>(QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>startTokenPolling</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>startTokenPolling</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>authorizeWithUserCode</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>authorizeWithUserCode</anchor>
+            <arglist>(const QUrl &amp;verificationUrl, const QString &amp;userCode, const QUrl &amp;completeVerificationUrl)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>completeVerificationUrlChanged</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>completeVerificationUrl-prop</anchor>
+            <arglist>(const QUrl &amp;completeVerificationUrl)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual void</type>
+            <name>grant</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>grant</anchor>
+            <arglist>() override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>pollingChanged</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>polling-prop</anchor>
+            <arglist>(bool polling)</arglist>
+        </member>
+        <member kind="function" protection="protected" virtualness="non" static="no">
+            <type>void</type>
+            <name>refreshTokensImplementation</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>refreshTokensImplementation</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>stopTokenPolling</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>stopTokenPolling</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>userCodeChanged</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>userCode-prop</anchor>
+            <arglist>(const QString &amp;userCode)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>userCodeExpirationAtChanged</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>userCodeExpirationAt-prop</anchor>
+            <arglist>(const QDateTime &amp;expiration)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>verificationUrlChanged</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>verificationUrl-prop</anchor>
+            <arglist>(const QUrl &amp;verificationUrl)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual </type>
+            <name>~QOAuth2DeviceAuthorizationFlow</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>dtor.QOAuth2DeviceAuthorizationFlow</anchor>
+            <arglist>() override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDateTime</type>
+            <name>userCodeExpirationAt</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>userCodeExpirationAt-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>userCode</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>userCode-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QUrl</type>
+            <name>completeVerificationUrl</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>completeVerificationUrl-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QUrl</type>
+            <name>verificationUrl</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>verificationUrl-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isPolling</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>polling-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="property" type="QUrl">
+            <name>completeVerificationUrl</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>completeVerificationUrl-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="bool">
+            <name>polling</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>polling-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>userCode</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>userCode-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QDateTime">
+            <name>userCodeExpirationAt</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>userCodeExpirationAt-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QUrl">
+            <name>verificationUrl</name>
+            <anchorfile>qoauth2deviceauthorizationflow.html</anchorfile>
+            <anchor>verificationUrl-prop</anchor>
             <arglist></arglist>
         </member>
     </compound>
@@ -1451,11 +1905,25 @@
             <arglist>(const QHostAddress &amp;address, quint16 port)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>listen</name>
+            <anchorfile>qoauthhttpserverreplyhandler.html</anchorfile>
+            <anchor>listen-1</anchor>
+            <arglist>(const QSslConfiguration &amp;configuration, const QHostAddress &amp;address, quint16 port)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>close</name>
             <anchorfile>qoauthhttpserverreplyhandler.html</anchorfile>
             <anchor>close</anchor>
             <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setCallbackHost</name>
+            <anchorfile>qoauthhttpserverreplyhandler.html</anchorfile>
+            <anchor>setCallbackHost</anchor>
+            <arglist>(const QString &amp;host)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -1477,6 +1945,13 @@
             <anchorfile>qoauthhttpserverreplyhandler.html</anchorfile>
             <anchor>dtor.QOAuthHttpServerReplyHandler</anchor>
             <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>callbackHost</name>
+            <anchorfile>qoauthhttpserverreplyhandler.html</anchorfile>
+            <anchor>callbackHost</anchor>
+            <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QString</type>
@@ -1531,6 +2006,13 @@
             <anchorfile>qoauthurischemereplyhandler.html</anchorfile>
             <anchor>QOAuthUriSchemeReplyHandler-2</anchor>
             <arglist>(const QUrl &amp;redirectUrl, QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>handleAuthorizationRedirect</name>
+            <anchorfile>qoauthurischemereplyhandler.html</anchorfile>
+            <anchor>handleAuthorizationRedirect</anchor>
+            <arglist>(const QUrl &amp;url)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>

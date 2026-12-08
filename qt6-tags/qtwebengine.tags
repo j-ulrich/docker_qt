@@ -1,107 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
-    <compound kind="class">
-        <name>QtWebEngine.AuthenticationDialogRequest</name>
-        <filename>qml-qtwebengine-authenticationdialogrequest.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogAccept</name>
-            <anchorfile>qml-qtwebengine-authenticationdialogrequest.html</anchorfile>
-            <anchor>dialogAccept-method</anchor>
-            <arglist>(string username, string password)</arglist>
+    <compound kind="namespace">
+        <name>QWebEngineGlobalSettings</name>
+        <filename>qwebengineglobalsettings.html</filename>
+        <class>QWebEngineGlobalSettings::DnsMode</class>
+        <member kind="enumeration">
+            <name>SecureDnsMode</name>
+            <anchorfile>qwebengineglobalsettings.html</anchorfile>
+            <anchor>SecureDnsMode-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>SystemOnly</name>
+            <anchorfile>qwebengineglobalsettings.html</anchorfile>
+            <anchor>SecureDnsMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SecureWithFallback</name>
+            <anchorfile>qwebengineglobalsettings.html</anchorfile>
+            <anchor>SecureDnsMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SecureOnly</name>
+            <anchorfile>qwebengineglobalsettings.html</anchorfile>
+            <anchor>SecureDnsMode-enum</anchor>
+            <arglist></arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogReject</name>
-            <anchorfile>qml-qtwebengine-authenticationdialogrequest.html</anchorfile>
-            <anchor>dialogReject-method</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtWebEngine.ColorDialogRequest</name>
-        <filename>qml-qtwebengine-colordialogrequest.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogAccept</name>
-            <anchorfile>qml-qtwebengine-colordialogrequest.html</anchorfile>
-            <anchor>dialogAccept-method</anchor>
-            <arglist>(color color)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogReject</name>
-            <anchorfile>qml-qtwebengine-colordialogrequest.html</anchorfile>
-            <anchor>dialogReject-method</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtWebEngine.ContextMenuRequest</name>
-        <filename>qml-qtwebengine-contextmenurequest.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtWebEngine.FileDialogRequest</name>
-        <filename>qml-qtwebengine-filedialogrequest.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogAccept</name>
-            <anchorfile>qml-qtwebengine-filedialogrequest.html</anchorfile>
-            <anchor>dialogAccept-method</anchor>
-            <arglist>(stringlist files)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogReject</name>
-            <anchorfile>qml-qtwebengine-filedialogrequest.html</anchorfile>
-            <anchor>dialogReject-method</anchor>
-            <arglist>()</arglist>
+            <type>bool</type>
+            <name>setDnsMode</name>
+            <anchorfile>qwebengineglobalsettings.html</anchorfile>
+            <anchor>setDnsMode</anchor>
+            <arglist>(QWebEngineGlobalSettings::DnsMode dnsMode)</arglist>
         </member>
     </compound>
     <compound kind="class">
-        <name>QtWebEngine.FindTextResult</name>
-        <filename>qml-qtwebengine-findtextresult.html</filename>
+        <name>QWebEngineGlobalSettings::DnsMode</name>
+        <filename>qwebengineglobalsettings-dnsmode.html</filename>
     </compound>
-    <compound kind="class">
-        <name>QtWebEngine.FullScreenRequest</name>
-        <filename>qml-qtwebengine-fullscreenrequest.html</filename>
+    <compound kind="namespace">
+        <name>QtWebEngineQuick</name>
+        <filename>qtwebenginequick.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
-            <name>accept</name>
-            <anchorfile>qml-qtwebengine-fullscreenrequest.html</anchorfile>
-            <anchor>accept-method</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>reject</name>
-            <anchorfile>qml-qtwebengine-fullscreenrequest.html</anchorfile>
-            <anchor>reject-method</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtWebEngine.JavaScriptDialogRequest</name>
-        <filename>qml-qtwebengine-javascriptdialogrequest.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogAccept</name>
-            <anchorfile>qml-qtwebengine-javascriptdialogrequest.html</anchorfile>
-            <anchor>dialogAccept-method</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogAccept</name>
-            <anchorfile>qml-qtwebengine-javascriptdialogrequest.html</anchorfile>
-            <anchor>dialogAccept-method</anchor>
-            <arglist>(string text)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>dialogReject</name>
-            <anchorfile>qml-qtwebengine-javascriptdialogrequest.html</anchorfile>
-            <anchor>dialogReject-method</anchor>
+            <name>initialize</name>
+            <anchorfile>qtwebenginequick.html</anchorfile>
+            <anchor>initialize</anchor>
             <arglist>()</arglist>
         </member>
     </compound>
@@ -193,10 +138,24 @@
             <arglist>(QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QQuickWebEngineProfile</name>
+            <anchorfile>qquickwebengineprofile.html</anchorfile>
+            <anchor>QQuickWebEngineProfile-1</anchor>
+            <arglist>(const QString &amp;storageName, QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QWebEngineClientCertificateStore *</type>
             <name>clientCertificateStore</name>
             <anchorfile>qquickwebengineprofile.html</anchorfile>
             <anchor>clientCertificateStore</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineExtensionManager *</type>
+            <name>extensionManager</name>
+            <anchorfile>qquickwebengineprofile.html</anchorfile>
+            <anchor>extensionManager-prop</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1007,6 +966,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setFormFactors</name>
+            <anchorfile>qwebengineclienthints.html</anchorfile>
+            <anchor>formFactors-prop</anchor>
+            <arglist>(const QStringList &amp;)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setFullVersion</name>
             <anchorfile>qwebengineclienthints.html</anchorfile>
             <anchor>fullVersion-prop</anchor>
@@ -1097,6 +1063,13 @@
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QStringList</type>
+            <name>formFactors</name>
+            <anchorfile>qwebengineclienthints.html</anchorfile>
+            <anchor>formFactors-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QVariantMap</type>
             <name>fullVersionList</name>
             <anchorfile>qwebengineclienthints.html</anchorfile>
@@ -1127,6 +1100,12 @@
             <name>bitness</name>
             <anchorfile>qwebengineclienthints.html</anchorfile>
             <anchor>bitness-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QStringList">
+            <name>formFactors</name>
+            <anchorfile>qwebengineclienthints.html</anchorfile>
+            <anchor>formFactors-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="QString">
@@ -2044,6 +2023,194 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>QWebEngineExtensionInfo</name>
+        <filename>qwebengineextensioninfo.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>description</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>description-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>error</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>error-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>id</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>id-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>name</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>name-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>path</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>path-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QUrl</type>
+            <name>actionPopupUrl</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>actionPopupUrl-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isEnabled</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>isEnabled-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isInstalled</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>isInstalled-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isLoaded</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>isLoaded-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="property" type="QUrl">
+            <name>actionPopupUrl</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>actionPopupUrl-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>description</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>description-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>error</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>error-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>id</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>id-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="bool">
+            <name>isEnabled</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>isEnabled-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="bool">
+            <name>isLoaded</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>isLoaded-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>name</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>name-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>path</name>
+            <anchorfile>qwebengineextensioninfo.html</anchorfile>
+            <anchor>path-prop</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QWebEngineExtensionManager</name>
+        <filename>qwebengineextensionmanager.html</filename>
+        <base>QObject</base>
+        <member kind="function" protection="protected" virtualness="virtual" static="no">
+            <type>virtual bool</type>
+            <name>event</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>event</anchor>
+            <arglist>(QEvent *e) override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>installExtension</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>installExtension</anchor>
+            <arglist>(const QString &amp;path)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>loadExtension</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>loadExtension</anchor>
+            <arglist>(const QString &amp;path)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setExtensionEnabled</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>setExtensionEnabled</anchor>
+            <arglist>(const QWebEngineExtensionInfo &amp;extension, bool enabled)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>uninstallExtension</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>uninstallExtension</anchor>
+            <arglist>(const QWebEngineExtensionInfo &amp;extension)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>unloadExtension</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>unloadExtension</anchor>
+            <arglist>(const QWebEngineExtensionInfo &amp;extension)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;QWebEngineExtensionInfo&gt;</type>
+            <name>extensions</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>extensions-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>installPath</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>installPath-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="property" type="QList&lt;QWebEngineExtensionInfo&gt;">
+            <name>extensions</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>extensions-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>installPath</name>
+            <anchorfile>qwebengineextensionmanager.html</anchorfile>
+            <anchor>installPath-prop</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QWebEngineFileSystemAccessRequest</name>
         <filename>qwebenginefilesystemaccessrequest.html</filename>
         <member kind="enumeration">
@@ -2342,45 +2509,6 @@
             <anchor>toggleOn-prop</anchor>
             <arglist></arglist>
         </member>
-    </compound>
-    <compound kind="namespace">
-        <name>QWebEngineGlobalSettings</name>
-        <filename>qwebengineglobalsettings.html</filename>
-        <class>QWebEngineGlobalSettings::DnsMode</class>
-        <member kind="enumeration">
-            <name>SecureDnsMode</name>
-            <anchorfile>qwebengineglobalsettings.html</anchorfile>
-            <anchor>SecureDnsMode-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>SystemOnly</name>
-            <anchorfile>qwebengineglobalsettings.html</anchorfile>
-            <anchor>SecureDnsMode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SecureWithFallback</name>
-            <anchorfile>qwebengineglobalsettings.html</anchorfile>
-            <anchor>SecureDnsMode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SecureOnly</name>
-            <anchorfile>qwebengineglobalsettings.html</anchorfile>
-            <anchor>SecureDnsMode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>setDnsMode</name>
-            <anchorfile>qwebengineglobalsettings.html</anchorfile>
-            <anchor>setDnsMode</anchor>
-            <arglist>(QWebEngineGlobalSettings::DnsMode dnsMode)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QWebEngineGlobalSettings::DnsMode</name>
-        <filename>qwebengineglobalsettings-dnsmode.html</filename>
     </compound>
     <compound kind="class">
         <name>QWebEngineHistory</name>
@@ -2911,6 +3039,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
+            <name>isDownload</name>
+            <anchorfile>qwebengineloadinginfo.html</anchorfile>
+            <anchor>isDownload-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
             <name>isErrorPage</name>
             <anchorfile>qwebengineloadinginfo.html</anchorfile>
             <anchor>isErrorPage-prop</anchor>
@@ -2933,6 +3068,12 @@
             <name>errorString</name>
             <anchorfile>qwebengineloadinginfo.html</anchorfile>
             <anchor>errorString-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="bool">
+            <name>isDownload</name>
+            <anchorfile>qwebengineloadinginfo.html</anchorfile>
+            <anchor>isDownload-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="bool">
@@ -5162,6 +5303,13 @@
             <arglist>(QWebEngineUrlRequestInterceptor *interceptor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;QSslCertificate&gt;</type>
+            <name>additionalTrustedCertificates</name>
+            <anchorfile>qwebengineprofile.html</anchorfile>
+            <anchor>additionalTrustedCertificates</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QList&lt;QWebEnginePermission&gt;</type>
             <name>listAllPermissions</name>
             <anchorfile>qwebengineprofile.html</anchorfile>
@@ -5236,6 +5384,13 @@
             <name>clientHints</name>
             <anchorfile>qwebengineprofile.html</anchorfile>
             <anchor>clientHints</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineExtensionManager *</type>
+            <name>extensionManager</name>
+            <anchorfile>qwebengineprofile.html</anchorfile>
+            <anchor>extensionManager</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -5335,6 +5490,73 @@
             <anchorfile>qwebengineprofile.html</anchorfile>
             <anchor>requestIconForPageURL</anchor>
             <arglist>(const QUrl &amp;url, int desiredSizeInPixel, std::function&lt;void (const QIcon &amp;, const QUrl &amp;, const QUrl &amp;)&gt; iconAvailableCallback) const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QWebEngineProfileBuilder</name>
+        <filename>qwebengineprofilebuilder.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QWebEngineProfile *</type>
+            <name>createOffTheRecordProfile</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>createOffTheRecordProfile</anchor>
+            <arglist>(QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineProfileBuilder &amp;</type>
+            <name>setAdditionalTrustedCertificates</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>setAdditionalTrustedCertificates</anchor>
+            <arglist>(const QList&lt;QSslCertificate&gt; &amp;certificates)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineProfileBuilder &amp;</type>
+            <name>setCachePath</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>setCachePath</anchor>
+            <arglist>(const QString &amp;path)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineProfileBuilder &amp;</type>
+            <name>setHttpCacheMaximumSize</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>setHttpCacheMaximumSize</anchor>
+            <arglist>(int maxSizeInBytes)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineProfileBuilder &amp;</type>
+            <name>setHttpCacheType</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>setHttpCacheType</anchor>
+            <arglist>(QWebEngineProfile::HttpCacheType httpCacheType)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineProfileBuilder &amp;</type>
+            <name>setPersistentCookiesPolicy</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>setPersistentCookiesPolicy</anchor>
+            <arglist>(QWebEngineProfile::PersistentCookiesPolicy persistentCookiePolicy)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineProfileBuilder &amp;</type>
+            <name>setPersistentPermissionsPolicy</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>setPersistentPermissionsPolicy</anchor>
+            <arglist>(QWebEngineProfile::PersistentPermissionsPolicy persistentPermissionPolicy)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineProfileBuilder &amp;</type>
+            <name>setPersistentStoragePath</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>setPersistentStoragePath</anchor>
+            <arglist>(const QString &amp;path)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QWebEngineProfile *</type>
+            <name>createProfile</name>
+            <anchorfile>qwebengineprofilebuilder.html</anchorfile>
+            <anchor>createProfile</anchor>
+            <arglist>(const QString &amp;storageName, QObject *parent) const const</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -6028,6 +6250,30 @@
             <anchor>WebAttribute-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>PrintHeaderAndFooter</name>
+            <anchorfile>qwebenginesettings.html</anchorfile>
+            <anchor>WebAttribute-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>PreferCSSMarginsForPrinting</name>
+            <anchorfile>qwebenginesettings.html</anchorfile>
+            <anchor>WebAttribute-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>TouchEventsApiEnabled</name>
+            <anchorfile>qwebenginesettings.html</anchorfile>
+            <anchor>WebAttribute-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>BackForwardCacheEnabled</name>
+            <anchorfile>qwebenginesettings.html</anchorfile>
+            <anchor>WebAttribute-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>resetAttribute</name>
@@ -6409,6 +6655,13 @@
             <name>resourceType</name>
             <anchorfile>qwebengineurlrequestinfo.html</anchorfile>
             <anchor>resourceType</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isDownload</name>
+            <anchorfile>qwebengineurlrequestinfo.html</anchorfile>
+            <anchor>isDownload</anchor>
             <arglist>() const const</arglist>
         </member>
     </compound>
@@ -7262,34 +7515,6 @@
         </member>
     </compound>
     <compound kind="class">
-        <name>QWebEngineWebAuthPinRequest</name>
-        <filename>qwebenginewebauthpinrequest.html</filename>
-        <member kind="property" type="QWebEngineWebAuthUxRequest::PinEntryError">
-            <name>error</name>
-            <anchorfile>qwebenginewebauthpinrequest.html</anchorfile>
-            <anchor>error-prop</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="property" type="qint32">
-            <name>minPinLength</name>
-            <anchorfile>qwebenginewebauthpinrequest.html</anchorfile>
-            <anchor>minPinLength-prop</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="property" type="QWebEngineWebAuthUxRequest::PinEntryReason">
-            <name>reason</name>
-            <anchorfile>qwebenginewebauthpinrequest.html</anchorfile>
-            <anchor>reason-prop</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="property" type="int">
-            <name>remainingAttempts</name>
-            <anchorfile>qwebenginewebauthpinrequest.html</anchorfile>
-            <anchor>remainingAttempts-prop</anchor>
-            <arglist></arglist>
-        </member>
-    </compound>
-    <compound kind="class">
         <name>QWebEngineWebAuthUxRequest</name>
         <filename>qwebenginewebauthuxrequest.html</filename>
         <base>QObject</base>
@@ -7588,14 +7813,136 @@
             <arglist></arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>QtWebEngineQuick</name>
-        <filename>qtwebenginequick.html</filename>
+    <compound kind="class">
+        <name>QWebEngineWebAuthPinRequest</name>
+        <filename>qwebenginewebauthpinrequest.html</filename>
+        <member kind="property" type="QWebEngineWebAuthUxRequest::PinEntryError">
+            <name>error</name>
+            <anchorfile>qwebenginewebauthpinrequest.html</anchorfile>
+            <anchor>error-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="qint32">
+            <name>minPinLength</name>
+            <anchorfile>qwebenginewebauthpinrequest.html</anchorfile>
+            <anchor>minPinLength-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QWebEngineWebAuthUxRequest::PinEntryReason">
+            <name>reason</name>
+            <anchorfile>qwebenginewebauthpinrequest.html</anchorfile>
+            <anchor>reason-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="int">
+            <name>remainingAttempts</name>
+            <anchorfile>qwebenginewebauthpinrequest.html</anchorfile>
+            <anchor>remainingAttempts-prop</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtWebEngine.AuthenticationDialogRequest</name>
+        <filename>qml-qtwebengine-authenticationdialogrequest.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
-            <name>initialize</name>
-            <anchorfile>qtwebenginequick.html</anchorfile>
-            <anchor>initialize</anchor>
+            <name>dialogAccept</name>
+            <anchorfile>qml-qtwebengine-authenticationdialogrequest.html</anchorfile>
+            <anchor>dialogAccept-method</anchor>
+            <arglist>(string username, string password)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dialogReject</name>
+            <anchorfile>qml-qtwebengine-authenticationdialogrequest.html</anchorfile>
+            <anchor>dialogReject-method</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtWebEngine.ColorDialogRequest</name>
+        <filename>qml-qtwebengine-colordialogrequest.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dialogAccept</name>
+            <anchorfile>qml-qtwebengine-colordialogrequest.html</anchorfile>
+            <anchor>dialogAccept-method</anchor>
+            <arglist>(color color)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dialogReject</name>
+            <anchorfile>qml-qtwebengine-colordialogrequest.html</anchorfile>
+            <anchor>dialogReject-method</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtWebEngine.ContextMenuRequest</name>
+        <filename>qml-qtwebengine-contextmenurequest.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtWebEngine.FileDialogRequest</name>
+        <filename>qml-qtwebengine-filedialogrequest.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dialogAccept</name>
+            <anchorfile>qml-qtwebengine-filedialogrequest.html</anchorfile>
+            <anchor>dialogAccept-method</anchor>
+            <arglist>(stringlist files)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dialogReject</name>
+            <anchorfile>qml-qtwebengine-filedialogrequest.html</anchorfile>
+            <anchor>dialogReject-method</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtWebEngine.FindTextResult</name>
+        <filename>qml-qtwebengine-findtextresult.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtWebEngine.FullScreenRequest</name>
+        <filename>qml-qtwebengine-fullscreenrequest.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>accept</name>
+            <anchorfile>qml-qtwebengine-fullscreenrequest.html</anchorfile>
+            <anchor>accept-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>reject</name>
+            <anchorfile>qml-qtwebengine-fullscreenrequest.html</anchorfile>
+            <anchor>reject-method</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtWebEngine.JavaScriptDialogRequest</name>
+        <filename>qml-qtwebengine-javascriptdialogrequest.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dialogAccept</name>
+            <anchorfile>qml-qtwebengine-javascriptdialogrequest.html</anchorfile>
+            <anchor>dialogAccept-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dialogAccept</name>
+            <anchorfile>qml-qtwebengine-javascriptdialogrequest.html</anchorfile>
+            <anchor>dialogAccept-method</anchor>
+            <arglist>(string text)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>dialogReject</name>
+            <anchorfile>qml-qtwebengine-javascriptdialogrequest.html</anchorfile>
+            <anchor>dialogReject-method</anchor>
             <arglist>()</arglist>
         </member>
     </compound>
@@ -7647,7 +7994,7 @@
         <name>QtWebEngine.WebEngine</name>
         <filename>qml-qtwebengine-webengine.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>WebEngineScript</type>
+            <type>webEngineScript</type>
             <name>script</name>
             <anchorfile>qml-qtwebengine-webengine.html</anchorfile>
             <anchor>script-method</anchor>
@@ -7724,31 +8071,6 @@
             <anchorfile>qml-qtwebengine-webengineclientcertificateselection.html</anchorfile>
             <anchor>selectNone-method</anchor>
             <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtWebEngine.WebEngineDesktopMediaRequest</name>
-        <filename>qml-qtwebengine-webenginedesktopmediarequest.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>cancel</name>
-            <anchorfile>qml-qtwebengine-webenginedesktopmediarequest.html</anchorfile>
-            <anchor>cancel-method</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>selectScreen</name>
-            <anchorfile>qml-qtwebengine-webenginedesktopmediarequest.html</anchorfile>
-            <anchor>selectScreen-method</anchor>
-            <arglist>(QModelIndex index)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>selectWindow</name>
-            <anchorfile>qml-qtwebengine-webenginedesktopmediarequest.html</anchorfile>
-            <anchor>selectWindow-method</anchor>
-            <arglist>(QModelIndex index)</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -7917,8 +8239,8 @@
         </member>
     </compound>
     <compound kind="class">
-        <name>QtWebEngine.WebEngineScript</name>
-        <filename>qml-qtwebengine-webenginescript.html</filename>
+        <name>QtWebEngine.WebEngineProfilePrototype</name>
+        <filename>qml-qtwebengine-webengineprofileprototype.html</filename>
     </compound>
     <compound kind="class">
         <name>QtWebEngine.WebEngineScriptCollection</name>
@@ -7928,17 +8250,17 @@
             <name>contains</name>
             <anchorfile>qml-qtwebengine-webenginescriptcollection.html</anchorfile>
             <anchor>contains-method</anchor>
-            <arglist>(WebEngineScript script)</arglist>
+            <arglist>(webEngineScript script)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>remove</name>
             <anchorfile>qml-qtwebengine-webenginescriptcollection.html</anchorfile>
             <anchor>remove-method</anchor>
-            <arglist>(WebEngineScript script)</arglist>
+            <arglist>(webEngineScript script)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>list&lt;WebEngineScript&gt;</type>
+            <type>list&lt;webEngineScript&gt;</type>
             <name>find</name>
             <anchorfile>qml-qtwebengine-webenginescriptcollection.html</anchorfile>
             <anchor>find-method</anchor>
@@ -7956,14 +8278,14 @@
             <name>insert</name>
             <anchorfile>qml-qtwebengine-webenginescriptcollection.html</anchorfile>
             <anchor>insert-method</anchor>
-            <arglist>(WebEngineScript script)</arglist>
+            <arglist>(list&lt;webEngineScript&gt; list)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>insert</name>
             <anchorfile>qml-qtwebengine-webenginescriptcollection.html</anchorfile>
             <anchor>insert-method</anchor>
-            <arglist>(list&lt;WebEngineScript&gt; list)</arglist>
+            <arglist>(webEngineScript script)</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -8034,7 +8356,7 @@
             <name>desktopMediaRequested</name>
             <anchorfile>qml-qtwebengine-webengineview.html</anchorfile>
             <anchor>desktopMediaRequested-signal</anchor>
-            <arglist>(WebEngineDesktopMediaRequest request)</arglist>
+            <arglist>(webEngineDesktopMediaRequest request)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
@@ -8195,14 +8517,14 @@
             <name>touchSelectionMenuRequested</name>
             <anchorfile>qml-qtwebengine-webengineview.html</anchorfile>
             <anchor>touchSelectionMenuRequested-signal</anchor>
-            <arglist>(TouchSelectionMenuRequest *request)</arglist>
+            <arglist>(TouchSelectionMenuRequest request)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>acceptAsNewWindow</name>
             <anchorfile>qml-qtwebengine-webengineview.html</anchorfile>
             <anchor>acceptAsNewWindow-method</anchor>
-            <arglist>(QWebEngineNewWindowRequest *request)</arglist>
+            <arglist>(WebEngineNewWindowRequest request)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -8300,7 +8622,7 @@
             <name>replaceMisspelledWord</name>
             <anchorfile>qml-qtwebengine-webengineview.html</anchorfile>
             <anchor>replaceMisspelledWord-method</anchor>
-            <arglist>(const QString &amp;replacement)</arglist>
+            <arglist>(const string replacement)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -8321,7 +8643,7 @@
             <name>save</name>
             <anchorfile>qml-qtwebengine-webengineview.html</anchorfile>
             <anchor>save-method</anchor>
-            <arglist>(const QString &amp;filePath, QWebEngineDownloadRequest::SavePageFormat format)</arglist>
+            <arglist>(string filePath, WebEngineDownloadRequest.SavePageFormat format)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -8356,7 +8678,7 @@
             <name>webAuthUxRequested</name>
             <anchorfile>qml-qtwebengine-webengineview.html</anchorfile>
             <anchor>webAuthUxRequested-signal</anchor>
-            <arglist>(QWebEngineWebAuthUxRequest *request)</arglist>
+            <arglist>(WebEngineWebAuthUxRequest request)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>webEngineFrame</type>

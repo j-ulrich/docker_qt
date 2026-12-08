@@ -1,274 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
-    <compound kind="class">
-        <name>QAbstractProtobufSerializer</name>
-        <filename>qabstractprotobufserializer.html</filename>
-        <member kind="enumeration">
-            <name>DeserializationError</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>DeserializationError-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>NoError</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>DeserializationError-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>InvalidHeaderError</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>DeserializationError-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>NoDeserializerError</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>DeserializationError-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnexpectedEndOfStreamError</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>DeserializationError-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>Q_DECLARE_PROTOBUF_SERIALIZERS</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>Q_DECLARE_PROTOBUF_SERIALIZERS</anchor>
-            <arglist>(Type)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>Q_PROTOBUF_OBJECT</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>Q_PROTOBUF_OBJECT</anchor>
-            <arglist>Q_PROTOBUF_OBJECT</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="virtual" static="no">
-            <type>virtual </type>
-            <name>~QAbstractProtobufSerializer</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>dtor.QAbstractProtobufSerializer</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>serialize</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>serialize</anchor>
-            <arglist>(const QProtobufMessage *message) const const</arglist>
-        </member>
-        <member kind="function" protection="protected" virtualness="pure" static="no">
-            <type>virtual QByteArray</type>
-            <name>serializeMessage</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>serializeMessage</anchor>
-            <arglist>(const QProtobufMessage *message, const QtProtobufPrivate::QProtobufPropertyOrdering &amp;ordering) const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>deserialize</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>deserialize</anchor>
-            <arglist>(T *object, QByteArrayView data) const const</arglist>
-        </member>
-        <member kind="function" protection="protected" virtualness="pure" static="no">
-            <type>virtual bool</type>
-            <name>deserializeMessage</name>
-            <anchorfile>qabstractprotobufserializer.html</anchorfile>
-            <anchor>deserializeMessage</anchor>
-            <arglist>(QProtobufMessage *message, const QtProtobufPrivate::QProtobufPropertyOrdering &amp;ordering, QByteArrayView data) const const = 0</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QProtobufMessage</name>
-        <filename>qprotobufmessage.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QProtobufMessagePointer</type>
-            <name>constructByName</name>
-            <anchorfile>qprotobufmessage.html</anchorfile>
-            <anchor>constructByName</anchor>
-            <arglist>(const QString &amp;messageType)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>setProperty</name>
-            <anchorfile>qprotobufmessage.html</anchorfile>
-            <anchor>setProperty-1</anchor>
-            <arglist>(QAnyStringView propertyName, QVariant &amp;&amp;value)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>setProperty</name>
-            <anchorfile>qprotobufmessage.html</anchorfile>
-            <anchor>setProperty</anchor>
-            <arglist>(QAnyStringView propertyName, const QVariant &amp;value)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QVariant</type>
-            <name>property</name>
-            <anchorfile>qprotobufmessage.html</anchorfile>
-            <anchor>property</anchor>
-            <arglist>(QAnyStringView propertyName) const const</arglist>
-        </member>
-        <member kind="typedef" type="">
-            <name>QProtobufMessagePointer</name>
-            <anchorfile>qprotobufmessage.html</anchorfile>
-            <anchor>QProtobufMessagePointer-typedef</anchor>
-            <arglist></arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QProtobufMessageDeleter</name>
-        <filename>qprotobufmessagedeleter.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>operator()</name>
-            <anchorfile>qprotobufmessagedeleter.html</anchorfile>
-            <anchor>operator-28-29</anchor>
-            <arglist>()(QProtobufMessage *ptr)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QProtobufSerializer</name>
-        <filename>qprotobufserializer.html</filename>
-        <base>QAbstractProtobufSerializer</base>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QProtobufSerializer</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>QProtobufSerializer-2</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>qRegisterProtobufEnumType</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>qRegisterProtobufEnumType</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>qRegisterProtobufMapType</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>qRegisterProtobufMapType</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>qRegisterProtobufType</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>qRegisterProtobufType</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="virtual" static="no">
-            <type>virtual </type>
-            <name>~QProtobufSerializer</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>dtor.QProtobufSerializer</anchor>
-            <arglist>() override</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>serializeEnum</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>serializeEnum</anchor>
-            <arglist>(QtProtobuf::int64 value, const QtProtobufPrivate::QProtobufPropertyOrderingInfo &amp;fieldInfo) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>serializeEnumList</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>serializeEnumList</anchor>
-            <arglist>(const QList&lt;QtProtobuf::int64&gt; &amp;value, const QtProtobufPrivate::QProtobufPropertyOrderingInfo &amp;fieldInfo) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>serializeListObject</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>serializeListObject</anchor>
-            <arglist>(const QProtobufMessage *message, const QtProtobufPrivate::QProtobufPropertyOrdering &amp;ordering, const QtProtobufPrivate::QProtobufPropertyOrderingInfo &amp;fieldInfo) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>serializeMapPair</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>serializeMapPair</anchor>
-            <arglist>(const QVariant &amp;key, const QVariant &amp;value, const QtProtobufPrivate::QProtobufPropertyOrderingInfo &amp;fieldInfo) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="virtual" static="no">
-            <type>virtual QByteArray</type>
-            <name>serializeMessage</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>serializeMessage</anchor>
-            <arglist>(const QProtobufMessage *message, const QtProtobufPrivate::QProtobufPropertyOrdering &amp;ordering) const const override</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>serializeObject</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>serializeObject</anchor>
-            <arglist>(const QProtobufMessage *message, const QtProtobufPrivate::QProtobufPropertyOrdering &amp;ordering, const QtProtobufPrivate::QProtobufPropertyOrderingInfo &amp;fieldInfo) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="virtual" static="no">
-            <type>virtual QProtobufSerializer::DeserializationError</type>
-            <name>deserializationError</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>deserializationError</anchor>
-            <arglist>() const const override</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="virtual" static="no">
-            <type>virtual QString</type>
-            <name>deserializationErrorString</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>deserializationErrorString</anchor>
-            <arglist>() const const override</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>deserializeEnum</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>deserializeEnum</anchor>
-            <arglist>(QtProtobuf::int64 &amp;value, QtProtobufPrivate::QProtobufSelfcheckIterator &amp;it) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>deserializeEnumList</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>deserializeEnumList</anchor>
-            <arglist>(QList&lt;QtProtobuf::int64&gt; &amp;value, QtProtobufPrivate::QProtobufSelfcheckIterator &amp;it) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>deserializeListObject</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>deserializeListObject</anchor>
-            <arglist>(QProtobufMessage *message, const QtProtobufPrivate::QProtobufPropertyOrdering &amp;ordering, QtProtobufPrivate::QProtobufSelfcheckIterator &amp;it) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>deserializeMapPair</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>deserializeMapPair</anchor>
-            <arglist>(QVariant &amp;key, QVariant &amp;value, QtProtobufPrivate::QProtobufSelfcheckIterator &amp;it) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="virtual" static="no">
-            <type>virtual bool</type>
-            <name>deserializeMessage</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>deserializeMessage</anchor>
-            <arglist>(QProtobufMessage *message, const QtProtobufPrivate::QProtobufPropertyOrdering &amp;ordering, QByteArrayView data) const const override</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>deserializeObject</name>
-            <anchorfile>qprotobufserializer.html</anchorfile>
-            <anchor>deserializeObject</anchor>
-            <arglist>(QProtobufMessage *message, const QtProtobufPrivate::QProtobufPropertyOrdering &amp;ordering, QtProtobufPrivate::QProtobufSelfcheckIterator &amp;it) const const</arglist>
-        </member>
-    </compound>
     <compound kind="namespace">
         <name>QtProtobuf</name>
         <filename>qtprotobuf.html</filename>
@@ -321,31 +52,24 @@
             <arglist></arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>repeatedValueCompare</name>
-            <anchorfile>qtprotobuf.html</anchorfile>
-            <anchor>repeatedValueCompare-1</anchor>
-            <arglist>(const QHash&lt;K, V&gt; &amp;a, const QHash&lt;K, V&gt; &amp;b)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>repeatedValueCompare</name>
-            <anchorfile>qtprotobuf.html</anchorfile>
-            <anchor>repeatedValueCompare</anchor>
-            <arglist>(const QList&lt;T&gt; &amp;a, const QList&lt;T&gt; &amp;b)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
-            <name>qRegisterProtobufQtCoreTypes</name>
+            <name>qRegisterProtobufEnumType</name>
             <anchorfile>qtprotobuf.html</anchorfile>
-            <anchor>qRegisterProtobufQtCoreTypes</anchor>
+            <anchor>qRegisterProtobufEnumType</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
-            <name>qRegisterProtobufQtGuiTypes</name>
+            <name>qRegisterProtobufMapType</name>
             <anchorfile>qtprotobuf.html</anchorfile>
-            <anchor>qRegisterProtobufQtGuiTypes</anchor>
+            <anchor>qRegisterProtobufMapType</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>qRegisterProtobufType</name>
+            <anchorfile>qtprotobuf.html</anchorfile>
+            <anchor>qRegisterProtobufType</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -353,6 +77,20 @@
             <name>qRegisterProtobufTypes</name>
             <anchorfile>qtprotobuf.html</anchorfile>
             <anchor>qRegisterProtobufTypes</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>registerProtobufQtCoreTypes</name>
+            <anchorfile>qtprotobuf.html</anchorfile>
+            <anchor>registerProtobufQtCoreTypes</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>registerProtobufQtGuiTypes</name>
+            <anchorfile>qtprotobuf.html</anchorfile>
+            <anchor>registerProtobufQtGuiTypes</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="typedef" type="">
@@ -524,7 +262,7 @@
             <name>fromMessage</name>
             <anchorfile>qtprotobuf-any.html</anchorfile>
             <anchor>fromMessage</anchor>
-            <arglist>(const T &amp;message, QAnyStringView typeUrlPrefix)</arglist>
+            <arglist>(QAbstractProtobufSerializer *serializer, const T &amp;message, QAnyStringView typeUrlPrefix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
@@ -577,10 +315,294 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>std::optional&lt;T&gt;</type>
-            <name>as</name>
+            <name>unpack</name>
             <anchorfile>qtprotobuf-any.html</anchorfile>
-            <anchor>as</anchor>
+            <anchor>unpack</anchor>
+            <arglist>(QAbstractProtobufSerializer *serializer) const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QAbstractProtobufSerializer</name>
+        <filename>qabstractprotobufserializer.html</filename>
+        <member kind="enumeration">
+            <name>Error</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>Error-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>None</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>Error-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>InvalidHeader</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>Error-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnknownType</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>Error-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnexpectedEndOfStream</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>Error-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>InvalidFormat</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>Error-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>Q_PROTOBUF_OBJECT</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>Q_PROTOBUF_OBJECT</anchor>
+            <arglist>Q_PROTOBUF_OBJECT</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual </type>
+            <name>~QAbstractProtobufSerializer</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>dtor.QAbstractProtobufSerializer</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QAbstractProtobufSerializer::Error</type>
+            <name>lastError</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>lastError</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QByteArray</type>
+            <name>serialize</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>serialize</anchor>
+            <arglist>(const QProtobufMessage *message) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QString</type>
+            <name>lastErrorString</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>lastErrorString</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>deserialize</name>
+            <anchorfile>qabstractprotobufserializer.html</anchorfile>
+            <anchor>deserialize</anchor>
+            <arglist>(QProtobufMessage *message, QByteArrayView data) const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QProtobufJsonSerializer</name>
+        <filename>qprotobufjsonserializer.html</filename>
+        <base>QAbstractProtobufSerializer</base>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual QAbstractProtobufSerializer::Error</type>
+            <name>lastError</name>
+            <anchorfile>qprotobufjsonserializer.html</anchorfile>
+            <anchor>lastError</anchor>
+            <arglist>() const const override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual QString</type>
+            <name>lastErrorString</name>
+            <anchorfile>qprotobufjsonserializer.html</anchorfile>
+            <anchor>lastErrorString</anchor>
+            <arglist>() const const override</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QProtobufMessage</name>
+        <filename>qprotobufmessage.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QProtobufMessagePointer</type>
+            <name>constructByName</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>constructByName</anchor>
+            <arglist>(const QString &amp;messageType)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>deserialize</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>deserialize</anchor>
+            <arglist>(QAbstractProtobufSerializer *serializer, QByteArrayView data)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>setProperty</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>setProperty-1</anchor>
+            <arglist>(QAnyStringView propertyName, QVariant &amp;&amp;value)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>setProperty</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>setProperty</anchor>
+            <arglist>(QAnyStringView propertyName, const QVariant &amp;value)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QByteArray</type>
+            <name>serialize</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>serialize</anchor>
+            <arglist>(QAbstractProtobufSerializer *serializer) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;QByteArray&gt;</type>
+            <name>unknownFieldData</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>unknownFieldData</anchor>
+            <arglist>(qint32 field) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;qint32&gt;</type>
+            <name>unknownFieldNumbers</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>unknownFieldNumbers</anchor>
             <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QVariant</type>
+            <name>property</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>property</anchor>
+            <arglist>(QAnyStringView propertyName) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>const QtProtobufPrivate::QProtobufPropertyOrdering *</type>
+            <name>propertyOrdering</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>propertyOrdering</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>QProtobufMessagePointer</name>
+            <anchorfile>qprotobufmessage.html</anchorfile>
+            <anchor>QProtobufMessagePointer-typedef</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QProtobufRepeatedIterator</name>
+        <filename>qprotobufrepeatediterator.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QProtobufMessage *</type>
+            <name>addNext</name>
+            <anchorfile>qprotobufrepeatediterator.html</anchorfile>
+            <anchor>addNext</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QProtobufMessage *</type>
+            <name>next</name>
+            <anchorfile>qprotobufrepeatediterator.html</anchorfile>
+            <anchor>next</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QProtobufRepeatedIterator &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qprotobufrepeatediterator.html</anchorfile>
+            <anchor>operator-eq</anchor>
+            <arglist>(QProtobufRepeatedIterator &amp;&amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QProtobufRepeatedIterator</name>
+            <anchorfile>qprotobufrepeatediterator.html</anchorfile>
+            <anchor>QProtobufRepeatedIterator</anchor>
+            <arglist>(QProtobufRepeatedIterator &amp;&amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>push</name>
+            <anchorfile>qprotobufrepeatediterator.html</anchorfile>
+            <anchor>push</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>~QProtobufRepeatedIterator</name>
+            <anchorfile>qprotobufrepeatediterator.html</anchorfile>
+            <anchor>dtor.QProtobufRepeatedIterator</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>hasNext</name>
+            <anchorfile>qprotobufrepeatediterator.html</anchorfile>
+            <anchor>hasNext</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isValid</name>
+            <anchorfile>qprotobufrepeatediterator.html</anchorfile>
+            <anchor>isValid</anchor>
+            <arglist>() const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QProtobufSerializer</name>
+        <filename>qprotobufserializer.html</filename>
+        <base>QAbstractProtobufSerializer</base>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QProtobufSerializer</name>
+            <anchorfile>qprotobufserializer.html</anchorfile>
+            <anchor>QProtobufSerializer</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>shouldPreserveUnknownFields</name>
+            <anchorfile>qprotobufserializer.html</anchorfile>
+            <anchor>shouldPreserveUnknownFields</anchor>
+            <arglist>(bool preserveUnknownFields)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual </type>
+            <name>~QProtobufSerializer</name>
+            <anchorfile>qprotobufserializer.html</anchorfile>
+            <anchor>dtor.QProtobufSerializer</anchor>
+            <arglist>() override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual QAbstractProtobufSerializer::Error</type>
+            <name>lastError</name>
+            <anchorfile>qprotobufserializer.html</anchorfile>
+            <anchor>lastError</anchor>
+            <arglist>() const const override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual QString</type>
+            <name>lastErrorString</name>
+            <anchorfile>qprotobufserializer.html</anchorfile>
+            <anchor>lastErrorString</anchor>
+            <arglist>() const const override</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QProtobufMessageDeleter</name>
+        <filename>qprotobufmessagedeleter.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>operator()</name>
+            <anchorfile>qprotobufmessagedeleter.html</anchorfile>
+            <anchor>operator-28-29</anchor>
+            <arglist>()(QProtobufMessage *ptr) const const</arglist>
         </member>
     </compound>
 </tagfile>

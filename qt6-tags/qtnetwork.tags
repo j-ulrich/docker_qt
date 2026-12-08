@@ -1,5 +1,599 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
+    <compound kind="namespace">
+        <name>QPasswordDigestor</name>
+        <filename>qpassworddigestor.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QByteArray</type>
+            <name>deriveKeyPbkdf1</name>
+            <anchorfile>qpassworddigestor.html</anchorfile>
+            <anchor>deriveKeyPbkdf1</anchor>
+            <arglist>(QCryptographicHash::Algorithm algorithm, const QByteArray &amp;data, const QByteArray &amp;salt, int iterations, quint64 dkLen)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QByteArray</type>
+            <name>deriveKeyPbkdf2</name>
+            <anchorfile>qpassworddigestor.html</anchorfile>
+            <anchor>deriveKeyPbkdf2</anchor>
+            <arglist>(QCryptographicHash::Algorithm algorithm, const QByteArray &amp;data, const QByteArray &amp;salt, int iterations, quint64 dkLen)</arglist>
+        </member>
+    </compound>
+    <compound kind="namespace">
+        <name>QSsl</name>
+        <filename>qssl.html</filename>
+        <member kind="enumeration">
+            <name>AlertLevel</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertLevel-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Warning</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertLevel-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Fatal</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertLevel-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Unknown</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertLevel-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>AlertType</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseNotify</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnexpectedMessage</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>BadRecordMac</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>RecordOverflow</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DecompressionFailure</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>HandshakeFailure</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>NoCertificate</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>BadCertificate</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnsupportedCertificate</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CertificateRevoked</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CertificateExpired</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CertificateUnknown</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>IllegalParameter</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnknownCa</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>AccessDenied</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DecodeError</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DecryptError</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>ExportRestriction</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>ProtocolVersion</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>InsufficientSecurity</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>InternalError</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>InappropriateFallback</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UserCancelled</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>NoRenegotiation</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>MissingExtension</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnsupportedExtension</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CertificateUnobtainable</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnrecognizedName</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>BadCertificateStatusResponse</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>BadCertificateHashValue</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnknownPskIdentity</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CertificateRequired</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>NoApplicationProtocol</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnknownAlertMessage</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>AlertType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>AlternativeNameEntryType</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>AlternativeNameEntryType-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>EmailEntry</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>AlternativeNameEntryType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DnsEntry</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>AlternativeNameEntryType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>IpAddressEntry</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>AlternativeNameEntryType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>EncodingFormat</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>EncodingFormat-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Pem</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>EncodingFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Der</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>EncodingFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>ImplementedClass</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>ImplementedClass-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Key</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>ImplementedClass-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Certificate</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>ImplementedClass-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Socket</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>ImplementedClass-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DiffieHellman</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>ImplementedClass-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>EllipticCurve</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>ImplementedClass-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Dtls</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>ImplementedClass-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DtlsCookie</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>ImplementedClass-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>KeyAlgorithm</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyAlgorithm-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Opaque</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyAlgorithm-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Rsa</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyAlgorithm-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Dsa</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyAlgorithm-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Ec</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyAlgorithm-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Dh</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyAlgorithm-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>KeyType</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyType-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>PrivateKey</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>PublicKey</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>KeyType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>SslOption</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>SslOptionDisableEmptyFragments</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SslOptionDisableSessionTickets</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SslOptionDisableCompression</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SslOptionDisableServerNameIndication</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SslOptionDisableLegacyRenegotiation</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SslOptionDisableSessionSharing</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SslOptionDisableSessionPersistence</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SslOptionDisableServerCipherPreference</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>SslProtocol</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>TlsV1_0</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>TlsV1_1</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>TlsV1_2</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>AnyProtocol</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SecureProtocols</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>TlsV1_0OrLater</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>TlsV1_1OrLater</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>TlsV1_2OrLater</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DtlsV1_0</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DtlsV1_0OrLater</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DtlsV1_2</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DtlsV1_2OrLater</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>TlsV1_3</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>TlsV1_3OrLater</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnknownProtocol</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslProtocol-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>SupportedFeature</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>SupportedFeature-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>CertificateVerification</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>SupportedFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>ClientSideAlpn</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>SupportedFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>ServerSideAlpn</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>SupportedFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Ocsp</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>SupportedFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Psk</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>SupportedFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SessionTicket</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>SupportedFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Alerts</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>SupportedFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="QSsl::SslOption">
+            <name>SslOptions</name>
+            <anchorfile>qssl.html</anchorfile>
+            <anchor>SslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
     <compound kind="class">
         <name>QAbstractNetworkCache</name>
         <filename>qabstractnetworkcache.html</filename>
@@ -2744,13 +3338,6 @@
             <anchor>QHostAddress-8</anchor>
             <arglist>(quint32 ip4Addr)</arglist>
         </member>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QPair&lt;QHostAddress, int&gt;</type>
-            <name>parseSubnet</name>
-            <anchorfile>qhostaddress.html</anchorfile>
-            <anchor>parseSubnet</anchor>
-            <arglist>(const QString &amp;subnet)</arglist>
-        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>operator!=</name>
@@ -2776,8 +3363,15 @@
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qhostaddress.html</anchorfile>
-            <anchor>qHash-1</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QHostAddress &amp;key, size_t seed)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>std::pair&lt;QHostAddress, int&gt;</type>
+            <name>parseSubnet</name>
+            <anchorfile>qhostaddress.html</anchorfile>
+            <anchor>parseSubnet</anchor>
+            <arglist>(const QString &amp;subnet)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -2896,7 +3490,7 @@
             <name>isInSubnet</name>
             <anchorfile>qhostaddress.html</anchorfile>
             <anchor>isInSubnet-1</anchor>
-            <arglist>(const QPair&lt;QHostAddress, int&gt; &amp;subnet) const const</arglist>
+            <arglist>(const std::pair&lt;QHostAddress, int&gt; &amp;subnet) const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
@@ -3089,7 +3683,7 @@
             <type>int</type>
             <name>lookupHost</name>
             <anchorfile>qhostinfo.html</anchorfile>
-            <anchor>lookupHost-1</anchor>
+            <anchor>lookupHost-2</anchor>
             <arglist>(const QString &amp;name, const QObject *context, Functor functor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -3487,6 +4081,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setMaxConcurrentStreams</name>
+            <anchorfile>qhttp2configuration.html</anchorfile>
+            <anchor>setMaxConcurrentStreams</anchor>
+            <arglist>(unsigned int value)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setServerPushEnabled</name>
             <anchorfile>qhttp2configuration.html</anchorfile>
             <anchor>setServerPushEnabled</anchor>
@@ -3518,6 +4119,13 @@
             <name>serverPushEnabled</name>
             <anchorfile>qhttp2configuration.html</anchorfile>
             <anchor>serverPushEnabled</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>unsigned int</type>
+            <name>maxConcurrentStreams</name>
+            <anchorfile>qhttp2configuration.html</anchorfile>
+            <anchor>maxConcurrentStreams</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -4775,6 +5383,20 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setDateTimeValue</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>setDateTimeValue</anchor>
+            <arglist>(QAnyStringView name, const QDateTime &amp;dateTime)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setDateTimeValue</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>setDateTimeValue-1</anchor>
+            <arglist>(QHttpHeaders::WellKnownHeader name, const QDateTime &amp;dateTime)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>swap</name>
             <anchorfile>qhttpheaders.html</anchorfile>
             <anchor>swap</anchor>
@@ -4891,6 +5513,76 @@
             <anchorfile>qhttpheaders.html</anchorfile>
             <anchor>size</anchor>
             <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;QDateTime&gt;</type>
+            <name>dateTimeValue</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>dateTimeValue</anchor>
+            <arglist>(QAnyStringView name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;QDateTime&gt;</type>
+            <name>dateTimeValue</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>dateTimeValue-1</anchor>
+            <arglist>(QHttpHeaders::WellKnownHeader name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;QDateTime&gt;</type>
+            <name>dateTimeValueAt</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>dateTimeValueAt</anchor>
+            <arglist>(qsizetype i) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;QList&lt;QDateTime&gt;&gt;</type>
+            <name>dateTimeValues</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>dateTimeValues</anchor>
+            <arglist>(QAnyStringView name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;QList&lt;QDateTime&gt;&gt;</type>
+            <name>dateTimeValues</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>dateTimeValues-1</anchor>
+            <arglist>(QHttpHeaders::WellKnownHeader name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;QList&lt;qint64&gt;&gt;</type>
+            <name>intValues</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>intValues</anchor>
+            <arglist>(QAnyStringView name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;QList&lt;qint64&gt;&gt;</type>
+            <name>intValues</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>intValues-1</anchor>
+            <arglist>(QHttpHeaders::WellKnownHeader name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;qint64&gt;</type>
+            <name>intValue</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>intValue</anchor>
+            <arglist>(QAnyStringView name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;qint64&gt;</type>
+            <name>intValue</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>intValue-1</anchor>
+            <arglist>(QHttpHeaders::WellKnownHeader name) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::optional&lt;qint64&gt;</type>
+            <name>intValueAt</name>
+            <anchorfile>qhttpheaders.html</anchorfile>
+            <anchor>intValueAt</anchor>
+            <arglist>(qsizetype i) const const</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -6157,7 +6849,7 @@
             <type>QDebug</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qnetworkaddressentry.html</anchorfile>
-            <anchor>operator-lt-lt-3</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDebug debug, const QNetworkAddressEntry &amp;entry)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -6336,14 +7028,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qnetworkcachemetadata.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;out, const QNetworkCacheMetaData &amp;metaData)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qnetworkcachemetadata.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;in, QNetworkCacheMetaData &amp;metaData)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -7518,7 +8210,7 @@
             <type>QDebug</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qnetworkinterface.html</anchorfile>
-            <anchor>operator-lt-lt-4</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDebug debug, const QNetworkInterface &amp;networkInterface)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -8476,6 +9168,13 @@
             <anchor>QNetworkReply</anchor>
             <arglist>(QObject *parent)</arglist>
         </member>
+        <member kind="function" protection="protected" virtualness="virtual" static="no">
+            <type>virtual qint64</type>
+            <name>writeData</name>
+            <anchorfile>qnetworkreply.html</anchorfile>
+            <anchor>writeData</anchor>
+            <arglist>(const char *data, qint64 len) override</arglist>
+        </member>
         <member kind="function" protection="public" virtualness="pure" static="no">
             <type>virtual void</type>
             <name>abort</name>
@@ -8797,6 +9496,13 @@
             <anchorfile>qnetworkreply.html</anchorfile>
             <anchor>isRunning</anchor>
             <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual bool</type>
+            <name>isSequential</name>
+            <anchorfile>qnetworkreply.html</anchorfile>
+            <anchor>isSequential</anchor>
+            <arglist>() const const override</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>const QList&lt;QNetworkReply::RawHeaderPair&gt; &amp;</type>
@@ -9393,13 +10099,6 @@
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QHttp1Configuration</type>
-            <name>http1Configuration</name>
-            <anchorfile>qnetworkrequest.html</anchorfile>
-            <anchor>http1Configuration</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QHttp2Configuration</type>
             <name>http2Configuration</name>
             <anchorfile>qnetworkrequest.html</anchorfile>
@@ -9987,24 +10686,6 @@
             <arglist>() const const</arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>QPasswordDigestor</name>
-        <filename>qpassworddigestor.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>deriveKeyPbkdf1</name>
-            <anchorfile>qpassworddigestor.html</anchorfile>
-            <anchor>deriveKeyPbkdf1</anchor>
-            <arglist>(QCryptographicHash::Algorithm algorithm, const QByteArray &amp;data, const QByteArray &amp;salt, int iterations, quint64 dkLen)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>deriveKeyPbkdf2</name>
-            <anchorfile>qpassworddigestor.html</anchorfile>
-            <anchor>deriveKeyPbkdf2</anchor>
-            <arglist>(QCryptographicHash::Algorithm algorithm, const QByteArray &amp;data, const QByteArray &amp;salt, int iterations, quint64 dkLen)</arglist>
-        </member>
-    </compound>
     <compound kind="class">
         <name>QRestAccessManager</name>
         <filename>qrestaccessmanager.html</filename>
@@ -10020,7 +10701,7 @@
             <type>QNetworkReply *</type>
             <name>get</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>get-6</anchor>
+            <anchor>get-2</anchor>
             <arglist>(const QNetworkRequest &amp;request, QIODevice *data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10034,7 +10715,7 @@
             <type>QNetworkReply *</type>
             <name>get</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>get-7</anchor>
+            <anchor>get-3</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QJsonDocument &amp;data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10055,14 +10736,14 @@
             <type>QNetworkReply *</type>
             <name>patch</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>patch-5</anchor>
+            <anchor>patch-1</anchor>
             <arglist>(const QNetworkRequest &amp;request, QIODevice *data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>patch</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>patch-6</anchor>
+            <anchor>patch-2</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QByteArray &amp;data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10076,28 +10757,28 @@
             <type>QNetworkReply *</type>
             <name>patch</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>patch-7</anchor>
+            <anchor>patch-3</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QVariantMap &amp;data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>post</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>post-6</anchor>
+            <anchor>post-1</anchor>
             <arglist>(const QNetworkRequest &amp;request, QHttpMultiPart *data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>post</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>post-7</anchor>
+            <anchor>post-2</anchor>
             <arglist>(const QNetworkRequest &amp;request, QIODevice *data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>post</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>post-8</anchor>
+            <anchor>post-3</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QByteArray &amp;data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10111,28 +10792,28 @@
             <type>QNetworkReply *</type>
             <name>post</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>post-9</anchor>
+            <anchor>post-4</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QVariantMap &amp;data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>put</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>put-6</anchor>
+            <anchor>put-1</anchor>
             <arglist>(const QNetworkRequest &amp;request, QHttpMultiPart *data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>put</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>put-7</anchor>
+            <anchor>put-2</anchor>
             <arglist>(const QNetworkRequest &amp;request, QIODevice *data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>put</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>put-8</anchor>
+            <anchor>put-3</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QByteArray &amp;data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10146,21 +10827,21 @@
             <type>QNetworkReply *</type>
             <name>put</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>put-9</anchor>
+            <anchor>put-4</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QVariantMap &amp;data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>sendCustomRequest</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>sendCustomRequest-4</anchor>
+            <anchor>sendCustomRequest-1</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QByteArray &amp;method, QHttpMultiPart *data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QNetworkReply *</type>
             <name>sendCustomRequest</name>
             <anchorfile>qrestaccessmanager.html</anchorfile>
-            <anchor>sendCustomRequest-5</anchor>
+            <anchor>sendCustomRequest-2</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QByteArray &amp;method, QIODevice *data, const QRestAccessManager::ContextTypeForFunctor&lt;Functor&gt; *context, Functor &amp;&amp;callback)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10430,582 +11111,6 @@
             <arglist>() const const</arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>QSsl</name>
-        <filename>qssl.html</filename>
-        <member kind="enumeration">
-            <name>AlertLevel</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertLevel-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Warning</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertLevel-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Fatal</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertLevel-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Unknown</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertLevel-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>AlertType</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseNotify</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnexpectedMessage</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>BadRecordMac</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>RecordOverflow</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DecompressionFailure</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>HandshakeFailure</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>NoCertificate</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>BadCertificate</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnsupportedCertificate</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CertificateRevoked</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CertificateExpired</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CertificateUnknown</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>IllegalParameter</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnknownCa</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>AccessDenied</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DecodeError</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DecryptError</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>ExportRestriction</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>ProtocolVersion</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>InsufficientSecurity</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>InternalError</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>InappropriateFallback</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UserCancelled</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>NoRenegotiation</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>MissingExtension</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnsupportedExtension</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CertificateUnobtainable</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnrecognizedName</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>BadCertificateStatusResponse</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>BadCertificateHashValue</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnknownPskIdentity</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CertificateRequired</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>NoApplicationProtocol</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnknownAlertMessage</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>AlertType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>AlternativeNameEntryType</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>AlternativeNameEntryType-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>EmailEntry</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>AlternativeNameEntryType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DnsEntry</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>AlternativeNameEntryType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>IpAddressEntry</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>AlternativeNameEntryType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>EncodingFormat</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>EncodingFormat-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Pem</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>EncodingFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Der</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>EncodingFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>ImplementedClass</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>ImplementedClass-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Key</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>ImplementedClass-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Certificate</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>ImplementedClass-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Socket</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>ImplementedClass-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DiffieHellman</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>ImplementedClass-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>EllipticCurve</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>ImplementedClass-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Dtls</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>ImplementedClass-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DtlsCookie</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>ImplementedClass-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>KeyAlgorithm</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyAlgorithm-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Opaque</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyAlgorithm-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Rsa</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyAlgorithm-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Dsa</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyAlgorithm-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Ec</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyAlgorithm-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Dh</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyAlgorithm-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>KeyType</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyType-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>PrivateKey</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>PublicKey</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>KeyType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>SslOption</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>SslOptionDisableEmptyFragments</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SslOptionDisableSessionTickets</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SslOptionDisableCompression</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SslOptionDisableServerNameIndication</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SslOptionDisableLegacyRenegotiation</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SslOptionDisableSessionSharing</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SslOptionDisableSessionPersistence</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SslOptionDisableServerCipherPreference</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>SslProtocol</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>TlsV1_0</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>TlsV1_1</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>TlsV1_2</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>AnyProtocol</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SecureProtocols</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>TlsV1_0OrLater</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>TlsV1_1OrLater</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>TlsV1_2OrLater</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DtlsV1_0</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DtlsV1_0OrLater</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DtlsV1_2</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DtlsV1_2OrLater</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>TlsV1_3</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>TlsV1_3OrLater</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnknownProtocol</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslProtocol-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>SupportedFeature</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>SupportedFeature-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>CertificateVerification</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>SupportedFeature-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>ClientSideAlpn</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>SupportedFeature-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>ServerSideAlpn</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>SupportedFeature-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Ocsp</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>SupportedFeature-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Psk</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>SupportedFeature-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SessionTicket</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>SupportedFeature-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Alerts</name>
-            <anchorfile>qsslsocket.html</anchorfile>
-            <anchor>SupportedFeature-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="typedef" type="QSsl::SslOption">
-            <name>SslOptions</name>
-            <anchorfile>qssl.html</anchorfile>
-            <anchor>SslOption-enum</anchor>
-            <arglist></arglist>
-        </member>
-    </compound>
     <compound kind="class">
         <name>QSslCertificate</name>
         <filename>qsslcertificate.html</filename>
@@ -11104,6 +11209,13 @@
             <anchorfile>qsslcertificate.html</anchorfile>
             <anchor>fromDevice</anchor>
             <arglist>(QIODevice *device, QSsl::EncodingFormat format)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QList&lt;QSslCertificate&gt;</type>
+            <name>fromFile</name>
+            <anchorfile>qsslcertificate.html</anchorfile>
+            <anchor>fromFile</anchor>
+            <arglist>(const QString &amp;filePath, QSsl::EncodingFormat format)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
             <type>QList&lt;QSslCertificate&gt;</type>
@@ -12081,7 +12193,7 @@
             <type>QDebug</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qssldiffiehellmanparameters.html</anchorfile>
-            <anchor>operator-lt-lt-5</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDebug debug, const QSslDiffieHellmanParameters &amp;dhparam)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -12158,7 +12270,7 @@
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qssldiffiehellmanparameters.html</anchorfile>
-            <anchor>qHash-4</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QSslDiffieHellmanParameters &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -12211,7 +12323,7 @@
             <type>QDebug</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qsslellipticcurve.html</anchorfile>
-            <anchor>operator-lt-lt-2</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDebug debug, QSslEllipticCurve curve)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -13526,6 +13638,13 @@
             <anchor>close</anchor>
             <arglist>() override</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual void</type>
+            <name>connectToHost</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>connectToHost</anchor>
+            <arglist>(const QString &amp;hostName, quint16 port, QIODeviceBase::OpenMode openMode, QAbstractSocket::NetworkLayerProtocol protocol) override</arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>connectToHostEncrypted</name>
@@ -13546,6 +13665,13 @@
             <anchorfile>qsslsocket.html</anchorfile>
             <anchor>continueInterruptedHandshake</anchor>
             <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual void</type>
+            <name>disconnectFromHost</name>
+            <anchorfile>qsslsocket.html</anchorfile>
+            <anchor>disconnectFromHost</anchor>
+            <arglist>() override</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>

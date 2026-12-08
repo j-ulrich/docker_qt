@@ -766,14 +766,6 @@
         </member>
     </compound>
     <compound kind="class">
-        <name>QJSPrimitiveNull</name>
-        <filename>qjsprimitivenull.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QJSPrimitiveUndefined</name>
-        <filename>qjsprimitiveundefined.html</filename>
-    </compound>
-    <compound kind="class">
         <name>QJSPrimitiveValue</name>
         <filename>qjsprimitivevalue.html</filename>
         <member kind="enumeration">
@@ -849,7 +841,7 @@
             <type></type>
             <name>QJSPrimitiveValue</name>
             <anchorfile>qjsprimitivevalue.html</anchorfile>
-            <anchor>QJSPrimitiveValue-1</anchor>
+            <anchor>QJSPrimitiveValue</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1457,7 +1449,7 @@
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>isVariant</name>
-            <anchorfile>qjsvalue.html</anchorfile>
+            <anchorfile>qjsvalue-obsolete.html</anchorfile>
             <anchor>isVariant</anchor>
             <arglist>() const const</arglist>
         </member>
@@ -1795,14 +1787,14 @@
             <type></type>
             <name>QQmlComponent</name>
             <anchorfile>qqmlcomponent.html</anchorfile>
-            <anchor>QQmlComponent-6</anchor>
+            <anchor>QQmlComponent-5</anchor>
             <arglist>(QQmlEngine *engine, QAnyStringView uri, QAnyStringView typeName, QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QQmlComponent</name>
             <anchorfile>qqmlcomponent.html</anchorfile>
-            <anchor>QQmlComponent-7</anchor>
+            <anchor>QQmlComponent-6</anchor>
             <arglist>(QQmlEngine *engine, QAnyStringView uri, QAnyStringView typeName, QQmlComponent::CompilationMode mode, QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -4042,6 +4034,98 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>QJSPrimitiveNull</name>
+        <filename>qjsprimitivenull.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QJSPrimitiveUndefined</name>
+        <filename>qjsprimitiveundefined.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QQmlDebuggingEnabler</name>
+        <filename>qqmldebuggingenabler.html</filename>
+        <member kind="enumeration">
+            <name>StartMode</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>StartMode-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>DoNotWaitForClient</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>StartMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>WaitForClient</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>StartMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QStringList</type>
+            <name>debuggerServices</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>debuggerServices</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QStringList</type>
+            <name>inspectorServices</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>inspectorServices</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QStringList</type>
+            <name>nativeDebuggerServices</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>nativeDebuggerServices</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QStringList</type>
+            <name>profilerServices</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>profilerServices</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>bool</type>
+            <name>connectToLocalDebugger</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>connectToLocalDebugger</anchor>
+            <arglist>(const QString &amp;socketFileName, QQmlDebuggingEnabler::StartMode mode)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>bool</type>
+            <name>startDebugConnector</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>startDebugConnector</anchor>
+            <arglist>(const QString &amp;pluginName, const QVariantHash &amp;configuration)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>bool</type>
+            <name>startTcpDebugServer</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>startTcpDebugServer</anchor>
+            <arglist>(int port, QQmlDebuggingEnabler::StartMode mode, const QString &amp;hostName)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>void</type>
+            <name>enableDebugging</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>enableDebugging</anchor>
+            <arglist>(bool printWarning)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>void</type>
+            <name>setServices</name>
+            <anchorfile>qqmldebuggingenabler.html</anchorfile>
+            <anchor>setServices</anchor>
+            <arglist>(const QStringList &amp;services)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QtQml.Binding</name>
         <filename>qml-qtqml-binding.html</filename>
     </compound>
@@ -4144,6 +4228,13 @@
     <compound kind="class">
         <name>QtQml.Locale</name>
         <filename>qml-qtqml-locale.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>string</type>
+            <name>createSeparatedList</name>
+            <anchorfile>qml-qtqml-locale.html</anchorfile>
+            <anchor>createSeparatedList-method</anchor>
+            <arglist>(list&lt;string&gt; list)</arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>string</type>
             <name>currencySymbol</name>
@@ -4379,6 +4470,27 @@
             <anchorfile>qml-qtqml-qt.html</anchorfile>
             <anchor>tint-method</anchor>
             <arglist>(color baseColor, color tintColor)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>enumStringToValue</name>
+            <anchorfile>qml-qtqml-qt.html</anchorfile>
+            <anchor>enumStringToValue-method</anchor>
+            <arglist>(enumType, keyName)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>enumValueToString</name>
+            <anchorfile>qml-qtqml-qt.html</anchorfile>
+            <anchor>enumValueToString-method</anchor>
+            <arglist>(enumType, keyValue)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>enumValueToStrings</name>
+            <anchorfile>qml-qtqml-qt.html</anchorfile>
+            <anchor>enumValueToStrings-method</anchor>
+            <arglist>(enumType, keyValue)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>

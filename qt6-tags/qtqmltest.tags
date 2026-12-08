@@ -5,6 +5,13 @@
         <filename>qquicktest.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
+            <name>QTRY_VERIFY_ACTIVE_FOCUS</name>
+            <anchorfile>qquicktest.html</anchorfile>
+            <anchor>QTRY_VERIFY_ACTIVE_FOCUS</anchor>
+            <arglist>(item)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
             <name>QUICK_TEST_MAIN</name>
             <anchorfile>qquicktest.html</anchorfile>
             <anchor>QUICK_TEST_MAIN</anchor>
@@ -16,6 +23,13 @@
             <anchorfile>qquicktest.html</anchorfile>
             <anchor>QUICK_TEST_MAIN_WITH_SETUP</anchor>
             <arglist>(name, QuickTestSetupClass)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QVERIFY_ACTIVE_FOCUS</name>
+            <anchorfile>qquicktest.html</anchorfile>
+            <anchor>QVERIFY_ACTIVE_FOCUS</anchor>
+            <arglist>(item)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>

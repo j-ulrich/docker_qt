@@ -1,26 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
-    <compound kind="class">
-        <name>QtRemoteObjects.Host</name>
-        <filename>qml-qtremoteobjects-host.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>disableRemoting</name>
-            <anchorfile>qml-qtremoteobjects-host.html</anchorfile>
-            <anchor>disableRemoting-method</anchor>
-            <arglist>(object remoteObject)</arglist>
+    <compound kind="namespace">
+        <name>QtRemoteObjects</name>
+        <filename>qtremoteobjects.html</filename>
+        <member kind="enumeration">
+            <name>InitialAction</name>
+            <anchorfile>qtremoteobjects.html</anchorfile>
+            <anchor>InitialAction-enum</anchor>
         </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>enableRemoting</name>
-            <anchorfile>qml-qtremoteobjects-host.html</anchorfile>
-            <anchor>enableRemoting-method</anchor>
-            <arglist>(object object, string name)</arglist>
+        <member kind="enumvalue">
+            <name>FetchRootSize</name>
+            <anchorfile>qtremoteobjects.html</anchorfile>
+            <anchor>InitialAction-enum</anchor>
+            <arglist></arglist>
         </member>
-    </compound>
-    <compound kind="class">
-        <name>QtRemoteObjects.Node</name>
-        <filename>qml-qtremoteobjects-node.html</filename>
+        <member kind="enumvalue">
+            <name>PrefetchData</name>
+            <anchorfile>qtremoteobjects.html</anchorfile>
+            <anchor>InitialAction-enum</anchor>
+            <arglist></arglist>
+        </member>
     </compound>
     <compound kind="class">
         <name>QAbstractItemModelReplica</name>
@@ -906,26 +905,27 @@
             <arglist>(const QString &amp;id)</arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>QtRemoteObjects</name>
-        <filename>qtremoteobjects.html</filename>
-        <member kind="enumeration">
-            <name>InitialAction</name>
-            <anchorfile>qtremoteobjects.html</anchorfile>
-            <anchor>InitialAction-enum</anchor>
+    <compound kind="class">
+        <name>QtRemoteObjects.Host</name>
+        <filename>qml-qtremoteobjects-host.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>disableRemoting</name>
+            <anchorfile>qml-qtremoteobjects-host.html</anchorfile>
+            <anchor>disableRemoting-method</anchor>
+            <arglist>(object remoteObject)</arglist>
         </member>
-        <member kind="enumvalue">
-            <name>FetchRootSize</name>
-            <anchorfile>qtremoteobjects.html</anchorfile>
-            <anchor>InitialAction-enum</anchor>
-            <arglist></arglist>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>enableRemoting</name>
+            <anchorfile>qml-qtremoteobjects-host.html</anchorfile>
+            <anchor>enableRemoting-method</anchor>
+            <arglist>(object object, string name)</arglist>
         </member>
-        <member kind="enumvalue">
-            <name>PrefetchData</name>
-            <anchorfile>qtremoteobjects.html</anchorfile>
-            <anchor>InitialAction-enum</anchor>
-            <arglist></arglist>
-        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtRemoteObjects.Node</name>
+        <filename>qml-qtremoteobjects-node.html</filename>
     </compound>
     <compound kind="class">
         <name>QtRemoteObjects.QtRemoteObjects</name>

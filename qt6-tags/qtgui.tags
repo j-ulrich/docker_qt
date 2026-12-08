@@ -1,5 +1,263 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
+    <compound kind="namespace">
+        <name>QColorConstants</name>
+        <filename>qcolorconstants.html</filename>
+    </compound>
+    <compound kind="namespace">
+        <name>QNativeInterface</name>
+        <filename>qnativeinterface-sub-qtgui.html</filename>
+        <class>QNativeInterface::QAndroidOffscreenSurface</class>
+        <class>QNativeInterface::QAndroidScreen</class>
+        <class>QNativeInterface::QCocoaGLContext</class>
+        <class>QNativeInterface::QEGLContext</class>
+        <class>QNativeInterface::QGLXContext</class>
+        <class>QNativeInterface::QWGLContext</class>
+        <class>QNativeInterface::QWaylandApplication</class>
+        <class>QNativeInterface::QWaylandScreen</class>
+        <class>QNativeInterface::QWindowsScreen</class>
+        <class>QNativeInterface::QX11Application</class>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QAndroidOffscreenSurface</name>
+        <filename>qnativeinterface-qandroidoffscreensurface.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QAndroidScreen</name>
+        <filename>qnativeinterface-qandroidscreen.html</filename>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual int</type>
+            <name>displayId</name>
+            <anchorfile>qnativeinterface-qandroidscreen.html</anchorfile>
+            <anchor>displayId</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QCocoaGLContext</name>
+        <filename>qnativeinterface-qcocoaglcontext.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QOpenGLContext *</type>
+            <name>fromNative</name>
+            <anchorfile>qnativeinterface-qcocoaglcontext.html</anchorfile>
+            <anchor>fromNative</anchor>
+            <arglist>(NSOpenGLContext *context, QOpenGLContext *shareContext)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual NSOpenGLContext *</type>
+            <name>nativeContext</name>
+            <anchorfile>qnativeinterface-qcocoaglcontext.html</anchorfile>
+            <anchor>nativeContext</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QEGLContext</name>
+        <filename>qnativeinterface-qeglcontext.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QOpenGLContext *</type>
+            <name>fromNative</name>
+            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
+            <anchor>fromNative</anchor>
+            <arglist>(EGLContext context, EGLDisplay display, QOpenGLContext *shareContext)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual void</type>
+            <name>invalidateContext</name>
+            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
+            <anchor>invalidateContext</anchor>
+            <arglist>() = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual EGLConfig</type>
+            <name>config</name>
+            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
+            <anchor>config</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual EGLContext</type>
+            <name>nativeContext</name>
+            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
+            <anchor>nativeContext</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual EGLDisplay</type>
+            <name>display</name>
+            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
+            <anchor>display</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QGLXContext</name>
+        <filename>qnativeinterface-qglxcontext.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QOpenGLContext *</type>
+            <name>fromNative</name>
+            <anchorfile>qnativeinterface-qglxcontext.html</anchorfile>
+            <anchor>fromNative</anchor>
+            <arglist>(int configBasedContext, QOpenGLContext *shareContext)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QOpenGLContext *</type>
+            <name>fromNative</name>
+            <anchorfile>qnativeinterface-qglxcontext.html</anchorfile>
+            <anchor>fromNative-1</anchor>
+            <arglist>(int visualBasedContext, void *visualInfo, QOpenGLContext *shareContext)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>int</type>
+            <name>nativeContext</name>
+            <anchorfile>qnativeinterface-qglxcontext.html</anchorfile>
+            <anchor>nativeContext</anchor>
+            <arglist>() const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QWGLContext</name>
+        <filename>qnativeinterface-qwglcontext.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>HMODULE</type>
+            <name>openGLModuleHandle</name>
+            <anchorfile>qnativeinterface-qwglcontext.html</anchorfile>
+            <anchor>openGLModuleHandle</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QOpenGLContext *</type>
+            <name>fromNative</name>
+            <anchorfile>qnativeinterface-qwglcontext.html</anchorfile>
+            <anchor>fromNative</anchor>
+            <arglist>(HGLRC context, HWND window, QOpenGLContext *shareContext)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual HGLRC</type>
+            <name>nativeContext</name>
+            <anchorfile>qnativeinterface-qwglcontext.html</anchorfile>
+            <anchor>nativeContext</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QWaylandApplication</name>
+        <filename>qnativeinterface-qwaylandapplication.html</filename>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual uint</type>
+            <name>lastInputSerial</name>
+            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
+            <anchor>lastInputSerial</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual wl_compositor *</type>
+            <name>compositor</name>
+            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
+            <anchor>compositor</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual wl_display *</type>
+            <name>display</name>
+            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
+            <anchor>display</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual wl_keyboard *</type>
+            <name>keyboard</name>
+            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
+            <anchor>keyboard</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual wl_pointer *</type>
+            <name>pointer</name>
+            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
+            <anchor>pointer</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual wl_seat *</type>
+            <name>lastInputSeat</name>
+            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
+            <anchor>lastInputSeat</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual wl_seat *</type>
+            <name>seat</name>
+            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
+            <anchor>seat</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual wl_touch *</type>
+            <name>touch</name>
+            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
+            <anchor>touch</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QWaylandScreen</name>
+        <filename>qnativeinterface-qwaylandscreen.html</filename>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual wl_output *</type>
+            <name>output</name>
+            <anchorfile>qnativeinterface-qwaylandscreen.html</anchorfile>
+            <anchor>output</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QWindowsScreen</name>
+        <filename>qnativeinterface-qwindowsscreen.html</filename>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual HMONITOR</type>
+            <name>handle</name>
+            <anchorfile>qnativeinterface-qwindowsscreen.html</anchorfile>
+            <anchor>handle</anchor>
+            <arglist>() const const = 0</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QNativeInterface::QX11Application</name>
+        <filename>qnativeinterface-qx11application.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>int *</type>
+            <name>connection</name>
+            <anchorfile>qnativeinterface-qx11application.html</anchorfile>
+            <anchor>connection</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>int *</type>
+            <name>display</name>
+            <anchorfile>qnativeinterface-qx11application.html</anchorfile>
+            <anchor>display</anchor>
+            <arglist>() const const</arglist>
+        </member>
+    </compound>
+    <compound kind="namespace">
+        <name>Qt</name>
+        <filename>qt-sub-qtgui.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>convertFromPlainText</name>
+            <anchorfile>qt-sub-qtgui.html</anchorfile>
+            <anchor>convertFromPlainText</anchor>
+            <arglist>(const QString &amp;plain, Qt::WhiteSpaceMode mode)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>mightBeRichText</name>
+            <anchorfile>qt-sub-qtgui.html</anchorfile>
+            <anchor>mightBeRichText</anchor>
+            <arglist>(QAnyStringView text)</arglist>
+        </member>
+    </compound>
     <compound kind="class">
         <name>QAbstractFileIconProvider</name>
         <filename>qabstractfileiconprovider.html</filename>
@@ -315,6 +573,38 @@
         <filename>qabstracttextdocumentlayout-selection.html</filename>
     </compound>
     <compound kind="class">
+        <name>QAccessibilityHints</name>
+        <filename>qaccessibilityhints.html</filename>
+        <base>QObject</base>
+        <member kind="function" protection="protected" virtualness="virtual" static="no">
+            <type>virtual bool</type>
+            <name>event</name>
+            <anchorfile>qaccessibilityhints.html</anchorfile>
+            <anchor>event</anchor>
+            <arglist>(QEvent *event) override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>contrastPreferenceChanged</name>
+            <anchorfile>qaccessibilityhints.html</anchorfile>
+            <anchor>contrastPreference-prop</anchor>
+            <arglist>(Qt::ContrastPreference contrastPreference)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt::ContrastPreference</type>
+            <name>contrastPreference</name>
+            <anchorfile>qaccessibilityhints.html</anchorfile>
+            <anchor>contrastPreference-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="property" type="Qt::ContrastPreference">
+            <name>contrastPreference</name>
+            <anchorfile>qaccessibilityhints.html</anchorfile>
+            <anchor>contrastPreference-prop</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QAccessible</name>
         <filename>qaccessible.html</filename>
         <class>QAccessible::State</class>
@@ -348,6 +638,12 @@
         </member>
         <member kind="enumvalue">
             <name>Level</name>
+            <anchorfile>qaccessible.html</anchorfile>
+            <anchor>Attribute-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Locale</name>
             <anchorfile>qaccessible.html</anchorfile>
             <anchor>Attribute-enum</anchor>
             <arglist></arglist>
@@ -1363,6 +1659,12 @@
             <arglist></arglist>
         </member>
         <member kind="enumvalue">
+            <name>BlockQuote</name>
+            <anchorfile>qaccessible.html</anchorfile>
+            <anchor>Role-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
             <name>UserRole</name>
             <anchorfile>qaccessible.html</anchorfile>
             <anchor>Role-enum</anchor>
@@ -1972,7 +2274,7 @@
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
-            <type>virtual QList&lt;QPair&lt;QAccessibleInterface *, QAccessible::Relation&gt;&gt;</type>
+            <type>virtual QList&lt;std::pair&lt;QAccessibleInterface *, QAccessible::Relation&gt;&gt;</type>
             <name>relations</name>
             <anchorfile>qaccessibleinterface.html</anchorfile>
             <anchor>relations</anchor>
@@ -4044,6 +4346,27 @@
             <type>QBrush &amp;</type>
             <name>operator=</name>
             <anchorfile>qbrush.html</anchorfile>
+            <anchor>operator-eq-2</anchor>
+            <arglist>(QColor color)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QBrush &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qbrush.html</anchorfile>
+            <anchor>operator-eq-3</anchor>
+            <arglist>(Qt::BrushStyle style)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QBrush &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qbrush.html</anchorfile>
+            <anchor>operator-eq-4</anchor>
+            <arglist>(Qt::GlobalColor color)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QBrush &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qbrush.html</anchorfile>
             <anchor>operator-eq-1</anchor>
             <arglist>(const QBrush &amp;brush)</arglist>
         </member>
@@ -4121,7 +4444,7 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qbrush.html</anchorfile>
-            <anchor>operator-lt-lt-3</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QBrush &amp;brush)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -4626,7 +4949,7 @@
             <type></type>
             <name>QColor</name>
             <anchorfile>qcolor.html</anchorfile>
-            <anchor>QColor-7</anchor>
+            <anchor>QColor-5</anchor>
             <arglist>(QLatin1StringView name)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -4647,7 +4970,7 @@
             <type></type>
             <name>QColor</name>
             <anchorfile>qcolor.html</anchorfile>
-            <anchor>QColor-8</anchor>
+            <anchor>QColor-6</anchor>
             <arglist>(Qt::GlobalColor color)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -4661,7 +4984,7 @@
             <type></type>
             <name>QColor</name>
             <anchorfile>qcolor.html</anchorfile>
-            <anchor>QColor-9</anchor>
+            <anchor>QColor-7</anchor>
             <arglist>(const char *name)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -4675,14 +4998,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qcolor.html</anchorfile>
-            <anchor>operator-lt-lt-4</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QColor &amp;color)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qcolor.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QColor &amp;color)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -5406,13 +5729,10 @@
             <arglist></arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>QColorConstants</name>
-        <filename>qcolorconstants.html</filename>
-    </compound>
     <compound kind="class">
         <name>QColorSpace</name>
         <filename>qcolorspace.html</filename>
+        <class>QColorSpace::PrimaryPoints</class>
         <member kind="enumeration">
             <name>ColorModel</name>
             <anchorfile>qcolorspace.html</anchorfile>
@@ -5666,35 +5986,42 @@
             <type></type>
             <name>QColorSpace</name>
             <anchorfile>qcolorspace.html</anchorfile>
-            <anchor>QColorSpace-8</anchor>
-            <arglist>(const QPointF &amp;whitePoint, const QPointF &amp;redPoint, const QPointF &amp;greenPoint, const QPointF &amp;bluePoint, QColorSpace::TransferFunction transferFunction, float gamma)</arglist>
+            <anchor>QColorSpace-7</anchor>
+            <arglist>(const QColorSpace::PrimaryPoints &amp;primaryPoints, QColorSpace::TransferFunction transferFunction, float gamma)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QColorSpace</name>
             <anchorfile>qcolorspace.html</anchorfile>
             <anchor>QColorSpace-9</anchor>
+            <arglist>(const QPointF &amp;whitePoint, const QPointF &amp;redPoint, const QPointF &amp;greenPoint, const QPointF &amp;bluePoint, QColorSpace::TransferFunction transferFunction, float gamma)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QColorSpace</name>
+            <anchorfile>qcolorspace.html</anchorfile>
+            <anchor>QColorSpace-10</anchor>
             <arglist>(const QPointF &amp;whitePoint, const QPointF &amp;redPoint, const QPointF &amp;greenPoint, const QPointF &amp;bluePoint, const QList&lt;uint16_t&gt; &amp;redTransferFunctionTable, const QList&lt;uint16_t&gt; &amp;greenTransferFunctionTable, const QList&lt;uint16_t&gt; &amp;blueTransferFunctionTable)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QColorSpace</name>
             <anchorfile>qcolorspace.html</anchorfile>
-            <anchor>QColorSpace-7</anchor>
+            <anchor>QColorSpace-8</anchor>
             <arglist>(const QPointF &amp;whitePoint, const QPointF &amp;redPoint, const QPointF &amp;greenPoint, const QPointF &amp;bluePoint, const QList&lt;uint16_t&gt; &amp;transferFunctionTable)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qcolorspace.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QColorSpace &amp;colorSpace)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qcolorspace.html</anchorfile>
-            <anchor>operator-gt-gt-2</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QColorSpace &amp;colorSpace)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -5731,6 +6058,13 @@
             <anchorfile>qcolorspace.html</anchorfile>
             <anchor>setPrimaries-1</anchor>
             <arglist>(const QPointF &amp;whitePoint, const QPointF &amp;redPoint, const QPointF &amp;greenPoint, const QPointF &amp;bluePoint)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setPrimaryPoints</name>
+            <anchorfile>qcolorspace.html</anchorfile>
+            <anchor>setPrimaryPoints</anchor>
+            <arglist>(const QColorSpace::PrimaryPoints &amp;primaryPoints)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -5810,6 +6144,13 @@
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QColorSpace::PrimaryPoints</type>
+            <name>primaryPoints</name>
+            <anchorfile>qcolorspace.html</anchorfile>
+            <anchor>primaryPoints</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QColorSpace::TransferFunction</type>
             <name>transferFunction</name>
             <anchorfile>qcolorspace.html</anchorfile>
@@ -5870,6 +6211,24 @@
             <name>gamma</name>
             <anchorfile>qcolorspace.html</anchorfile>
             <anchor>gamma</anchor>
+            <arglist>() const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QColorSpace::PrimaryPoints</name>
+        <filename>qcolorspace-primarypoints.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QColorSpace::PrimaryPoints</type>
+            <name>fromPrimaries</name>
+            <anchorfile>qcolorspace-primarypoints.html</anchorfile>
+            <anchor>fromPrimaries</anchor>
+            <arglist>(QColorSpace::Primaries primaries)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isValid</name>
+            <anchorfile>qcolorspace-primarypoints.html</anchorfile>
+            <anchor>isValid</anchor>
             <arglist>() const const</arglist>
         </member>
     </compound>
@@ -6148,14 +6507,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qcursor.html</anchorfile>
-            <anchor>operator-lt-lt-6</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QCursor &amp;cursor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qcursor.html</anchorfile>
-            <anchor>operator-gt-gt-3</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QCursor &amp;cursor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -8346,25 +8705,18 @@
             <anchor>Weight-enum</anchor>
             <arglist></arglist>
         </member>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QByteArray</type>
-            <name>tagToString</name>
-            <anchorfile>qfont.html</anchorfile>
-            <anchor>tagToString</anchor>
-            <arglist>(quint32 tag)</arglist>
-        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qfont.html</anchorfile>
-            <anchor>operator-lt-lt-2</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;s, const QFont &amp;font)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qfont.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;s, QFont &amp;font)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -8444,18 +8796,11 @@
             <anchor>fromString</anchor>
             <arglist>(const QString &amp;descrip)</arglist>
         </member>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>quint32</type>
-            <name>stringToTag</name>
-            <anchorfile>qfont.html</anchorfile>
-            <anchor>stringToTag</anchor>
-            <arglist>(const char *name)</arglist>
-        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qfont.html</anchorfile>
-            <anchor>qHash-1</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QFont &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -8470,13 +8815,6 @@
             <name>clearVariableAxes</name>
             <anchorfile>qfont.html</anchorfile>
             <anchor>clearVariableAxes</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>clearFeatures</name>
-            <anchorfile>qfont.html</anchorfile>
-            <anchor>clearFeatures</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -8988,6 +9326,20 @@
         <name>QFont::Tag</name>
         <filename>qfont-tag.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDataStream &amp;</type>
+            <name>operator&lt;&lt;</name>
+            <anchorfile>qfont-tag.html</anchorfile>
+            <anchor>operator-lt-lt</anchor>
+            <arglist>(QDataStream &amp;, QFont::Tag)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDataStream &amp;</type>
+            <name>operator&gt;&gt;</name>
+            <anchorfile>qfont-tag.html</anchorfile>
+            <anchor>operator-gt-gt</anchor>
+            <arglist>(QDataStream &amp;, QFont::Tag &amp;)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>Qt::strong_ordering</type>
             <name>compareThreeWay</name>
             <anchorfile>qfont-tag.html</anchorfile>
@@ -9397,6 +9749,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
             <type>QStringList</type>
+            <name>applicationEmojiFontFamilies</name>
+            <anchorfile>qfontdatabase.html</anchorfile>
+            <anchor>applicationEmojiFontFamilies</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QStringList</type>
             <name>applicationFallbackFontFamilies</name>
             <anchorfile>qfontdatabase.html</anchorfile>
             <anchor>applicationFallbackFontFamilies</anchor>
@@ -9481,6 +9840,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
             <type>bool</type>
+            <name>removeApplicationEmojiFontFamily</name>
+            <anchorfile>qfontdatabase.html</anchorfile>
+            <anchor>removeApplicationEmojiFontFamily</anchor>
+            <arglist>(const QString &amp;familyName)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>bool</type>
             <name>removeApplicationFallbackFontFamily</name>
             <anchorfile>qfontdatabase.html</anchorfile>
             <anchor>removeApplicationFallbackFontFamily</anchor>
@@ -9516,10 +9882,24 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
             <type>void</type>
+            <name>addApplicationEmojiFontFamily</name>
+            <anchorfile>qfontdatabase.html</anchorfile>
+            <anchor>addApplicationEmojiFontFamily</anchor>
+            <arglist>(const QString &amp;familyName)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>void</type>
             <name>addApplicationFallbackFontFamily</name>
             <anchorfile>qfontdatabase.html</anchorfile>
             <anchor>addApplicationFallbackFontFamily</anchor>
             <arglist>(QChar::Script script, const QString &amp;familyName)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>void</type>
+            <name>setApplicationEmojiFontFamilies</name>
+            <anchorfile>qfontdatabase.html</anchorfile>
+            <anchor>setApplicationEmojiFontFamilies</anchor>
+            <arglist>(const QStringList &amp;familyNames)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
             <type>void</type>
@@ -9579,6 +9959,13 @@
             <name>styleHint</name>
             <anchorfile>qfontinfo.html</anchorfile>
             <anchor>styleHint</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;QFontVariableAxis&gt;</type>
+            <name>variableAxes</name>
+            <anchorfile>qfontinfo.html</anchorfile>
+            <anchor>variableAxes</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10249,20 +10636,115 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>QFontVariableAxis</name>
+        <filename>qfontvariableaxis.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QFontVariableAxis &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>operator-eq</anchor>
+            <arglist>(const QFontVariableAxis &amp;axis)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QFontVariableAxis</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>QFontVariableAxis</anchor>
+            <arglist>(const QFontVariableAxis &amp;axis)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setDefaultValue</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>setDefaultValue</anchor>
+            <arglist>(qreal defaultValue)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setMaximumValue</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>setMaximumValue</anchor>
+            <arglist>(qreal maximumValue)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setMinimumValue</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>setMinimumValue</anchor>
+            <arglist>(qreal minimumValue)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setName</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>setName</anchor>
+            <arglist>(const QString &amp;name)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setTag</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>setTag</anchor>
+            <arglist>(QFont::Tag tag)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>~QFontVariableAxis</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>dtor.QFontVariableAxis</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QFont::Tag</type>
+            <name>tag</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>tag</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>name</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>name</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>qreal</type>
+            <name>defaultValue</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>defaultValue</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>qreal</type>
+            <name>maximumValue</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>maximumValue</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>qreal</type>
+            <name>minimumValue</name>
+            <anchorfile>qfontvariableaxis.html</anchorfile>
+            <anchor>minimumValue</anchor>
+            <arglist>() const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QGenericMatrix</name>
         <filename>qgenericmatrix.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qgenericmatrix.html</anchorfile>
-            <anchor>operator-lt-lt-8</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QGenericMatrix&lt;N, M, T&gt; &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qgenericmatrix.html</anchorfile>
-            <anchor>operator-gt-gt-5</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QGenericMatrix&lt;N, M, T&gt; &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10325,7 +10807,7 @@
             <type>QGenericMatrix&lt;N, M, T&gt;</type>
             <name>operator*</name>
             <anchorfile>qgenericmatrix.html</anchorfile>
-            <anchor>operator-2a-4</anchor>
+            <anchor>operator-2a-2</anchor>
             <arglist>(const QGenericMatrix&lt;N, M, T&gt; &amp;matrix, T factor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -10346,7 +10828,7 @@
             <type>QGenericMatrix&lt;N, M, T&gt;</type>
             <name>operator-</name>
             <anchorfile>qgenericmatrix.html</anchorfile>
-            <anchor>operator--3</anchor>
+            <anchor>operator--1</anchor>
             <arglist>(const QGenericMatrix&lt;N, M, T&gt; &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -13609,14 +14091,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qicon.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QIcon &amp;icon)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qicon.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QIcon &amp;icon)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -14342,14 +14824,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qimage.html</anchorfile>
-            <anchor>operator-lt-lt-10</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QImage &amp;image)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qimage.html</anchorfile>
-            <anchor>operator-gt-gt-7</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QImage &amp;image)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -14400,6 +14882,13 @@
             <anchorfile>qimage.html</anchorfile>
             <anchor>convertedToColorSpace-1</anchor>
             <arglist>(const QColorSpace &amp;colorSpace, QImage::Format format, Qt::ImageConversionFlags flags) &amp;&amp;</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QImage</type>
+            <name>flipped</name>
+            <anchorfile>qimage.html</anchorfile>
+            <anchor>flipped</anchor>
+            <arglist>(Qt::Orientations orient) &amp;&amp;</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
             <type>QImage</type>
@@ -14662,6 +15151,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>flip</name>
+            <anchorfile>qimage.html</anchorfile>
+            <anchor>flip</anchor>
+            <arglist>(Qt::Orientations orient)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>invertPixels</name>
             <anchorfile>qimage.html</anchorfile>
             <anchor>invertPixels</anchor>
@@ -14918,6 +15414,13 @@
             <anchorfile>qimage.html</anchorfile>
             <anchor>createMaskFromColor</anchor>
             <arglist>(QRgb color, Qt::MaskMode mode) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QImage</type>
+            <name>flipped</name>
+            <anchorfile>qimage.html</anchorfile>
+            <anchor>flipped-1</anchor>
+            <arglist>(Qt::Orientations orient) const &amp; const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QImage</type>
@@ -16527,6 +17030,13 @@
             <arglist>(QRect area)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>capabilitiesChanged</name>
+            <anchorfile>qinputdevice.html</anchorfile>
+            <anchor>capabilities-prop</anchor>
+            <arglist>(QInputDevice::Capabilities capabilities)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QInputDevice::Capabilities</type>
             <name>capabilities</name>
             <anchorfile>qinputdevice.html</anchorfile>
@@ -16544,7 +17054,7 @@
             <type>QRect</type>
             <name>availableVirtualGeometry</name>
             <anchorfile>qinputdevice.html</anchorfile>
-            <anchor>availableVirtualGeometry</anchor>
+            <anchor>availableVirtualGeometry-prop</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -16585,6 +17095,12 @@
             <name>DeviceTypes</name>
             <anchorfile>qinputdevice.html</anchorfile>
             <anchor>DeviceType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QRect">
+            <name>availableVirtualGeometry</name>
+            <anchorfile>qinputdevice.html</anchorfile>
+            <anchor>availableVirtualGeometry-prop</anchor>
             <arglist></arglist>
         </member>
     </compound>
@@ -16923,6 +17439,12 @@
         </member>
         <member kind="enumvalue">
             <name>Selection</name>
+            <anchorfile>qinputmethodevent.html</anchorfile>
+            <anchor>AttributeType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>MimeData</name>
             <anchorfile>qinputmethodevent.html</anchorfile>
             <anchor>AttributeType-enum</anchor>
             <arglist></arglist>
@@ -17703,14 +18225,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qkeysequence.html</anchorfile>
-            <anchor>operator-lt-lt-11</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QKeySequence &amp;sequence)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qkeysequence.html</anchorfile>
-            <anchor>operator-gt-gt-8</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QKeySequence &amp;sequence)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -17808,7 +18330,7 @@
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qkeysequence.html</anchorfile>
-            <anchor>qHash-2</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QKeySequence &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -17992,14 +18514,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QMatrix4x4 &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-gt-gt-10</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QMatrix4x4 &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -18041,49 +18563,49 @@
             <type>QMatrix4x4</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2a-11</anchor>
+            <anchor>operator-2a</anchor>
             <arglist>(const QMatrix4x4 &amp;m1, const QMatrix4x4 &amp;m2)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QMatrix4x4</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2a-16</anchor>
+            <anchor>operator-2a-5</anchor>
             <arglist>(const QMatrix4x4 &amp;matrix, float factor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QMatrix4x4</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2a-21</anchor>
+            <anchor>operator-2a-10</anchor>
             <arglist>(float factor, const QMatrix4x4 &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QMatrix4x4</type>
             <name>operator+</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2b-1</anchor>
+            <anchor>operator-2b</anchor>
             <arglist>(const QMatrix4x4 &amp;m1, const QMatrix4x4 &amp;m2)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QMatrix4x4</type>
             <name>operator-</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator--3</anchor>
+            <anchor>operator--1</anchor>
             <arglist>(const QMatrix4x4 &amp;m1, const QMatrix4x4 &amp;m2)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QMatrix4x4</type>
             <name>operator-</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator--2</anchor>
+            <anchor>operator-</anchor>
             <arglist>(const QMatrix4x4 &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QMatrix4x4</type>
             <name>operator/</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2f-1</anchor>
+            <anchor>operator-2f</anchor>
             <arglist>(const QMatrix4x4 &amp;matrix, float divisor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -18125,56 +18647,56 @@
             <type>QPoint</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4-obsolete.html</anchorfile>
-            <anchor>operator-2a-12</anchor>
+            <anchor>operator-2a-1</anchor>
             <arglist>(const QMatrix4x4 &amp;matrix, const QPoint &amp;point)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QPoint</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2a-17</anchor>
+            <anchor>operator-2a-6</anchor>
             <arglist>(const QPoint &amp;point, const QMatrix4x4 &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QPointF</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4-obsolete.html</anchorfile>
-            <anchor>operator-2a-13</anchor>
+            <anchor>operator-2a-2</anchor>
             <arglist>(const QMatrix4x4 &amp;matrix, const QPointF &amp;point)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QPointF</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2a-18</anchor>
+            <anchor>operator-2a-7</anchor>
             <arglist>(const QPointF &amp;point, const QMatrix4x4 &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QVector3D</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4-obsolete.html</anchorfile>
-            <anchor>operator-2a-14</anchor>
+            <anchor>operator-2a-3</anchor>
             <arglist>(const QMatrix4x4 &amp;matrix, const QVector3D &amp;vector)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QVector3D</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4-obsolete.html</anchorfile>
-            <anchor>operator-2a-19</anchor>
+            <anchor>operator-2a-8</anchor>
             <arglist>(const QVector3D &amp;vector, const QMatrix4x4 &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QVector4D</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2a-15</anchor>
+            <anchor>operator-2a-4</anchor>
             <arglist>(const QMatrix4x4 &amp;matrix, const QVector4D &amp;vector)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QVector4D</type>
             <name>operator*</name>
             <anchorfile>qmatrix4x4.html</anchorfile>
-            <anchor>operator-2a-20</anchor>
+            <anchor>operator-2a-9</anchor>
             <arglist>(const QVector4D &amp;vector, const QMatrix4x4 &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -19121,242 +19643,6 @@
             <name>value</name>
             <anchorfile>qnativegestureevent.html</anchorfile>
             <anchor>value</anchor>
-            <arglist>() const const</arglist>
-        </member>
-    </compound>
-    <compound kind="namespace">
-        <name>QNativeInterface</name>
-        <filename>qnativeinterface-sub-qtgui.html</filename>
-        <class>QNativeInterface::QAndroidOffscreenSurface</class>
-        <class>QNativeInterface::QAndroidScreen</class>
-        <class>QNativeInterface::QCocoaGLContext</class>
-        <class>QNativeInterface::QEGLContext</class>
-        <class>QNativeInterface::QGLXContext</class>
-        <class>QNativeInterface::QWGLContext</class>
-        <class>QNativeInterface::QWaylandApplication</class>
-        <class>QNativeInterface::QWaylandScreen</class>
-        <class>QNativeInterface::QWindowsScreen</class>
-        <class>QNativeInterface::QX11Application</class>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QAndroidOffscreenSurface</name>
-        <filename>qnativeinterface-qandroidoffscreensurface.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QAndroidScreen</name>
-        <filename>qnativeinterface-qandroidscreen.html</filename>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual int</type>
-            <name>displayId</name>
-            <anchorfile>qnativeinterface-qandroidscreen.html</anchorfile>
-            <anchor>displayId</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QCocoaGLContext</name>
-        <filename>qnativeinterface-qcocoaglcontext.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QOpenGLContext *</type>
-            <name>fromNative</name>
-            <anchorfile>qnativeinterface-qcocoaglcontext.html</anchorfile>
-            <anchor>fromNative</anchor>
-            <arglist>(NSOpenGLContext *context, QOpenGLContext *shareContext)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual NSOpenGLContext *</type>
-            <name>nativeContext</name>
-            <anchorfile>qnativeinterface-qcocoaglcontext.html</anchorfile>
-            <anchor>nativeContext</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QEGLContext</name>
-        <filename>qnativeinterface-qeglcontext.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QOpenGLContext *</type>
-            <name>fromNative</name>
-            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
-            <anchor>fromNative</anchor>
-            <arglist>(EGLContext context, EGLDisplay display, QOpenGLContext *shareContext)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual void</type>
-            <name>invalidateContext</name>
-            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
-            <anchor>invalidateContext</anchor>
-            <arglist>() = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual EGLConfig</type>
-            <name>config</name>
-            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
-            <anchor>config</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual EGLContext</type>
-            <name>nativeContext</name>
-            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
-            <anchor>nativeContext</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual EGLDisplay</type>
-            <name>display</name>
-            <anchorfile>qnativeinterface-qeglcontext.html</anchorfile>
-            <anchor>display</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QGLXContext</name>
-        <filename>qnativeinterface-qglxcontext.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QOpenGLContext *</type>
-            <name>fromNative</name>
-            <anchorfile>qnativeinterface-qglxcontext.html</anchorfile>
-            <anchor>fromNative</anchor>
-            <arglist>(int configBasedContext, QOpenGLContext *shareContext)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QOpenGLContext *</type>
-            <name>fromNative</name>
-            <anchorfile>qnativeinterface-qglxcontext.html</anchorfile>
-            <anchor>fromNative-1</anchor>
-            <arglist>(int visualBasedContext, void *visualInfo, QOpenGLContext *shareContext)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>int</type>
-            <name>nativeContext</name>
-            <anchorfile>qnativeinterface-qglxcontext.html</anchorfile>
-            <anchor>nativeContext</anchor>
-            <arglist>() const const</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QWGLContext</name>
-        <filename>qnativeinterface-qwglcontext.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>HMODULE</type>
-            <name>openGLModuleHandle</name>
-            <anchorfile>qnativeinterface-qwglcontext.html</anchorfile>
-            <anchor>openGLModuleHandle</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QOpenGLContext *</type>
-            <name>fromNative</name>
-            <anchorfile>qnativeinterface-qwglcontext.html</anchorfile>
-            <anchor>fromNative</anchor>
-            <arglist>(HGLRC context, HWND window, QOpenGLContext *shareContext)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual HGLRC</type>
-            <name>nativeContext</name>
-            <anchorfile>qnativeinterface-qwglcontext.html</anchorfile>
-            <anchor>nativeContext</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QWaylandApplication</name>
-        <filename>qnativeinterface-qwaylandapplication.html</filename>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual uint</type>
-            <name>lastInputSerial</name>
-            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
-            <anchor>lastInputSerial</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual wl_compositor *</type>
-            <name>compositor</name>
-            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
-            <anchor>compositor</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual wl_display *</type>
-            <name>display</name>
-            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
-            <anchor>display</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual wl_keyboard *</type>
-            <name>keyboard</name>
-            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
-            <anchor>keyboard</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual wl_pointer *</type>
-            <name>pointer</name>
-            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
-            <anchor>pointer</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual wl_seat *</type>
-            <name>lastInputSeat</name>
-            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
-            <anchor>lastInputSeat</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual wl_seat *</type>
-            <name>seat</name>
-            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
-            <anchor>seat</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual wl_touch *</type>
-            <name>touch</name>
-            <anchorfile>qnativeinterface-qwaylandapplication.html</anchorfile>
-            <anchor>touch</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QWaylandScreen</name>
-        <filename>qnativeinterface-qwaylandscreen.html</filename>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual wl_output *</type>
-            <name>output</name>
-            <anchorfile>qnativeinterface-qwaylandscreen.html</anchorfile>
-            <anchor>output</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QWindowsScreen</name>
-        <filename>qnativeinterface-qwindowsscreen.html</filename>
-        <member kind="function" protection="public" virtualness="pure" static="no">
-            <type>virtual HMONITOR</type>
-            <name>handle</name>
-            <anchorfile>qnativeinterface-qwindowsscreen.html</anchorfile>
-            <anchor>handle</anchor>
-            <arglist>() const const = 0</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QNativeInterface::QX11Application</name>
-        <filename>qnativeinterface-qx11application.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>int *</type>
-            <name>connection</name>
-            <anchorfile>qnativeinterface-qx11application.html</anchorfile>
-            <anchor>connection</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>int *</type>
-            <name>display</name>
-            <anchorfile>qnativeinterface-qx11application.html</anchorfile>
-            <anchor>display</anchor>
             <arglist>() const const</arglist>
         </member>
     </compound>
@@ -22782,14 +23068,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qpageranges.html</anchorfile>
-            <anchor>operator-lt-lt-14</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QPageRanges &amp;pageRanges)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qpageranges.html</anchorfile>
-            <anchor>operator-gt-gt-11</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QPageRanges &amp;pageRanges)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -25301,6 +25587,12 @@
             <anchor>CompositionMode-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>NCompositionModes</name>
+            <anchorfile>qpainter.html</anchorfile>
+            <anchor>CompositionMode-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="enumeration">
             <name>PixmapFragmentHint</name>
             <anchorfile>qpainter.html</anchorfile>
@@ -26275,7 +26567,21 @@
             <name>setBrush</name>
             <anchorfile>qpainter.html</anchorfile>
             <anchor>setBrush-1</anchor>
+            <arglist>(QColor color)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setBrush</name>
+            <anchorfile>qpainter.html</anchorfile>
+            <anchor>setBrush-2</anchor>
             <arglist>(Qt::BrushStyle style)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setBrush</name>
+            <anchorfile>qpainter.html</anchorfile>
+            <anchor>setBrush-3</anchor>
+            <arglist>(Qt::GlobalColor color)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -26765,14 +27071,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qpainterpath.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QPainterPath &amp;path)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qpainterpath.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QPainterPath &amp;path)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -26829,13 +27135,20 @@
             <name>QPainterPath</name>
             <anchorfile>qpainterpath.html</anchorfile>
             <anchor>QPainterPath-1</anchor>
-            <arglist>(const QPainterPath &amp;path)</arglist>
+            <arglist>(QPainterPath &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QPainterPath</name>
             <anchorfile>qpainterpath.html</anchorfile>
             <anchor>QPainterPath-2</anchor>
+            <arglist>(const QPainterPath &amp;path)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QPainterPath</name>
+            <anchorfile>qpainterpath.html</anchorfile>
+            <anchor>QPainterPath-3</anchor>
             <arglist>(const QPointF &amp;startPoint)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -27036,6 +27349,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setCachingEnabled</name>
+            <anchorfile>qpainterpath.html</anchorfile>
+            <anchor>setCachingEnabled</anchor>
+            <arglist>(bool enabled)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setElementPositionAt</name>
             <anchorfile>qpainterpath.html</anchorfile>
             <anchor>setElementPositionAt</anchor>
@@ -27162,6 +27482,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QPainterPath</type>
+            <name>trimmed</name>
+            <anchorfile>qpainterpath.html</anchorfile>
+            <anchor>trimmed</anchor>
+            <arglist>(qreal fromFraction, qreal toFraction, qreal offset) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QPainterPath</type>
             <name>united</name>
             <anchorfile>qpainterpath.html</anchorfile>
             <anchor>united</anchor>
@@ -27250,6 +27577,13 @@
             <anchorfile>qpainterpath.html</anchorfile>
             <anchor>intersects-1</anchor>
             <arglist>(const QRectF &amp;rectangle) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isCachingEnabled</name>
+            <anchorfile>qpainterpath.html</anchorfile>
+            <anchor>isCachingEnabled</anchor>
+            <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
@@ -27499,6 +27833,59 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>QPainterStateGuard</name>
+        <filename>qpainterstateguard.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QPainterStateGuard &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qpainterstateguard.html</anchorfile>
+            <anchor>operator-eq</anchor>
+            <arglist>(QPainterStateGuard &amp;&amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QPainterStateGuard</name>
+            <anchorfile>qpainterstateguard.html</anchorfile>
+            <anchor>QPainterStateGuard-1</anchor>
+            <arglist>(QPainter *painter, QPainterStateGuard::InitialState state)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QPainterStateGuard</name>
+            <anchorfile>qpainterstateguard.html</anchorfile>
+            <anchor>QPainterStateGuard</anchor>
+            <arglist>(QPainterStateGuard &amp;&amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>restore</name>
+            <anchorfile>qpainterstateguard.html</anchorfile>
+            <anchor>restore</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>save</name>
+            <anchorfile>qpainterstateguard.html</anchorfile>
+            <anchor>save</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>swap</name>
+            <anchorfile>qpainterstateguard.html</anchorfile>
+            <anchor>swap</anchor>
+            <arglist>(QPainterStateGuard &amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>~QPainterStateGuard</name>
+            <anchorfile>qpainterstateguard.html</anchorfile>
+            <anchor>dtor.QPainterStateGuard</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QPalette</name>
         <filename>qpalette.html</filename>
         <member kind="enumeration">
@@ -27695,14 +28082,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qpalette.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;s, const QPalette &amp;p)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qpalette.html</anchorfile>
-            <anchor>operator-gt-gt-13</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;s, QPalette &amp;p)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -28243,6 +28630,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setAuthor</name>
+            <anchorfile>qpdfwriter.html</anchorfile>
+            <anchor>setAuthor</anchor>
+            <arglist>(const QString &amp;author)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setColorModel</name>
             <anchorfile>qpdfwriter.html</anchorfile>
             <anchor>setColorModel</anchor>
@@ -28341,6 +28735,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QString</type>
+            <name>author</name>
+            <anchorfile>qpdfwriter.html</anchorfile>
+            <anchor>author</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
             <name>creator</name>
             <anchorfile>qpdfwriter.html</anchorfile>
             <anchor>creator</anchor>
@@ -28375,15 +28776,22 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qpen.html</anchorfile>
-            <anchor>operator-lt-lt-17</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QPen &amp;pen)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qpen.html</anchorfile>
-            <anchor>operator-gt-gt-14</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QPen &amp;pen)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QPen &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qpen.html</anchorfile>
+            <anchor>operator-eq-2</anchor>
+            <arglist>(QColor color)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QPen &amp;</type>
@@ -28391,6 +28799,13 @@
             <anchorfile>qpen.html</anchorfile>
             <anchor>operator-eq</anchor>
             <arglist>(QPen &amp;&amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QPen &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qpen.html</anchorfile>
+            <anchor>operator-eq-3</anchor>
+            <arglist>(Qt::PenStyle style)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QPen &amp;</type>
@@ -28646,14 +29061,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qpicture.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;s, const QPicture &amp;r)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qpicture.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;s, QPicture &amp;r)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -29261,14 +29676,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qpixmap.html</anchorfile>
-            <anchor>operator-lt-lt-19</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QPixmap &amp;pixmap)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qpixmap.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QPixmap &amp;pixmap)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -30131,14 +30546,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qpolygon.html</anchorfile>
-            <anchor>operator-lt-lt-20</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QPolygon &amp;polygon)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qpolygon.html</anchorfile>
-            <anchor>operator-gt-gt-17</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QPolygon &amp;polygon)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -30318,14 +30733,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qpolygonf.html</anchorfile>
-            <anchor>operator-lt-lt-21</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QPolygonF &amp;polygon)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qpolygonf.html</anchorfile>
-            <anchor>operator-gt-gt-18</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QPolygonF &amp;polygon)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -30462,14 +30877,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator-lt-lt-22</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QQuaternion &amp;quaternion)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator-gt-gt-19</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QQuaternion &amp;quaternion)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -30567,49 +30982,49 @@
             <type>QQuaternion</type>
             <name>operator*</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator-2a-3</anchor>
+            <anchor>operator-2a</anchor>
             <arglist>(const QQuaternion &amp;q1, const QQuaternion &amp;q2)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QQuaternion</type>
             <name>operator*</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator-2a-5</anchor>
+            <anchor>operator-2a-2</anchor>
             <arglist>(const QQuaternion &amp;quaternion, float factor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QQuaternion</type>
             <name>operator*</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator-2a-6</anchor>
+            <anchor>operator-2a-3</anchor>
             <arglist>(float factor, const QQuaternion &amp;quaternion)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QQuaternion</type>
             <name>operator+</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator-2b-1</anchor>
+            <anchor>operator-2b</anchor>
             <arglist>(const QQuaternion &amp;q1, const QQuaternion &amp;q2)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QQuaternion</type>
             <name>operator-</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator--3</anchor>
+            <anchor>operator--1</anchor>
             <arglist>(const QQuaternion &amp;q1, const QQuaternion &amp;q2)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QQuaternion</type>
             <name>operator-</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator--2</anchor>
+            <anchor>operator-</anchor>
             <arglist>(const QQuaternion &amp;quaternion)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QQuaternion</type>
             <name>operator/</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator-2f-1</anchor>
+            <anchor>operator-2f</anchor>
             <arglist>(const QQuaternion &amp;quaternion, float divisor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -30658,7 +31073,7 @@
             <type>QVector3D</type>
             <name>operator*</name>
             <anchorfile>qquaternion.html</anchorfile>
-            <anchor>operator-2a-4</anchor>
+            <anchor>operator-2a-1</anchor>
             <arglist>(const QQuaternion &amp;quaternion, const QVector3D &amp;vec)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -31125,7 +31540,7 @@
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qrawfont.html</anchorfile>
-            <anchor>qHash-3</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QRawFont &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -31425,14 +31840,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qregion.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;s, const QRegion &amp;r)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qregion.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;s, QRegion &amp;r)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -32612,6 +33027,36 @@
             <anchor>Feature-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>VariableRateShading</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>Feature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>VariableRateShadingMap</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>Feature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>VariableRateShadingMapWithTexture</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>Feature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>PerRenderTargetBlending</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>Feature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SampleVariables</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>Feature-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="enumeration">
             <name>Flag</name>
             <anchorfile>qrhi.html</anchorfile>
@@ -32806,6 +33251,12 @@
             <anchor>ResourceLimit-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>ShadingRateImageTileSize</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>ResourceLimit-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QByteArray</type>
             <name>pipelineCacheData</name>
@@ -32817,8 +33268,22 @@
             <type>QRhi *</type>
             <name>create</name>
             <anchorfile>qrhi.html</anchorfile>
-            <anchor>create</anchor>
+            <anchor>create-1</anchor>
             <arglist>(QRhi::Implementation impl, QRhiInitParams *params, QRhi::Flags flags, QRhiNativeHandles *importDevice)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QRhi *</type>
+            <name>create</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>create</anchor>
+            <arglist>(QRhi::Implementation impl, QRhiInitParams *params, QRhi::Flags flags, QRhiNativeHandles *importDevice, QRhiAdapter *adapter)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QRhi::AdapterList</type>
+            <name>enumerateAdapters</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>enumerateAdapters</anchor>
+            <arglist>(QRhi::Implementation impl, QRhiInitParams *params, QRhiNativeHandles *nativeHandles)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QRhi::FrameOpResult</type>
@@ -32902,6 +33367,13 @@
             <name>newShaderResourceBindings</name>
             <anchorfile>qrhi.html</anchorfile>
             <anchor>newShaderResourceBindings</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QRhiShadingRateMap *</type>
+            <name>newShadingRateMap</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>newShadingRateMap</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -33018,17 +33490,17 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
-            <name>runCleanup</name>
-            <anchorfile>qrhi.html</anchorfile>
-            <anchor>runCleanup</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
             <name>setPipelineCacheData</name>
             <anchorfile>qrhi.html</anchorfile>
             <anchor>setPipelineCacheData</anchor>
             <arglist>(const QByteArray &amp;data)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setQueueSubmitParams</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>setQueueSubmitParams</anchor>
+            <arglist>(QRhiNativeHandles *params)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
@@ -33036,6 +33508,13 @@
             <anchorfile>qrhi.html</anchorfile>
             <anchor>dtor.QRhi</anchor>
             <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;QSize&gt;</type>
+            <name>supportedShadingRates</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>supportedShadingRates</anchor>
+            <arglist>(int sampleCount) const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QList&lt;int&gt;</type>
@@ -33182,10 +33661,27 @@
             <arglist></arglist>
         </member>
         <member kind="typedef" type="">
+            <name>AdapterList</name>
+            <anchorfile>qrhi.html</anchorfile>
+            <anchor>AdapterList-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
             <name>QRhiShaderResourceBindingSet</name>
             <anchorfile>qrhi.html</anchorfile>
             <anchor>QRhiShaderResourceBindingSet-typedef</anchor>
             <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QRhiAdapter</name>
+        <filename>qrhiadapter.html</filename>
+        <member kind="function" protection="public" virtualness="pure" static="no">
+            <type>virtual QRhiDriverInfo</type>
+            <name>info</name>
+            <anchorfile>qrhiadapter.html</anchorfile>
+            <anchor>info</anchor>
+            <arglist>() const const = 0</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -33650,6 +34146,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setShadingRate</name>
+            <anchorfile>qrhicommandbuffer.html</anchorfile>
+            <anchor>setShadingRate</anchor>
+            <arglist>(const QSize &amp;coarsePixelSize)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setStencilRef</name>
             <anchorfile>qrhicommandbuffer.html</anchorfile>
             <anchor>setStencilRef</anchor>
@@ -33767,31 +34270,6 @@
         </member>
     </compound>
     <compound kind="class">
-        <name>QRhiD3D11InitParams</name>
-        <filename>qrhid3d11initparams.html</filename>
-        <base>QRhiInitParams</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiD3D11NativeHandles</name>
-        <filename>qrhid3d11nativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiD3D12CommandBufferNativeHandles</name>
-        <filename>qrhid3d12commandbuffernativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiD3D12InitParams</name>
-        <filename>qrhid3d12initparams.html</filename>
-        <base>QRhiInitParams</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiD3D12NativeHandles</name>
-        <filename>qrhid3d12nativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
-    </compound>
-    <compound kind="class">
         <name>QRhiDepthStencilClearValue</name>
         <filename>qrhidepthstencilclearvalue.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -33857,75 +34335,6 @@
             <anchor>stencilClearValue</anchor>
             <arglist>() const const</arglist>
         </member>
-    </compound>
-    <compound kind="class">
-        <name>QRhiDriverInfo</name>
-        <filename>qrhidriverinfo.html</filename>
-        <member kind="enumeration">
-            <name>DeviceType</name>
-            <anchorfile>qrhidriverinfo.html</anchorfile>
-            <anchor>DeviceType-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>UnknownDevice</name>
-            <anchorfile>qrhidriverinfo.html</anchorfile>
-            <anchor>DeviceType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>IntegratedDevice</name>
-            <anchorfile>qrhidriverinfo.html</anchorfile>
-            <anchor>DeviceType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DiscreteDevice</name>
-            <anchorfile>qrhidriverinfo.html</anchorfile>
-            <anchor>DeviceType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>ExternalDevice</name>
-            <anchorfile>qrhidriverinfo.html</anchorfile>
-            <anchor>DeviceType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>VirtualDevice</name>
-            <anchorfile>qrhidriverinfo.html</anchorfile>
-            <anchor>DeviceType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CpuDevice</name>
-            <anchorfile>qrhidriverinfo.html</anchorfile>
-            <anchor>DeviceType-enum</anchor>
-            <arglist></arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QRhiGles2InitParams</name>
-        <filename>qrhigles2initparams.html</filename>
-        <base>QRhiInitParams</base>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QOffscreenSurface *</type>
-            <name>newFallbackSurface</name>
-            <anchorfile>qrhigles2initparams.html</anchorfile>
-            <anchor>newFallbackSurface</anchor>
-            <arglist>(const QSurfaceFormat &amp;format)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QRhiGles2InitParams</name>
-            <anchorfile>qrhigles2initparams.html</anchorfile>
-            <anchor>QRhiGles2InitParams</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QRhiGles2NativeHandles</name>
-        <filename>qrhigles2nativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
     </compound>
     <compound kind="class">
         <name>QRhiGraphicsPipeline</name>
@@ -34217,6 +34626,12 @@
         </member>
         <member kind="enumvalue">
             <name>CompileShadersWithDebugInfo</name>
+            <anchorfile>qrhigraphicspipeline.html</anchorfile>
+            <anchor>Flag-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UsesShadingRate</name>
             <anchorfile>qrhigraphicspipeline.html</anchorfile>
             <anchor>Flag-enum</anchor>
             <arglist></arglist>
@@ -34783,39 +35198,6 @@
         <filename>qrhigraphicspipeline-targetblend.html</filename>
     </compound>
     <compound kind="class">
-        <name>QRhiInitParams</name>
-        <filename>qrhiinitparams.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QRhiMetalCommandBufferNativeHandles</name>
-        <filename>qrhimetalcommandbuffernativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiMetalInitParams</name>
-        <filename>qrhimetalinitparams.html</filename>
-        <base>QRhiInitParams</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiMetalNativeHandles</name>
-        <filename>qrhimetalnativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiNativeHandles</name>
-        <filename>qrhinativehandles.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QRhiNullInitParams</name>
-        <filename>qrhinullinitparams.html</filename>
-        <base>QRhiInitParams</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiNullNativeHandles</name>
-        <filename>qrhinullnativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
-    </compound>
-    <compound kind="class">
         <name>QRhiReadbackDescription</name>
         <filename>qrhireadbackdescription.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -34848,10 +35230,24 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setRect</name>
+            <anchorfile>qrhireadbackdescription.html</anchorfile>
+            <anchor>setRect</anchor>
+            <arglist>(const QRect &amp;rectangle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setTexture</name>
             <anchorfile>qrhireadbackdescription.html</anchorfile>
             <anchor>setTexture</anchor>
             <arglist>(QRhiTexture *tex)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QRect</type>
+            <name>rect</name>
+            <anchorfile>qrhireadbackdescription.html</anchorfile>
+            <anchor>rect</anchor>
+            <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QRhiTexture *</type>
@@ -34874,10 +35270,6 @@
             <anchor>level</anchor>
             <arglist>() const const</arglist>
         </member>
-    </compound>
-    <compound kind="class">
-        <name>QRhiReadbackResult</name>
-        <filename>qrhireadbackresult.html</filename>
     </compound>
     <compound kind="class">
         <name>QRhiRenderBuffer</name>
@@ -35160,6 +35552,12 @@
             <anchor>Type-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>ShadingRateMap</name>
+            <anchorfile>qrhiresource.html</anchorfile>
+            <anchor>Type-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>deleteLater</name>
@@ -35266,6 +35664,13 @@
             <type>void</type>
             <name>updateDynamicBuffer</name>
             <anchorfile>qrhiresourceupdatebatch.html</anchorfile>
+            <anchor>updateDynamicBuffer-1</anchor>
+            <arglist>(QRhiBuffer *buf, quint32 offset, QByteArray data)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>updateDynamicBuffer</name>
+            <anchorfile>qrhiresourceupdatebatch.html</anchorfile>
             <anchor>updateDynamicBuffer</anchor>
             <arglist>(QRhiBuffer *buf, quint32 offset, quint32 size, const void *data)</arglist>
         </member>
@@ -35274,7 +35679,21 @@
             <name>uploadStaticBuffer</name>
             <anchorfile>qrhiresourceupdatebatch.html</anchorfile>
             <anchor>uploadStaticBuffer-1</anchor>
+            <arglist>(QRhiBuffer *buf, QByteArray data)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>uploadStaticBuffer</name>
+            <anchorfile>qrhiresourceupdatebatch.html</anchorfile>
+            <anchor>uploadStaticBuffer-2</anchor>
             <arglist>(QRhiBuffer *buf, const void *data)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>uploadStaticBuffer</name>
+            <anchorfile>qrhiresourceupdatebatch.html</anchorfile>
+            <anchor>uploadStaticBuffer-3</anchor>
+            <arglist>(QRhiBuffer *buf, quint32 offset, QByteArray data)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -35813,7 +36232,7 @@
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qrhishaderresourcebinding.html</anchorfile>
-            <anchor>qHash-4</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QRhiShaderResourceBinding &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -36034,8 +36453,35 @@
         </member>
     </compound>
     <compound kind="class">
-        <name>QRhiStats</name>
-        <filename>qrhistats.html</filename>
+        <name>QRhiShadingRateMap</name>
+        <filename>qrhishadingratemap.html</filename>
+        <base>QRhiResource</base>
+        <class>QRhiShadingRateMap::NativeShadingRateMap</class>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual bool</type>
+            <name>createFrom</name>
+            <anchorfile>qrhishadingratemap.html</anchorfile>
+            <anchor>createFrom</anchor>
+            <arglist>(QRhiShadingRateMap::NativeShadingRateMap src)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual bool</type>
+            <name>createFrom</name>
+            <anchorfile>qrhishadingratemap.html</anchorfile>
+            <anchor>createFrom-1</anchor>
+            <arglist>(QRhiTexture *src)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual QRhiResource::Type</type>
+            <name>resourceType</name>
+            <anchorfile>qrhishadingratemap.html</anchorfile>
+            <anchor>resourceType</anchor>
+            <arglist>() const const override</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QRhiShadingRateMap::NativeShadingRateMap</name>
+        <filename>qrhishadingratemap-nativeshadingratemap.html</filename>
     </compound>
     <compound kind="class">
         <name>QRhiSwapChain</name>
@@ -36228,6 +36674,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setShadingRateMap</name>
+            <anchorfile>qrhiswapchain.html</anchorfile>
+            <anchor>setShadingRateMap</anchor>
+            <arglist>(QRhiShadingRateMap *map)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setWindow</name>
             <anchorfile>qrhiswapchain.html</anchorfile>
             <anchor>setWindow</anchor>
@@ -36253,6 +36706,13 @@
             <anchorfile>qrhiswapchain.html</anchorfile>
             <anchor>resourceType</anchor>
             <arglist>() const const override</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QRhiShadingRateMap *</type>
+            <name>shadingRateMap</name>
+            <anchorfile>qrhiswapchain.html</anchorfile>
+            <anchor>shadingRateMap</anchor>
+            <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QRhiSwapChain::Flags</type>
@@ -36302,48 +36762,6 @@
             <anchor>Flag-enum</anchor>
             <arglist></arglist>
         </member>
-    </compound>
-    <compound kind="class">
-        <name>QRhiSwapChainHdrInfo</name>
-        <filename>qrhiswapchainhdrinfo.html</filename>
-        <member kind="enumeration">
-            <name>LimitsType</name>
-            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
-            <anchor>LimitsType-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>LuminanceInNits</name>
-            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
-            <anchor>LimitsType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>ColorComponentValue</name>
-            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
-            <anchor>LimitsType-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>LuminanceBehavior</name>
-            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
-            <anchor>LuminanceBehavior-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>SceneReferred</name>
-            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
-            <anchor>LuminanceBehavior-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DisplayReferred</name>
-            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
-            <anchor>LuminanceBehavior-enum</anchor>
-            <arglist></arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QRhiSwapChainProxyData</name>
-        <filename>qrhiswapchainproxydata.html</filename>
     </compound>
     <compound kind="class">
         <name>QRhiSwapChainRenderTarget</name>
@@ -36453,6 +36871,12 @@
             <anchor>Flag-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>UsedAsShadingRateMap</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Flag-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="enumeration">
             <name>Format</name>
             <anchorfile>qrhitexture.html</anchorfile>
@@ -36537,6 +36961,54 @@
             <arglist></arglist>
         </member>
         <member kind="enumvalue">
+            <name>R8SI</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>R32SI</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>RG32SI</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>RGBA32SI</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>R8UI</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>R32UI</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>RG32UI</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>RGBA32UI</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
             <name>D16</name>
             <anchorfile>qrhitexture.html</anchorfile>
             <anchor>Format-enum</anchor>
@@ -36556,6 +37028,12 @@
         </member>
         <member kind="enumvalue">
             <name>D32F</name>
+            <anchorfile>qrhitexture.html</anchorfile>
+            <anchor>Format-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>D32FS8</name>
             <anchorfile>qrhitexture.html</anchorfile>
             <anchor>Format-enum</anchor>
             <arglist></arglist>
@@ -37146,10 +37624,24 @@
             <arglist>(QRhiTexture *texture)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setShadingRateMap</name>
+            <anchorfile>qrhitexturerendertargetdescription.html</anchorfile>
+            <anchor>setShadingRateMap</anchor>
+            <arglist>(QRhiShadingRateMap *map)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QRhiRenderBuffer *</type>
             <name>depthStencilBuffer</name>
             <anchorfile>qrhitexturerendertargetdescription.html</anchorfile>
             <anchor>depthStencilBuffer</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QRhiShadingRateMap *</type>
+            <name>shadingRateMap</name>
+            <anchorfile>qrhitexturerendertargetdescription.html</anchorfile>
+            <anchor>shadingRateMap</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -38008,40 +38500,6 @@
             <anchor>viewport</anchor>
             <arglist>() const const</arglist>
         </member>
-    </compound>
-    <compound kind="class">
-        <name>QRhiVulkanCommandBufferNativeHandles</name>
-        <filename>qrhivulkancommandbuffernativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiVulkanInitParams</name>
-        <filename>qrhivulkaninitparams.html</filename>
-        <base>QRhiInitParams</base>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QByteArrayList</type>
-            <name>preferredExtensionsForImportedDevice</name>
-            <anchorfile>qrhivulkaninitparams.html</anchorfile>
-            <anchor>preferredExtensionsForImportedDevice</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QByteArrayList</type>
-            <name>preferredInstanceExtensions</name>
-            <anchorfile>qrhivulkaninitparams.html</anchorfile>
-            <anchor>preferredInstanceExtensions</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QRhiVulkanNativeHandles</name>
-        <filename>qrhivulkannativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
-    </compound>
-    <compound kind="class">
-        <name>QRhiVulkanRenderPassNativeHandles</name>
-        <filename>qrhivulkanrenderpassnativehandles.html</filename>
-        <base>QRhiNativeHandles</base>
     </compound>
     <compound kind="class">
         <name>QScreen</name>
@@ -38926,6 +39384,12 @@
             <anchor>Variant-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>HdrCapableFragmentShader</name>
+            <anchorfile>qshader.html</anchorfile>
+            <anchor>Variant-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QShader &amp;</type>
             <name>operator=</name>
@@ -38972,21 +39436,21 @@
             <type>bool</type>
             <name>operator!=</name>
             <anchorfile>qshader.html</anchorfile>
-            <anchor>operator-not-eq-1</anchor>
+            <anchor>operator-not-eq</anchor>
             <arglist>(const QShader &amp;lhs, const QShader &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshader.html</anchorfile>
-            <anchor>operator-eq-eq-1</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShader &amp;lhs, const QShader &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qshader.html</anchorfile>
-            <anchor>qHash-1</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QShader &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -39178,21 +39642,21 @@
             <type>bool</type>
             <name>operator!=</name>
             <anchorfile>qshadercode.html</anchorfile>
-            <anchor>operator-not-eq-2</anchor>
+            <anchor>operator-not-eq</anchor>
             <arglist>(const QShaderCode &amp;lhs, const QShaderCode &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshadercode.html</anchorfile>
-            <anchor>operator-eq-eq-2</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderCode &amp;lhs, const QShaderCode &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qshadercode.html</anchorfile>
-            <anchor>qHash-6</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QShaderCode &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -40247,7 +40711,7 @@
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderdescription.html</anchorfile>
-            <anchor>operator-eq-eq-1</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderDescription &amp;lhs, const QShaderDescription &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -40396,7 +40860,7 @@
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderdescription-blockvariable.html</anchorfile>
-            <anchor>operator-eq-eq-4</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderDescription::BlockVariable &amp;lhs, const QShaderDescription::BlockVariable &amp;rhs)</arglist>
         </member>
     </compound>
@@ -40407,7 +40871,7 @@
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderdescription-builtinvariable.html</anchorfile>
-            <anchor>operator-eq-eq-5</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderDescription::BuiltinVariable &amp;lhs, const QShaderDescription::BuiltinVariable &amp;rhs)</arglist>
         </member>
     </compound>
@@ -40418,7 +40882,7 @@
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderdescription-inoutvariable.html</anchorfile>
-            <anchor>operator-eq-eq-6</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderDescription::InOutVariable &amp;lhs, const QShaderDescription::InOutVariable &amp;rhs)</arglist>
         </member>
     </compound>
@@ -40429,7 +40893,7 @@
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderdescription-pushconstantblock.html</anchorfile>
-            <anchor>operator-eq-eq-7</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderDescription::PushConstantBlock &amp;lhs, const QShaderDescription::PushConstantBlock &amp;rhs)</arglist>
         </member>
     </compound>
@@ -40440,7 +40904,7 @@
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderdescription-storageblock.html</anchorfile>
-            <anchor>operator-eq-eq-8</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderDescription::StorageBlock &amp;lhs, const QShaderDescription::StorageBlock &amp;rhs)</arglist>
         </member>
     </compound>
@@ -40451,7 +40915,7 @@
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderdescription-uniformblock.html</anchorfile>
-            <anchor>operator-eq-eq-9</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderDescription::UniformBlock &amp;lhs, const QShaderDescription::UniformBlock &amp;rhs)</arglist>
         </member>
     </compound>
@@ -40476,7 +40940,7 @@
             <type>bool</type>
             <name>operator!=</name>
             <anchorfile>qshaderkey.html</anchorfile>
-            <anchor>operator-not-eq-3</anchor>
+            <anchor>operator-not-eq</anchor>
             <arglist>(const QShaderKey &amp;lhs, const QShaderKey &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -40490,14 +40954,14 @@
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderkey.html</anchorfile>
-            <anchor>operator-eq-eq-10</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderKey &amp;lhs, const QShaderKey &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qshaderkey.html</anchorfile>
-            <anchor>qHash-7</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QShaderKey &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -40575,21 +41039,21 @@
             <type>bool</type>
             <name>operator!=</name>
             <anchorfile>qshaderversion.html</anchorfile>
-            <anchor>operator-not-eq-4</anchor>
+            <anchor>operator-not-eq</anchor>
             <arglist>(const QShaderVersion &amp;lhs, const QShaderVersion &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>operator&lt;</name>
             <anchorfile>qshaderversion.html</anchorfile>
-            <anchor>operator-lt-1</anchor>
+            <anchor>operator-lt</anchor>
             <arglist>(const QShaderVersion &amp;lhs, const QShaderVersion &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qshaderversion.html</anchorfile>
-            <anchor>operator-eq-eq-11</anchor>
+            <anchor>operator-eq-eq</anchor>
             <arglist>(const QShaderVersion &amp;lhs, const QShaderVersion &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -41016,14 +41480,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qstandarditem.html</anchorfile>
-            <anchor>operator-lt-lt-24</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;out, const QStandardItem &amp;item)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qstandarditem.html</anchorfile>
-            <anchor>operator-gt-gt-21</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;in, QStandardItem &amp;item)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -42463,6 +42927,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
+            <name>menuSelectionWraps</name>
+            <anchorfile>qstylehints.html</anchorfile>
+            <anchor>menuSelectionWraps-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
             <name>setFocusOnTouchRelease</name>
             <anchorfile>qstylehints.html</anchorfile>
             <anchor>setFocusOnTouchRelease-prop</anchor>
@@ -42508,6 +42979,13 @@
             <name>useRtlExtensions</name>
             <anchorfile>qstylehints.html</anchorfile>
             <anchor>useRtlExtensions-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>const QAccessibilityHints *</type>
+            <name>accessibility</name>
+            <anchorfile>qstylehints.html</anchorfile>
+            <anchor>accessibility-prop</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -42615,6 +43093,12 @@
             <anchor>keyboardAutoRepeatRateF-prop</anchor>
             <arglist>() const const</arglist>
         </member>
+        <member kind="property" type="const QAccessibilityHints*">
+            <name>accessibility</name>
+            <anchorfile>qstylehints.html</anchorfile>
+            <anchor>accessibility-prop</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="property" type="Qt::ColorScheme">
             <name>colorScheme</name>
             <anchorfile>qstylehints.html</anchorfile>
@@ -42655,6 +43139,12 @@
             <name>keyboardInputInterval</name>
             <anchorfile>qstylehints.html</anchorfile>
             <anchor>keyboardInputInterval-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="bool">
+            <name>menuSelectionWraps</name>
+            <anchorfile>qstylehints.html</anchorfile>
+            <anchor>menuSelectionWraps-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="int">
@@ -43275,13 +43765,6 @@
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QPair&lt;int, int&gt;</type>
-            <name>version</name>
-            <anchorfile>qsurfaceformat.html</anchorfile>
-            <anchor>version</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QSurfaceFormat::FormatOptions</type>
             <name>options</name>
             <anchorfile>qsurfaceformat.html</anchorfile>
@@ -43405,6 +43888,13 @@
             <name>swapInterval</name>
             <anchorfile>qsurfaceformat.html</anchorfile>
             <anchor>swapInterval</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::pair&lt;int, int&gt;</type>
+            <name>version</name>
+            <anchorfile>qsurfaceformat.html</anchorfile>
+            <anchor>version</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="typedef" type="QSurfaceFormat::FormatOption">
@@ -45690,6 +46180,29 @@
             <name>FindWholeWords</name>
             <anchorfile>qtextdocument.html</anchorfile>
             <anchor>FindFlag-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>MarkdownFeature</name>
+            <anchorfile>qtextdocument.html</anchorfile>
+            <anchor>MarkdownFeature-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>MarkdownNoHTML</name>
+            <anchorfile>qtextdocument.html</anchorfile>
+            <anchor>MarkdownFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>MarkdownDialectCommonMark</name>
+            <anchorfile>qtextdocument.html</anchorfile>
+            <anchor>MarkdownFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>MarkdownDialectGitHub</name>
+            <anchorfile>qtextdocument.html</anchorfile>
+            <anchor>MarkdownFeature-enum</anchor>
             <arglist></arglist>
         </member>
         <member kind="enumeration">
@@ -49060,7 +49573,7 @@
             <type>QList&lt;QGlyphRun&gt;</type>
             <name>glyphRuns</name>
             <anchorfile>qtextlayout.html</anchorfile>
-            <anchor>glyphRuns-1</anchor>
+            <anchor>glyphRuns</anchor>
             <arglist>(int from, int length) const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -49903,6 +50416,18 @@
         </member>
         <member kind="enumvalue">
             <name>ShowDocumentTerminator</name>
+            <anchorfile>qtextoption.html</anchorfile>
+            <anchor>Flag-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>ShowDefaultIgnorables</name>
+            <anchorfile>qtextoption.html</anchorfile>
+            <anchor>Flag-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DisableEmojiParsing</name>
             <anchorfile>qtextoption.html</anchorfile>
             <anchor>Flag-enum</anchor>
             <arglist></arglist>
@@ -50928,14 +51453,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qtransform.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QTransform &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qtransform.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QTransform &amp;matrix)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -51124,7 +51649,7 @@
             <type>bool</type>
             <name>qFuzzyCompare</name>
             <anchorfile>qtransform.html</anchorfile>
-            <anchor>qFuzzyCompare-1</anchor>
+            <anchor>qFuzzyCompare</anchor>
             <arglist>(const QTransform &amp;t1, const QTransform &amp;t2)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -51152,7 +51677,7 @@
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qtransform.html</anchorfile>
-            <anchor>qHash-8</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QTransform &amp;key, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -52146,7 +52671,7 @@
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qvector2d.html</anchorfile>
-            <anchor>operator-gt-gt-23</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QVector2D &amp;vector)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -52451,14 +52976,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qvector3d.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, QVector3D vector)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qvector3d.html</anchorfile>
-            <anchor>operator-gt-gt-24</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QVector3D &amp;vector)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -52833,14 +53358,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qvector4d.html</anchorfile>
-            <anchor>operator-lt-lt-2</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, QVector4D vector)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qvector4d.html</anchorfile>
-            <anchor>operator-gt-gt-25</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QVector4D &amp;vector)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -53185,31 +53710,6 @@
         <filename>qvulkandevicefunctions.html</filename>
     </compound>
     <compound kind="class">
-        <name>QVulkanExtension</name>
-        <filename>qvulkanextension.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>operator!=</name>
-            <anchorfile>qvulkanextension.html</anchorfile>
-            <anchor>operator-not-eq-5</anchor>
-            <arglist>(const QVulkanExtension &amp;lhs, const QVulkanExtension &amp;rhs)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>operator==</name>
-            <anchorfile>qvulkanextension.html</anchorfile>
-            <anchor>operator-eq-eq-12</anchor>
-            <arglist>(const QVulkanExtension &amp;lhs, const QVulkanExtension &amp;rhs)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>size_t</type>
-            <name>qHash</name>
-            <anchorfile>qvulkanextension.html</anchorfile>
-            <anchor>qHash-9</anchor>
-            <arglist>(const QVulkanExtension &amp;key, size_t seed)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
         <name>QVulkanFunctions</name>
         <filename>qvulkanfunctions.html</filename>
     </compound>
@@ -53550,31 +54050,6 @@
             <anchorfile>qvulkaninstance.html</anchorfile>
             <anchor>DebugUtilsFilter-typedef</anchor>
             <arglist></arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QVulkanLayer</name>
-        <filename>qvulkanlayer.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>operator!=</name>
-            <anchorfile>qvulkanlayer.html</anchorfile>
-            <anchor>operator-not-eq-6</anchor>
-            <arglist>(const QVulkanLayer &amp;lhs, const QVulkanLayer &amp;rhs)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>operator==</name>
-            <anchorfile>qvulkanlayer.html</anchorfile>
-            <anchor>operator-eq-eq-13</anchor>
-            <arglist>(const QVulkanLayer &amp;lhs, const QVulkanLayer &amp;rhs)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>size_t</type>
-            <name>qHash</name>
-            <anchorfile>qvulkanlayer.html</anchorfile>
-            <anchor>qHash-10</anchor>
-            <arglist>(const QVulkanLayer &amp;key, size_t seed)</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -54275,6 +54750,13 @@
             <anchor>exposeEvent</anchor>
             <arglist>(QExposeEvent *ev)</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>flagsChanged</name>
+            <anchorfile>qwindow.html</anchorfile>
+            <anchor>flags-prop</anchor>
+            <arglist>(Qt::WindowFlags flags)</arglist>
+        </member>
         <member kind="function" protection="protected" virtualness="virtual" static="no">
             <type>virtual void</type>
             <name>focusInEvent</name>
@@ -54470,6 +54952,13 @@
             <anchorfile>qwindow.html</anchorfile>
             <anchor>resizeEvent</anchor>
             <arglist>(QResizeEvent *ev)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>safeAreaMarginsChanged</name>
+            <anchorfile>qwindow.html</anchorfile>
+            <anchor>safeAreaMarginsChanged</anchor>
+            <arglist>(QMargins margins)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -54882,6 +55371,13 @@
             <name>frameMargins</name>
             <anchorfile>qwindow.html</anchorfile>
             <anchor>frameMargins</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QMargins</type>
+            <name>safeAreaMargins</name>
+            <anchorfile>qwindow.html</anchorfile>
+            <anchor>safeAreaMargins</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
@@ -55402,22 +55898,270 @@
             <arglist>(const FORMATETC &amp;formatetc, const QMimeData *mimeData, STGMEDIUM *pmedium) const const = 0</arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>Qt</name>
-        <filename>qt-sub-qtgui.html</filename>
+    <compound kind="class">
+        <name>QRhiD3D11InitParams</name>
+        <filename>qrhid3d11initparams.html</filename>
+        <base>QRhiInitParams</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiD3D11NativeHandles</name>
+        <filename>qrhid3d11nativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiD3D12CommandBufferNativeHandles</name>
+        <filename>qrhid3d12commandbuffernativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiD3D12InitParams</name>
+        <filename>qrhid3d12initparams.html</filename>
+        <base>QRhiInitParams</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiD3D12NativeHandles</name>
+        <filename>qrhid3d12nativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiDriverInfo</name>
+        <filename>qrhidriverinfo.html</filename>
+        <member kind="enumeration">
+            <name>DeviceType</name>
+            <anchorfile>qrhidriverinfo.html</anchorfile>
+            <anchor>DeviceType-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>UnknownDevice</name>
+            <anchorfile>qrhidriverinfo.html</anchorfile>
+            <anchor>DeviceType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>IntegratedDevice</name>
+            <anchorfile>qrhidriverinfo.html</anchorfile>
+            <anchor>DeviceType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DiscreteDevice</name>
+            <anchorfile>qrhidriverinfo.html</anchorfile>
+            <anchor>DeviceType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>ExternalDevice</name>
+            <anchorfile>qrhidriverinfo.html</anchorfile>
+            <anchor>DeviceType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>VirtualDevice</name>
+            <anchorfile>qrhidriverinfo.html</anchorfile>
+            <anchor>DeviceType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CpuDevice</name>
+            <anchorfile>qrhidriverinfo.html</anchorfile>
+            <anchor>DeviceType-enum</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QRhiGles2InitParams</name>
+        <filename>qrhigles2initparams.html</filename>
+        <base>QRhiInitParams</base>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QOffscreenSurface *</type>
+            <name>newFallbackSurface</name>
+            <anchorfile>qrhigles2initparams.html</anchorfile>
+            <anchor>newFallbackSurface</anchor>
+            <arglist>(const QSurfaceFormat &amp;format)</arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QString</type>
-            <name>convertFromPlainText</name>
-            <anchorfile>qt-sub-qtgui.html</anchorfile>
-            <anchor>convertFromPlainText</anchor>
-            <arglist>(const QString &amp;plain, Qt::WhiteSpaceMode mode)</arglist>
+            <type></type>
+            <name>QRhiGles2InitParams</name>
+            <anchorfile>qrhigles2initparams.html</anchorfile>
+            <anchor>QRhiGles2InitParams</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QRhiGles2NativeHandles</name>
+        <filename>qrhigles2nativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiInitParams</name>
+        <filename>qrhiinitparams.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QRhiMetalCommandBufferNativeHandles</name>
+        <filename>qrhimetalcommandbuffernativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiMetalInitParams</name>
+        <filename>qrhimetalinitparams.html</filename>
+        <base>QRhiInitParams</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiMetalNativeHandles</name>
+        <filename>qrhimetalnativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiNativeHandles</name>
+        <filename>qrhinativehandles.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QRhiNullInitParams</name>
+        <filename>qrhinullinitparams.html</filename>
+        <base>QRhiInitParams</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiNullNativeHandles</name>
+        <filename>qrhinullnativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiReadbackResult</name>
+        <filename>qrhireadbackresult.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QRhiStats</name>
+        <filename>qrhistats.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QRhiSwapChainHdrInfo</name>
+        <filename>qrhiswapchainhdrinfo.html</filename>
+        <member kind="enumeration">
+            <name>LimitsType</name>
+            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
+            <anchor>LimitsType-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>LuminanceInNits</name>
+            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
+            <anchor>LimitsType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>ColorComponentValue</name>
+            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
+            <anchor>LimitsType-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>LuminanceBehavior</name>
+            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
+            <anchor>LuminanceBehavior-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>SceneReferred</name>
+            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
+            <anchor>LuminanceBehavior-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DisplayReferred</name>
+            <anchorfile>qrhiswapchainhdrinfo.html</anchorfile>
+            <anchor>LuminanceBehavior-enum</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QRhiSwapChainProxyData</name>
+        <filename>qrhiswapchainproxydata.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QRhiVulkanCommandBufferNativeHandles</name>
+        <filename>qrhivulkancommandbuffernativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiVulkanInitParams</name>
+        <filename>qrhivulkaninitparams.html</filename>
+        <base>QRhiInitParams</base>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QByteArrayList</type>
+            <name>preferredExtensionsForImportedDevice</name>
+            <anchorfile>qrhivulkaninitparams.html</anchorfile>
+            <anchor>preferredExtensionsForImportedDevice</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QByteArrayList</type>
+            <name>preferredInstanceExtensions</name>
+            <anchorfile>qrhivulkaninitparams.html</anchorfile>
+            <anchor>preferredInstanceExtensions</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QRhiVulkanNativeHandles</name>
+        <filename>qrhivulkannativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiVulkanQueueSubmitParams</name>
+        <filename>qrhivulkanqueuesubmitparams.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QRhiVulkanRenderPassNativeHandles</name>
+        <filename>qrhivulkanrenderpassnativehandles.html</filename>
+        <base>QRhiNativeHandles</base>
+    </compound>
+    <compound kind="class">
+        <name>QVulkanExtension</name>
+        <filename>qvulkanextension.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>operator!=</name>
+            <anchorfile>qvulkanextension.html</anchorfile>
+            <anchor>operator-not-eq</anchor>
+            <arglist>(const QVulkanExtension &amp;lhs, const QVulkanExtension &amp;rhs)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
-            <name>mightBeRichText</name>
-            <anchorfile>qt-sub-qtgui.html</anchorfile>
-            <anchor>mightBeRichText</anchor>
-            <arglist>(QAnyStringView text)</arglist>
+            <name>operator==</name>
+            <anchorfile>qvulkanextension.html</anchorfile>
+            <anchor>operator-eq-eq</anchor>
+            <arglist>(const QVulkanExtension &amp;lhs, const QVulkanExtension &amp;rhs)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>size_t</type>
+            <name>qHash</name>
+            <anchorfile>qvulkanextension.html</anchorfile>
+            <anchor>qHash</anchor>
+            <arglist>(const QVulkanExtension &amp;key, size_t seed)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QVulkanLayer</name>
+        <filename>qvulkanlayer.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>operator!=</name>
+            <anchorfile>qvulkanlayer.html</anchorfile>
+            <anchor>operator-not-eq</anchor>
+            <arglist>(const QVulkanLayer &amp;lhs, const QVulkanLayer &amp;rhs)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>operator==</name>
+            <anchorfile>qvulkanlayer.html</anchorfile>
+            <anchor>operator-eq-eq</anchor>
+            <arglist>(const QVulkanLayer &amp;lhs, const QVulkanLayer &amp;rhs)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>size_t</type>
+            <name>qHash</name>
+            <anchorfile>qvulkanlayer.html</anchorfile>
+            <anchor>qHash</anchor>
+            <arglist>(const QVulkanLayer &amp;key, size_t seed)</arglist>
         </member>
     </compound>
 </tagfile>

@@ -1,510 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
     <compound kind="class">
-        <name>QtQuick3D.Effects.AdditiveColorGradient</name>
-        <filename>qml-qtquick3d-effects-additivecolorgradient.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.Affector3D</name>
-        <filename>qml-qtquick3d-particles3d-affector3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.Attractor3D</name>
-        <filename>qml-qtquick3d-particles3d-attractor3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.AxisHelper</name>
-        <filename>qml-qtquick3d-helpers-axishelper.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.BakedLightmap</name>
-        <filename>qml-qtquick3d-bakedlightmap.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.Blur</name>
-        <filename>qml-qtquick3d-effects-blur.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.BrushStrokes</name>
-        <filename>qml-qtquick3d-effects-brushstrokes.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Buffer</name>
-        <filename>qml-qtquick3d-buffer.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.BufferInput</name>
-        <filename>qml-qtquick3d-bufferinput.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Camera</name>
-        <filename>qml-qtquick3d-camera.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>lookAt</name>
-            <anchorfile>qml-qtquick3d-camera.html</anchorfile>
-            <anchor>lookAt-method</anchor>
-            <arglist>(QtQuick3D::Node node)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>lookAt</name>
-            <anchorfile>qml-qtquick3d-camera.html</anchorfile>
-            <anchor>lookAt-method</anchor>
-            <arglist>(vector3d scenePos)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapFromViewport</name>
-            <anchorfile>qml-qtquick3d-camera.html</anchorfile>
-            <anchor>mapFromViewport-method</anchor>
-            <arglist>(vector3d viewportPos)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapToViewport</name>
-            <anchorfile>qml-qtquick3d-camera.html</anchorfile>
-            <anchor>mapToViewport-method</anchor>
-            <arglist>(vector3d scenePos)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.ChromaticAberration</name>
-        <filename>qml-qtquick3d-effects-chromaticaberration.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.ColorMaster</name>
-        <filename>qml-qtquick3d-effects-colormaster.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Command</name>
-        <filename>qml-qtquick3d-command.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.CubeMapTexture</name>
-        <filename>qml-qtquick3d-cubemaptexture.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.CustomCamera</name>
-        <filename>qml-qtquick3d-customcamera.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.CustomMaterial</name>
-        <filename>qml-qtquick3d-custommaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.DebugSettings</name>
-        <filename>qml-qtquick3d-debugsettings.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.DebugView</name>
-        <filename>qml-qtquick3d-helpers-debugview.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.DefaultMaterial</name>
-        <filename>qml-qtquick3d-defaultmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.DepthOfFieldHQBlur</name>
-        <filename>qml-qtquick3d-effects-depthoffieldhqblur.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.Desaturate</name>
-        <filename>qml-qtquick3d-effects-desaturate.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.Direction3D</name>
-        <filename>qml-qtquick3d-particles3d-direction3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.DirectionalLight</name>
-        <filename>qml-qtquick3d-directionallight.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.DistortionRipple</name>
-        <filename>qml-qtquick3d-effects-distortionripple.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.DistortionSphere</name>
-        <filename>qml-qtquick3d-effects-distortionsphere.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.DistortionSpiral</name>
-        <filename>qml-qtquick3d-effects-distortionspiral.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.DynamicBurst3D</name>
-        <filename>qml-qtquick3d-particles3d-dynamicburst3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.EdgeDetect</name>
-        <filename>qml-qtquick3d-effects-edgedetect.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effect</name>
-        <filename>qml-qtquick3d-effect.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.Emboss</name>
-        <filename>qml-qtquick3d-effects-emboss.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.EmitBurst3D</name>
-        <filename>qml-qtquick3d-particles3d-emitburst3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.ExtendedSceneEnvironment</name>
-        <filename>qml-qtquick3d-helpers-extendedsceneenvironment.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.FileInstancing</name>
-        <filename>qml-qtquick3d-fileinstancing.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.Flip</name>
-        <filename>qml-qtquick3d-effects-flip.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Fog</name>
-        <filename>qml-qtquick3d-fog.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.FrustumCamera</name>
-        <filename>qml-qtquick3d-frustumcamera.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.Fxaa</name>
-        <filename>qml-qtquick3d-effects-fxaa.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.GaussianBlur</name>
-        <filename>qml-qtquick3d-effects-gaussianblur.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Geometry</name>
-        <filename>qml-qtquick3d-geometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.Gravity3D</name>
-        <filename>qml-qtquick3d-particles3d-gravity3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.GridGeometry</name>
-        <filename>qml-qtquick3d-helpers-gridgeometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.HDRBloomTonemap</name>
-        <filename>qml-qtquick3d-effects-hdrbloomtonemap.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.HeightFieldGeometry</name>
-        <filename>qml-qtquick3d-helpers-heightfieldgeometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.InfiniteGrid</name>
-        <filename>qml-qtquick3d-helpers-infinitegrid.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.InstanceList</name>
-        <filename>qml-qtquick3d-instancelist.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.InstanceListEntry</name>
-        <filename>qml-qtquick3d-instancelistentry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.InstanceModel</name>
-        <filename>qml-qtquick3d-helpers-instancemodel.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.InstanceRange</name>
-        <filename>qml-qtquick3d-helpers-instancerange.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.InstanceRepeater</name>
-        <filename>qml-qtquick3d-helpers-instancerepeater.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Instancing</name>
-        <filename>qml-qtquick3d-instancing.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>color</type>
-            <name>instanceColor</name>
-            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
-            <anchor>instanceColor-method</anchor>
-            <arglist>(int index)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>quaternion</type>
-            <name>instanceRotation</name>
-            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
-            <anchor>instanceRotation-method</anchor>
-            <arglist>(int index)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>instanceCustomData</name>
-            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
-            <anchor>instanceCustomData-method</anchor>
-            <arglist>(int index)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>instancePosition</name>
-            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
-            <anchor>instancePosition-method</anchor>
-            <arglist>(int index)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>instanceScale</name>
-            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
-            <anchor>instanceScale-method</anchor>
-            <arglist>(int index)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Joint</name>
-        <filename>qml-qtquick3d-joint.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Light</name>
-        <filename>qml-qtquick3d-light.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Lightmapper</name>
-        <filename>qml-qtquick3d-lightmapper.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.LineParticle3D</name>
-        <filename>qml-qtquick3d-particles3d-lineparticle3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Loader3D</name>
-        <filename>qml-qtquick3d-loader3d.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>loaded</name>
-            <anchorfile>qml-qtquick3d-loader3d.html</anchorfile>
-            <anchor>loaded-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>object</type>
-            <name>setSource</name>
-            <anchorfile>qml-qtquick3d-loader3d.html</anchorfile>
-            <anchor>setSource-method</anchor>
-            <arglist>(url source, object properties)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.LodManager</name>
-        <filename>qml-qtquick3d-helpers-lodmanager.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.LookAtNode</name>
-        <filename>qml-qtquick3d-helpers-lookatnode.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Material</name>
-        <filename>qml-qtquick3d-material.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Model</name>
-        <filename>qml-qtquick3d-model.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ModelBlendParticle3D</name>
-        <filename>qml-qtquick3d-particles3d-modelblendparticle3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ModelParticle3D</name>
-        <filename>qml-qtquick3d-particles3d-modelparticle3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.MorphTarget</name>
-        <filename>qml-qtquick3d-morphtarget.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Effects.MotionBlur</name>
-        <filename>qml-qtquick3d-effects-motionblur.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Node</name>
-        <filename>qml-qtquick3d-node.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>rotate</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>rotate-method</anchor>
-            <arglist>(real degrees, vector3d axis, enumeration space)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapDirectionFromNode</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>mapDirectionFromNode-method</anchor>
-            <arglist>(QtQuick3D::Node node, vector3d localDirection)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapDirectionFromScene</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>mapDirectionFromScene-method</anchor>
-            <arglist>(vector3d sceneDirection)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapDirectionToNode</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>mapDirectionToNode-method</anchor>
-            <arglist>(QtQuick3D::Node node, vector3d localDirection)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapDirectionToScene</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>mapDirectionToScene-method</anchor>
-            <arglist>(vector3d localDirection)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapPositionFromNode</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>mapPositionFromNode-method</anchor>
-            <arglist>(QtQuick3D::Node node, vector3d localPosition)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapPositionFromScene</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>mapPositionFromScene-method</anchor>
-            <arglist>(vector3d scenePosition)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapPositionToNode</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>mapPositionToNode-method</anchor>
-            <arglist>(QtQuick3D::Node node, vector3d localPosition)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>mapPositionToScene</name>
-            <anchorfile>qml-qtquick3d-node.html</anchorfile>
-            <anchor>mapPositionToScene-method</anchor>
-            <arglist>(vector3d localPosition)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Object3D</name>
-        <filename>qml-qtquick3d-object3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.OrbitCameraController</name>
-        <filename>qml-qtquick3d-helpers-orbitcameracontroller.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.OrthographicCamera</name>
-        <filename>qml-qtquick3d-orthographiccamera.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.Particle3D</name>
-        <filename>qml-qtquick3d-particles3d-particle3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ParticleAbstractShape3D</name>
-        <filename>qml-qtquick3d-particles3d-particleabstractshape3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ParticleCustomShape3D</name>
-        <filename>qml-qtquick3d-particles3d-particlecustomshape3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ParticleEmitter3D</name>
-        <filename>qml-qtquick3d-particles3d-particleemitter3d.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>burst</name>
-            <anchorfile>qml-qtquick3d-particles3d-particleemitter3d.html</anchorfile>
-            <anchor>burst-method</anchor>
-            <arglist>(int count)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>burst</name>
-            <anchorfile>qml-qtquick3d-particles3d-particleemitter3d.html</anchorfile>
-            <anchor>burst-method</anchor>
-            <arglist>(int count, int duration)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>vector3d</type>
-            <name>burst</name>
-            <anchorfile>qml-qtquick3d-particles3d-particleemitter3d.html</anchorfile>
-            <anchor>burst-method</anchor>
-            <arglist>(int count, int duration, vector3d position)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ParticleModelShape3D</name>
-        <filename>qml-qtquick3d-particles3d-particlemodelshape3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ParticleShape3D</name>
-        <filename>qml-qtquick3d-particles3d-particleshape3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ParticleSystem3D</name>
-        <filename>qml-qtquick3d-particles3d-particlesystem3d.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>reset</name>
-            <anchorfile>qml-qtquick3d-particles3d-particlesystem3d.html</anchorfile>
-            <anchor>reset-method</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.ParticleSystem3DLogging</name>
-        <filename>qml-qtquick3d-particles3d-particlesystem3dlogging.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Pass</name>
-        <filename>qml-qtquick3d-pass.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.PerspectiveCamera</name>
-        <filename>qml-qtquick3d-perspectivecamera.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.PointLight</name>
-        <filename>qml-qtquick3d-pointlight.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Particles3D.PointRotator3D</name>
-        <filename>qml-qtquick3d-particles3d-pointrotator3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.PrincipledMaterial</name>
-        <filename>qml-qtquick3d-principledmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.ProceduralMesh</name>
-        <filename>qml-qtquick3d-helpers-proceduralmesh.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.ProceduralMeshSubset</name>
-        <filename>qml-qtquick3d-helpers-proceduralmeshsubset.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.ProceduralSkyTextureData</name>
-        <filename>qml-qtquick3d-helpers-proceduralskytexturedata.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtQuick3D.Helpers.ProceduralTextureData</name>
-        <filename>qml-qtquick3d-helpers-proceduraltexturedata.html</filename>
-    </compound>
-    <compound kind="class">
         <name>QQuick3D</name>
         <filename>qquick3d.html</filename>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -842,6 +338,48 @@
             <anchorfile>qquick3dinstancing.html</anchorfile>
             <anchor>instanceCountOverride-prop</anchor>
             <arglist>(int instanceCountOverride)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setShadowBoundsMaximum</name>
+            <anchorfile>qquick3dinstancing.html</anchorfile>
+            <anchor>shadowBoundsMaximum-prop</anchor>
+            <arglist>(const QVector3D &amp;newShadowBoundsMinimum)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setShadowBoundsMinimum</name>
+            <anchorfile>qquick3dinstancing.html</anchorfile>
+            <anchor>shadowBoundsMinimum-prop</anchor>
+            <arglist>(const QVector3D &amp;newShadowBoundsMinimum)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>shadowBoundsMaximumChanged</name>
+            <anchorfile>qquick3dinstancing.html</anchorfile>
+            <anchor>shadowBoundsMaximum-prop</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>shadowBoundsMinimumChanged</name>
+            <anchorfile>qquick3dinstancing.html</anchorfile>
+            <anchor>shadowBoundsMinimum-prop</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QVector3D</type>
+            <name>shadowBoundsMaximum</name>
+            <anchorfile>qquick3dinstancing.html</anchorfile>
+            <anchor>shadowBoundsMaximum-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QVector3D</type>
+            <name>shadowBoundsMinimum</name>
+            <anchorfile>qquick3dinstancing.html</anchorfile>
+            <anchor>shadowBoundsMinimum-prop</anchor>
+            <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
@@ -1661,6 +1199,534 @@
         <filename>qssgrhisamplerdescription.html</filename>
     </compound>
     <compound kind="class">
+        <name>QtQuick3D.Effects.AdditiveColorGradient</name>
+        <filename>qml-qtquick3d-effects-additivecolorgradient.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.Affector3D</name>
+        <filename>qml-qtquick3d-particles3d-affector3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.Attractor3D</name>
+        <filename>qml-qtquick3d-particles3d-attractor3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.AxisHelper</name>
+        <filename>qml-qtquick3d-helpers-axishelper.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.BakedLightmap</name>
+        <filename>qml-qtquick3d-bakedlightmap.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.Blur</name>
+        <filename>qml-qtquick3d-effects-blur.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.BrushStrokes</name>
+        <filename>qml-qtquick3d-effects-brushstrokes.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Buffer</name>
+        <filename>qml-qtquick3d-buffer.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.BufferInput</name>
+        <filename>qml-qtquick3d-bufferinput.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Camera</name>
+        <filename>qml-qtquick3d-camera.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>lookAt</name>
+            <anchorfile>qml-qtquick3d-camera.html</anchorfile>
+            <anchor>lookAt-method</anchor>
+            <arglist>(QtQuick3D::Node node)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>lookAt</name>
+            <anchorfile>qml-qtquick3d-camera.html</anchorfile>
+            <anchor>lookAt-method</anchor>
+            <arglist>(vector3d scenePos)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapFromViewport</name>
+            <anchorfile>qml-qtquick3d-camera.html</anchorfile>
+            <anchor>mapFromViewport-method</anchor>
+            <arglist>(vector3d viewportPos)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapToViewport</name>
+            <anchorfile>qml-qtquick3d-camera.html</anchorfile>
+            <anchor>mapToViewport-method</anchor>
+            <arglist>(vector3d scenePos)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.CapsuleGeometry</name>
+        <filename>qml-qtquick3d-helpers-capsulegeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.ChromaticAberration</name>
+        <filename>qml-qtquick3d-effects-chromaticaberration.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.ColorMaster</name>
+        <filename>qml-qtquick3d-effects-colormaster.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Command</name>
+        <filename>qml-qtquick3d-command.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.ConeGeometry</name>
+        <filename>qml-qtquick3d-helpers-conegeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.CubeMapTexture</name>
+        <filename>qml-qtquick3d-cubemaptexture.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.CuboidGeometry</name>
+        <filename>qml-qtquick3d-helpers-cuboidgeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.CustomCamera</name>
+        <filename>qml-qtquick3d-customcamera.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.CustomMaterial</name>
+        <filename>qml-qtquick3d-custommaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.CylinderGeometry</name>
+        <filename>qml-qtquick3d-helpers-cylindergeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.DebugSettings</name>
+        <filename>qml-qtquick3d-debugsettings.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.DebugView</name>
+        <filename>qml-qtquick3d-helpers-debugview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.DefaultMaterial</name>
+        <filename>qml-qtquick3d-defaultmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.DepthOfFieldHQBlur</name>
+        <filename>qml-qtquick3d-effects-depthoffieldhqblur.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.Desaturate</name>
+        <filename>qml-qtquick3d-effects-desaturate.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.Direction3D</name>
+        <filename>qml-qtquick3d-particles3d-direction3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.DirectionalLight</name>
+        <filename>qml-qtquick3d-directionallight.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.DistortionRipple</name>
+        <filename>qml-qtquick3d-effects-distortionripple.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.DistortionSphere</name>
+        <filename>qml-qtquick3d-effects-distortionsphere.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.DistortionSpiral</name>
+        <filename>qml-qtquick3d-effects-distortionspiral.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.DynamicBurst3D</name>
+        <filename>qml-qtquick3d-particles3d-dynamicburst3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.EdgeDetect</name>
+        <filename>qml-qtquick3d-effects-edgedetect.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effect</name>
+        <filename>qml-qtquick3d-effect.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.Emboss</name>
+        <filename>qml-qtquick3d-effects-emboss.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.EmitBurst3D</name>
+        <filename>qml-qtquick3d-particles3d-emitburst3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.ExtendedSceneEnvironment</name>
+        <filename>qml-qtquick3d-helpers-extendedsceneenvironment.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.ExtrudedTextGeometry</name>
+        <filename>qml-qtquick3d-helpers-extrudedtextgeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.FileInstancing</name>
+        <filename>qml-qtquick3d-fileinstancing.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.Flip</name>
+        <filename>qml-qtquick3d-effects-flip.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Fog</name>
+        <filename>qml-qtquick3d-fog.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.FrustumCamera</name>
+        <filename>qml-qtquick3d-frustumcamera.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.Fxaa</name>
+        <filename>qml-qtquick3d-effects-fxaa.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.GaussianBlur</name>
+        <filename>qml-qtquick3d-effects-gaussianblur.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Geometry</name>
+        <filename>qml-qtquick3d-geometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.Gravity3D</name>
+        <filename>qml-qtquick3d-particles3d-gravity3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.GridGeometry</name>
+        <filename>qml-qtquick3d-helpers-gridgeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.HDRBloomTonemap</name>
+        <filename>qml-qtquick3d-effects-hdrbloomtonemap.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.HeightFieldGeometry</name>
+        <filename>qml-qtquick3d-helpers-heightfieldgeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.InfiniteGrid</name>
+        <filename>qml-qtquick3d-helpers-infinitegrid.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.InstanceList</name>
+        <filename>qml-qtquick3d-instancelist.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.InstanceListEntry</name>
+        <filename>qml-qtquick3d-instancelistentry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.InstanceModel</name>
+        <filename>qml-qtquick3d-helpers-instancemodel.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.InstanceRange</name>
+        <filename>qml-qtquick3d-helpers-instancerange.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.InstanceRepeater</name>
+        <filename>qml-qtquick3d-helpers-instancerepeater.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Instancing</name>
+        <filename>qml-qtquick3d-instancing.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>color</type>
+            <name>instanceColor</name>
+            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
+            <anchor>instanceColor-method</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>quaternion</type>
+            <name>instanceRotation</name>
+            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
+            <anchor>instanceRotation-method</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>instanceCustomData</name>
+            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
+            <anchor>instanceCustomData-method</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>instancePosition</name>
+            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
+            <anchor>instancePosition-method</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>instanceScale</name>
+            <anchorfile>qml-qtquick3d-instancing.html</anchorfile>
+            <anchor>instanceScale-method</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Joint</name>
+        <filename>qml-qtquick3d-joint.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Light</name>
+        <filename>qml-qtquick3d-light.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Lightmapper</name>
+        <filename>qml-qtquick3d-lightmapper.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.LineParticle3D</name>
+        <filename>qml-qtquick3d-particles3d-lineparticle3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Loader3D</name>
+        <filename>qml-qtquick3d-loader3d.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>loaded</name>
+            <anchorfile>qml-qtquick3d-loader3d.html</anchorfile>
+            <anchor>loaded-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>object</type>
+            <name>setSource</name>
+            <anchorfile>qml-qtquick3d-loader3d.html</anchorfile>
+            <anchor>setSource-method</anchor>
+            <arglist>(url source, object properties)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.LodManager</name>
+        <filename>qml-qtquick3d-helpers-lodmanager.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.LookAtNode</name>
+        <filename>qml-qtquick3d-helpers-lookatnode.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Material</name>
+        <filename>qml-qtquick3d-material.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Model</name>
+        <filename>qml-qtquick3d-model.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ModelBlendParticle3D</name>
+        <filename>qml-qtquick3d-particles3d-modelblendparticle3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ModelParticle3D</name>
+        <filename>qml-qtquick3d-particles3d-modelparticle3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.MorphTarget</name>
+        <filename>qml-qtquick3d-morphtarget.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Effects.MotionBlur</name>
+        <filename>qml-qtquick3d-effects-motionblur.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Node</name>
+        <filename>qml-qtquick3d-node.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>rotate</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>rotate-method</anchor>
+            <arglist>(real degrees, vector3d axis, enumeration space)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapDirectionFromNode</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>mapDirectionFromNode-method</anchor>
+            <arglist>(QtQuick3D::Node node, vector3d localDirection)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapDirectionFromScene</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>mapDirectionFromScene-method</anchor>
+            <arglist>(vector3d sceneDirection)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapDirectionToNode</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>mapDirectionToNode-method</anchor>
+            <arglist>(QtQuick3D::Node node, vector3d localDirection)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapDirectionToScene</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>mapDirectionToScene-method</anchor>
+            <arglist>(vector3d localDirection)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapPositionFromNode</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>mapPositionFromNode-method</anchor>
+            <arglist>(QtQuick3D::Node node, vector3d localPosition)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapPositionFromScene</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>mapPositionFromScene-method</anchor>
+            <arglist>(vector3d scenePosition)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapPositionToNode</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>mapPositionToNode-method</anchor>
+            <arglist>(QtQuick3D::Node node, vector3d localPosition)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>mapPositionToScene</name>
+            <anchorfile>qml-qtquick3d-node.html</anchorfile>
+            <anchor>mapPositionToScene-method</anchor>
+            <arglist>(vector3d localPosition)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Object3D</name>
+        <filename>qml-qtquick3d-object3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.OrbitCameraController</name>
+        <filename>qml-qtquick3d-helpers-orbitcameracontroller.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.OrthographicCamera</name>
+        <filename>qml-qtquick3d-orthographiccamera.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.Particle3D</name>
+        <filename>qml-qtquick3d-particles3d-particle3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ParticleAbstractShape3D</name>
+        <filename>qml-qtquick3d-particles3d-particleabstractshape3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ParticleCustomShape3D</name>
+        <filename>qml-qtquick3d-particles3d-particlecustomshape3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ParticleEmitter3D</name>
+        <filename>qml-qtquick3d-particles3d-particleemitter3d.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>burst</name>
+            <anchorfile>qml-qtquick3d-particles3d-particleemitter3d.html</anchorfile>
+            <anchor>burst-method</anchor>
+            <arglist>(int count)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>burst</name>
+            <anchorfile>qml-qtquick3d-particles3d-particleemitter3d.html</anchorfile>
+            <anchor>burst-method</anchor>
+            <arglist>(int count, int duration)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>vector3d</type>
+            <name>burst</name>
+            <anchorfile>qml-qtquick3d-particles3d-particleemitter3d.html</anchorfile>
+            <anchor>burst-method</anchor>
+            <arglist>(int count, int duration, vector3d position)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ParticleModelShape3D</name>
+        <filename>qml-qtquick3d-particles3d-particlemodelshape3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ParticleShape3D</name>
+        <filename>qml-qtquick3d-particles3d-particleshape3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ParticleSystem3D</name>
+        <filename>qml-qtquick3d-particles3d-particlesystem3d.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>reset</name>
+            <anchorfile>qml-qtquick3d-particles3d-particlesystem3d.html</anchorfile>
+            <anchor>reset-method</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.ParticleSystem3DLogging</name>
+        <filename>qml-qtquick3d-particles3d-particlesystem3dlogging.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Pass</name>
+        <filename>qml-qtquick3d-pass.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.PerspectiveCamera</name>
+        <filename>qml-qtquick3d-perspectivecamera.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.PlaneGeometry</name>
+        <filename>qml-qtquick3d-helpers-planegeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.PointLight</name>
+        <filename>qml-qtquick3d-pointlight.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Particles3D.PointRotator3D</name>
+        <filename>qml-qtquick3d-particles3d-pointrotator3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.PrincipledMaterial</name>
+        <filename>qml-qtquick3d-principledmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.ProceduralMesh</name>
+        <filename>qml-qtquick3d-helpers-proceduralmesh.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.ProceduralMeshSubset</name>
+        <filename>qml-qtquick3d-helpers-proceduralmeshsubset.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.ProceduralSkyTextureData</name>
+        <filename>qml-qtquick3d-helpers-proceduralskytexturedata.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.ProceduralTextureData</name>
+        <filename>qml-qtquick3d-helpers-proceduraltexturedata.html</filename>
+    </compound>
+    <compound kind="class">
         <name>QtQuick3D.Quaternion</name>
         <filename>qml-qtquick3d-quaternion.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1814,6 +1880,10 @@
         <filename>qml-qtquick3d-specularglossymaterial.html</filename>
     </compound>
     <compound kind="class">
+        <name>QtQuick3D.Helpers.SphereGeometry</name>
+        <filename>qml-qtquick3d-helpers-spheregeometry.html</filename>
+    </compound>
+    <compound kind="class">
         <name>QtQuick3D.SpotLight</name>
         <filename>qml-qtquick3d-spotlight.html</filename>
     </compound>
@@ -1844,6 +1914,10 @@
     <compound kind="class">
         <name>QtQuick3D.Effects.TiltShift</name>
         <filename>qml-qtquick3d-effects-tiltshift.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Helpers.TorusGeometry</name>
+        <filename>qml-qtquick3d-helpers-torusgeometry.html</filename>
     </compound>
     <compound kind="class">
         <name>QtQuick3D.Particles3D.TrailEmitter3D</name>
@@ -1963,6 +2037,28 @@
         <filename>qml-qtquick3d-xr-xrhandmodel.html</filename>
     </compound>
     <compound kind="class">
+        <name>QtQuick3D.Xr.XrHapticEffect</name>
+        <filename>qml-qtquick3d-xr-xrhapticeffect.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick3D.Xr.XrHapticFeedback</name>
+        <filename>qml-qtquick3d-xr-xrhapticfeedback.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>start</name>
+            <anchorfile>qml-qtquick3d-xr-xrhapticfeedback.html</anchorfile>
+            <anchor>start-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>stop</name>
+            <anchorfile>qml-qtquick3d-xr-xrhapticfeedback.html</anchorfile>
+            <anchor>stop-method</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QtQuick3D.Xr.XrInputAction</name>
         <filename>qml-qtquick3d-xr-xrinputaction.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1986,12 +2082,23 @@
         <filename>qml-qtquick3d-xr-xrruntimeinfo.html</filename>
     </compound>
     <compound kind="class">
+        <name>QtQuick3D.Xr.XrSimpleHapticEffect</name>
+        <filename>qml-qtquick3d-xr-xrsimplehapticeffect.html</filename>
+    </compound>
+    <compound kind="class">
         <name>QtQuick3D.Xr.XrSpatialAnchor</name>
         <filename>qml-qtquick3d-xr-xrspatialanchor.html</filename>
     </compound>
     <compound kind="class">
         <name>QtQuick3D.Xr.XrSpatialAnchorListModel</name>
         <filename>qml-qtquick3d-xr-xrspatialanchorlistmodel.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>requestSceneCapture</name>
+            <anchorfile>qml-qtquick3d-xr-xrspatialanchorlistmodel.html</anchorfile>
+            <anchor>requestSceneCapture-method</anchor>
+            <arglist>()</arglist>
+        </member>
     </compound>
     <compound kind="class">
         <name>QtQuick3D.Xr.XrView</name>

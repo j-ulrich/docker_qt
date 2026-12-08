@@ -1,5 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
+    <compound kind="namespace">
+        <name>QLocation</name>
+        <filename>qlocation.html</filename>
+        <member kind="enumeration">
+            <name>ReferenceSurface</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>ReferenceSurface-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Map</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>ReferenceSurface-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Globe</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>ReferenceSurface-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>Visibility</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>Visibility-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>UnspecifiedVisibility</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>Visibility-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DeviceVisibility</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>Visibility-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>PrivateVisibility</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>Visibility-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>PublicVisibility</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>Visibility-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="QLocation::Visibility">
+            <name>VisibilityScope</name>
+            <anchorfile>qlocation.html</anchorfile>
+            <anchor>Visibility-enum</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
     <compound kind="class">
         <name>QGeoCodeReply</name>
         <filename>qgeocodereply.html</filename>
@@ -55,14 +111,14 @@
             <type></type>
             <name>QGeoCodeReply</name>
             <anchorfile>qgeocodereply.html</anchorfile>
-            <anchor>QGeoCodeReply</anchor>
+            <anchor>QGeoCodeReply-1</anchor>
             <arglist>(QGeoCodeReply::Error error, const QString &amp;errorString, QObject *parent)</arglist>
         </member>
         <member kind="function" protection="protected" virtualness="non" static="no">
             <type></type>
             <name>QGeoCodeReply</name>
             <anchorfile>qgeocodereply.html</anchorfile>
-            <anchor>QGeoCodeReply-1</anchor>
+            <anchor>QGeoCodeReply</anchor>
             <arglist>(QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
@@ -354,31 +410,6 @@
             <anchorfile>qgeocodingmanagerengine.html</anchorfile>
             <anchor>managerVersion</anchor>
             <arglist>() const const</arglist>
-        </member>
-    </compound>
-    <compound kind="namespace">
-        <name>QGeoJson</name>
-        <filename>qgeojson.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QJsonDocument</type>
-            <name>exportGeoJson</name>
-            <anchorfile>qgeojson.html</anchorfile>
-            <anchor>exportGeoJson</anchor>
-            <arglist>(const QVariantList &amp;geoData)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QString</type>
-            <name>toString</name>
-            <anchorfile>qgeojson.html</anchorfile>
-            <anchor>toString</anchor>
-            <arglist>(const QVariantList &amp;geoData)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QVariantList</type>
-            <name>importGeoJson</name>
-            <anchorfile>qgeojson.html</anchorfile>
-            <anchor>importGeoJson</anchor>
-            <arglist>(const QJsonDocument &amp;geoJson)</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -888,14 +919,14 @@
             <type></type>
             <name>QGeoRouteReply</name>
             <anchorfile>qgeoroutereply.html</anchorfile>
-            <anchor>QGeoRouteReply</anchor>
+            <anchor>QGeoRouteReply-1</anchor>
             <arglist>(QGeoRouteReply::Error error, const QString &amp;errorString, QObject *parent)</arglist>
         </member>
         <member kind="function" protection="protected" virtualness="non" static="no">
             <type></type>
             <name>QGeoRouteReply</name>
             <anchorfile>qgeoroutereply.html</anchorfile>
-            <anchor>QGeoRouteReply-1</anchor>
+            <anchor>QGeoRouteReply</anchor>
             <arglist>(const QGeoRouteRequest &amp;request, QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
@@ -1209,21 +1240,21 @@
             <type></type>
             <name>QGeoRouteRequest</name>
             <anchorfile>qgeorouterequest.html</anchorfile>
-            <anchor>QGeoRouteRequest-1</anchor>
+            <anchor>QGeoRouteRequest-2</anchor>
             <arglist>(const QGeoCoordinate &amp;origin, const QGeoCoordinate &amp;destination)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QGeoRouteRequest</name>
             <anchorfile>qgeorouterequest.html</anchorfile>
-            <anchor>QGeoRouteRequest-2</anchor>
+            <anchor>QGeoRouteRequest</anchor>
             <arglist>(const QGeoRouteRequest &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QGeoRouteRequest</name>
             <anchorfile>qgeorouterequest.html</anchorfile>
-            <anchor>QGeoRouteRequest</anchor>
+            <anchor>QGeoRouteRequest-1</anchor>
             <arglist>(const QList&lt;QGeoCoordinate&gt; &amp;waypoints)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -2378,62 +2409,6 @@
             <arglist>(const QVariantMap &amp;parameters, QGeoServiceProvider::Error *error, QString *errorString) const const</arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>QLocation</name>
-        <filename>qlocation.html</filename>
-        <member kind="enumeration">
-            <name>ReferenceSurface</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>ReferenceSurface-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Map</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>ReferenceSurface-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Globe</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>ReferenceSurface-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>Visibility</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>Visibility-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>UnspecifiedVisibility</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>Visibility-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>DeviceVisibility</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>Visibility-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>PrivateVisibility</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>Visibility-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>PublicVisibility</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>Visibility-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="typedef" type="QLocation::Visibility">
-            <name>VisibilityScope</name>
-            <anchorfile>qlocation.html</anchorfile>
-            <anchor>Visibility-enum</anchor>
-            <arglist></arglist>
-        </member>
-    </compound>
     <compound kind="class">
         <name>QPlace</name>
         <filename>qplace.html</filename>
@@ -2462,7 +2437,7 @@
             <type></type>
             <name>QPlace</name>
             <anchorfile>qplace.html</anchorfile>
-            <anchor>QPlace-3</anchor>
+            <anchor>QPlace-2</anchor>
             <arglist>(const QSharedDataPointer&lt;QPlacePrivate&gt; &amp;dd)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -5419,6 +5394,59 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>QtLocation.GeoJsonData</name>
+        <filename>qml-qtlocation-geojsondata.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>addItem</name>
+            <anchorfile>qml-qtlocation-geojsondata.html</anchorfile>
+            <anchor>addItem-method</anchor>
+            <arglist>(Item item)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>open</name>
+            <anchorfile>qml-qtlocation-geojsondata.html</anchorfile>
+            <anchor>open-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>openUrl</name>
+            <anchorfile>qml-qtlocation-geojsondata.html</anchorfile>
+            <anchor>openUrl-method</anchor>
+            <arglist>(Url url)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>save</name>
+            <anchorfile>qml-qtlocation-geojsondata.html</anchorfile>
+            <anchor>save-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>saveAs</name>
+            <anchorfile>qml-qtlocation-geojsondata.html</anchorfile>
+            <anchor>saveAs-method</anchor>
+            <arglist>(Url url)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>clear</name>
+            <anchorfile>qml-qtlocation-geojsondata.html</anchorfile>
+            <anchor>clear-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setModelToMapContents</name>
+            <anchorfile>qml-qtlocation-geojsondata.html</anchorfile>
+            <anchor>setModelToMapContents-method</anchor>
+            <arglist>(MapView mapItemView)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QtLocation.GeocodeModel</name>
         <filename>qml-qtlocation-geocodemodel.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -5689,7 +5717,7 @@
             <name>setPath</name>
             <anchorfile>qml-qtlocation-mappolyline.html</anchorfile>
             <anchor>setPath-method</anchor>
-            <arglist>(geopath path)</arglist>
+            <arglist>(geoPath path)</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -5940,7 +5968,7 @@
             <name>addExcludedArea</name>
             <anchorfile>qml-qtlocation-routequery.html</anchorfile>
             <anchor>addExcludedArea-method</anchor>
-            <arglist>(georectangle area)</arglist>
+            <arglist>(geoRectangle area)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -5968,7 +5996,7 @@
             <name>removeExcludedArea</name>
             <anchorfile>qml-qtlocation-routequery.html</anchorfile>
             <anchor>removeExcludedArea-method</anchor>
-            <arglist>(georectangle area)</arglist>
+            <arglist>(geoRectangle area)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>

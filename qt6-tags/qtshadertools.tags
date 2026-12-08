@@ -3,6 +3,34 @@
     <compound kind="class">
         <name>QShaderBaker</name>
         <filename>qshaderbaker.html</filename>
+        <member kind="enumeration">
+            <name>GlslOption</name>
+            <anchorfile>qshaderbaker.html</anchorfile>
+            <anchor>GlslOption-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>GlslEsFragDefaultFloatPrecisionMedium</name>
+            <anchorfile>qshaderbaker.html</anchorfile>
+            <anchor>GlslOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>SpirvOption</name>
+            <anchorfile>qshaderbaker.html</anchorfile>
+            <anchor>SpirvOption-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>GenerateFullDebugInfo</name>
+            <anchorfile>qshaderbaker.html</anchorfile>
+            <anchor>SpirvOption-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>StripDebugAndVarInfo</name>
+            <anchorfile>qshaderbaker.html</anchorfile>
+            <anchor>SpirvOption-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QShader</type>
             <name>bake</name>
@@ -44,6 +72,13 @@
             <anchorfile>qshaderbaker.html</anchorfile>
             <anchor>setGeneratedShaders</anchor>
             <arglist>(const QList&lt;QShaderBaker::GeneratedShader&gt; &amp;v)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setGlslOptions</name>
+            <anchorfile>qshaderbaker.html</anchorfile>
+            <anchor>setGlslOptions</anchor>
+            <arglist>(QShaderBaker::GlslOptions options)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -96,6 +131,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setSpirvOptions</name>
+            <anchorfile>qshaderbaker.html</anchorfile>
+            <anchor>setSpirvOptions</anchor>
+            <arglist>(QShaderBaker::SpirvOptions options)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setTessellationMode</name>
             <anchorfile>qshaderbaker.html</anchorfile>
             <anchor>setTessellationMode</anchor>
@@ -126,6 +168,12 @@
             <name>GeneratedShader</name>
             <anchorfile>qshaderbaker.html</anchorfile>
             <anchor>GeneratedShader-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="QShaderBaker::GlslOption">
+            <name>GlslOptions</name>
+            <anchorfile>qshaderbaker.html</anchorfile>
+            <anchor>GlslOption-enum</anchor>
             <arglist></arglist>
         </member>
         <member kind="typedef" type="QShaderBaker::SpirvOption">

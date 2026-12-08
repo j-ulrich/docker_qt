@@ -117,6 +117,7 @@
     <compound kind="class">
         <name>QSqlDatabase</name>
         <filename>qsqldatabase.html</filename>
+        <base>QSqlDatabaseDefaultConnectionName</base>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QSqlDatabase &amp;</type>
             <name>operator=</name>
@@ -781,6 +782,13 @@
             <anchor>createResult</anchor>
             <arglist>() const const = 0</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
+            <name>connectionName</name>
+            <anchorfile>qsqldriver.html</anchorfile>
+            <anchor>connectionName</anchor>
+            <arglist>() const const</arglist>
+        </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
             <type>virtual QString</type>
             <name>escapeIdentifier</name>
@@ -1116,14 +1124,14 @@
             <type></type>
             <name>QSqlField</name>
             <anchorfile>qsqlfield.html</anchorfile>
-            <anchor>QSqlField-2</anchor>
+            <anchor>QSqlField-1</anchor>
             <arglist>(const QString &amp;fieldName, QMetaType type, const QString &amp;table)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QSqlField</name>
             <anchorfile>qsqlfield-obsolete.html</anchorfile>
-            <anchor>QSqlField-3</anchor>
+            <anchor>QSqlField-2</anchor>
             <arglist>(const QString &amp;fieldName, QVariant::Type type, const QString &amp;table)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1421,13 +1429,6 @@
         <name>QSqlIndex</name>
         <filename>qsqlindex.html</filename>
         <base>QSqlRecord</base>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QSqlIndex &amp;</type>
-            <name>operator=</name>
-            <anchorfile>qsqlindex.html</anchorfile>
-            <anchor>operator-eq-1</anchor>
-            <arglist>(QSqlIndex &amp;&amp;other)</arglist>
-        </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QSqlIndex &amp;</type>
             <name>operator=</name>
@@ -1995,6 +1996,13 @@
             <anchor>queryChange</anchor>
             <arglist>()</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>refresh</name>
+            <anchorfile>qsqlquerymodel.html</anchorfile>
+            <anchor>refresh</anchor>
+            <arglist>()</arglist>
+        </member>
         <member kind="function" protection="protected" virtualness="non" static="no">
             <type>void</type>
             <name>setLastError</name>
@@ -2115,13 +2123,6 @@
             <type>QSqlRecord &amp;</type>
             <name>operator=</name>
             <anchorfile>qsqlrecord.html</anchorfile>
-            <anchor>operator-eq-1</anchor>
-            <arglist>(QSqlRecord &amp;&amp;other)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QSqlRecord &amp;</type>
-            <name>operator=</name>
-            <anchorfile>qsqlrecord.html</anchorfile>
             <anchor>operator-eq</anchor>
             <arglist>(QSqlRecord &amp;&amp;other)</arglist>
         </member>
@@ -2138,13 +2139,6 @@
             <anchorfile>qsqlrecord.html</anchorfile>
             <anchor>QSqlRecord</anchor>
             <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QSqlRecord</name>
-            <anchorfile>qsqlrecord.html</anchorfile>
-            <anchor>QSqlRecord-2</anchor>
-            <arglist>(QSqlRecord &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>

@@ -177,13 +177,6 @@
             <type>QOpenGLBuffer &amp;</type>
             <name>operator=</name>
             <anchorfile>qopenglbuffer.html</anchorfile>
-            <anchor>operator-eq-1</anchor>
-            <arglist>(QOpenGLBuffer &amp;&amp;other)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QOpenGLBuffer &amp;</type>
-            <name>operator=</name>
-            <anchorfile>qopenglbuffer.html</anchorfile>
             <anchor>operator-eq</anchor>
             <arglist>(QOpenGLBuffer &amp;&amp;other)</arglist>
         </member>
@@ -200,13 +193,6 @@
             <anchorfile>qopenglbuffer.html</anchorfile>
             <anchor>QOpenGLBuffer</anchor>
             <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QOpenGLBuffer</name>
-            <anchorfile>qopenglbuffer.html</anchorfile>
-            <anchor>QOpenGLBuffer-3</anchor>
-            <arglist>(QOpenGLBuffer &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
@@ -5024,27 +5010,6 @@
             <arglist>(QOpenGLTexture::CoordinateDirection direction) const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QPair&lt;QOpenGLTexture::Filter, QOpenGLTexture::Filter&gt;</type>
-            <name>minMagFilters</name>
-            <anchorfile>qopengltexture.html</anchorfile>
-            <anchor>minMagFilters</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QPair&lt;float, float&gt;</type>
-            <name>levelOfDetailRange</name>
-            <anchorfile>qopengltexture.html</anchorfile>
-            <anchor>levelOfDetailRange</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QPair&lt;int, int&gt;</type>
-            <name>mipLevelRange</name>
-            <anchorfile>qopengltexture.html</anchorfile>
-            <anchor>mipLevelRange</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>isAutoMipMapGenerationEnabled</name>
             <anchorfile>qopengltexture.html</anchorfile>
@@ -5182,6 +5147,27 @@
             <name>width</name>
             <anchorfile>qopengltexture.html</anchorfile>
             <anchor>width</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::pair&lt;QOpenGLTexture::Filter, QOpenGLTexture::Filter&gt;</type>
+            <name>minMagFilters</name>
+            <anchorfile>qopengltexture.html</anchorfile>
+            <anchor>minMagFilters</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::pair&lt;float, float&gt;</type>
+            <name>levelOfDetailRange</name>
+            <anchorfile>qopengltexture.html</anchorfile>
+            <anchor>levelOfDetailRange</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::pair&lt;int, int&gt;</type>
+            <name>mipLevelRange</name>
+            <anchorfile>qopengltexture.html</anchorfile>
+            <anchor>mipLevelRange</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -5594,13 +5580,6 @@
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QPair&lt;int, int&gt;</type>
-            <name>version</name>
-            <anchorfile>qopenglversionprofile.html</anchorfile>
-            <anchor>version</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QSurfaceFormat::OpenGLContextProfile</type>
             <name>profile</name>
             <anchorfile>qopenglversionprofile.html</anchorfile>
@@ -5626,6 +5605,13 @@
             <name>isValid</name>
             <anchorfile>qopenglversionprofile.html</anchorfile>
             <anchor>isValid</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>std::pair&lt;int, int&gt;</type>
+            <name>version</name>
+            <anchorfile>qopenglversionprofile.html</anchorfile>
+            <anchor>version</anchor>
             <arglist>() const const</arglist>
         </member>
     </compound>

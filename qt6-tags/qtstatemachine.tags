@@ -812,7 +812,7 @@
             <type></type>
             <name>QSignalTransition</name>
             <anchorfile>qsignaltransition.html</anchorfile>
-            <anchor>QSignalTransition-3</anchor>
+            <anchor>QSignalTransition-2</anchor>
             <arglist>(const QObject *sender, PointerToMemberFunction signal, QState *sourceState)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">

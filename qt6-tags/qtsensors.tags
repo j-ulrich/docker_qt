@@ -1,94 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
     <compound kind="class">
-        <name>QtSensors.Accelerometer</name>
-        <filename>qml-qtsensors-accelerometer.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.AccelerometerReading</name>
-        <filename>qml-qtsensors-accelerometerreading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.AmbientLightReading</name>
-        <filename>qml-qtsensors-ambientlightreading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.AmbientLightSensor</name>
-        <filename>qml-qtsensors-ambientlightsensor.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.AmbientTemperatureReading</name>
-        <filename>qml-qtsensors-ambienttemperaturereading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.AmbientTemperatureSensor</name>
-        <filename>qml-qtsensors-ambienttemperaturesensor.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.Compass</name>
-        <filename>qml-qtsensors-compass.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.CompassReading</name>
-        <filename>qml-qtsensors-compassreading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.Gyroscope</name>
-        <filename>qml-qtsensors-gyroscope.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.GyroscopeReading</name>
-        <filename>qml-qtsensors-gyroscopereading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.HumidityReading</name>
-        <filename>qml-qtsensors-humidityreading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.HumiditySensor</name>
-        <filename>qml-qtsensors-humiditysensor.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.LightReading</name>
-        <filename>qml-qtsensors-lightreading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.LightSensor</name>
-        <filename>qml-qtsensors-lightsensor.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.Magnetometer</name>
-        <filename>qml-qtsensors-magnetometer.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.MagnetometerReading</name>
-        <filename>qml-qtsensors-magnetometerreading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.OrientationReading</name>
-        <filename>qml-qtsensors-orientationreading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.OrientationSensor</name>
-        <filename>qml-qtsensors-orientationsensor.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.PressureReading</name>
-        <filename>qml-qtsensors-pressurereading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.PressureSensor</name>
-        <filename>qml-qtsensors-pressuresensor.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.ProximityReading</name>
-        <filename>qml-qtsensors-proximityreading.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtSensors.ProximitySensor</name>
-        <filename>qml-qtsensors-proximitysensor.html</filename>
-    </compound>
-    <compound kind="class">
         <name>QAccelerometer</name>
         <filename>qaccelerometer.html</filename>
         <base>QSensor</base>
@@ -2264,6 +2176,98 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>qoutputrange</name>
+        <filename>qoutputrange.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.Accelerometer</name>
+        <filename>qml-qtsensors-accelerometer.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.AccelerometerReading</name>
+        <filename>qml-qtsensors-accelerometerreading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.AmbientLightReading</name>
+        <filename>qml-qtsensors-ambientlightreading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.AmbientLightSensor</name>
+        <filename>qml-qtsensors-ambientlightsensor.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.AmbientTemperatureReading</name>
+        <filename>qml-qtsensors-ambienttemperaturereading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.AmbientTemperatureSensor</name>
+        <filename>qml-qtsensors-ambienttemperaturesensor.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.Compass</name>
+        <filename>qml-qtsensors-compass.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.CompassReading</name>
+        <filename>qml-qtsensors-compassreading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.Gyroscope</name>
+        <filename>qml-qtsensors-gyroscope.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.GyroscopeReading</name>
+        <filename>qml-qtsensors-gyroscopereading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.HumidityReading</name>
+        <filename>qml-qtsensors-humidityreading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.HumiditySensor</name>
+        <filename>qml-qtsensors-humiditysensor.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.LightReading</name>
+        <filename>qml-qtsensors-lightreading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.LightSensor</name>
+        <filename>qml-qtsensors-lightsensor.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.Magnetometer</name>
+        <filename>qml-qtsensors-magnetometer.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.MagnetometerReading</name>
+        <filename>qml-qtsensors-magnetometerreading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.OrientationReading</name>
+        <filename>qml-qtsensors-orientationreading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.OrientationSensor</name>
+        <filename>qml-qtsensors-orientationsensor.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.PressureReading</name>
+        <filename>qml-qtsensors-pressurereading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.PressureSensor</name>
+        <filename>qml-qtsensors-pressuresensor.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.ProximityReading</name>
+        <filename>qml-qtsensors-proximityreading.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtSensors.ProximitySensor</name>
+        <filename>qml-qtsensors-proximitysensor.html</filename>
+    </compound>
+    <compound kind="class">
         <name>QtSensors.QmlSensors</name>
         <filename>qml-qtsensors-qmlsensors.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -2326,10 +2330,6 @@
         <filename>qml-qtsensors-sensorreading.html</filename>
     </compound>
     <compound kind="class">
-        <name>qoutputrange</name>
-        <filename>qoutputrange.html</filename>
-    </compound>
-    <compound kind="class">
         <name>QtSensors.TiltReading</name>
         <filename>qml-qtsensors-tiltreading.html</filename>
     </compound>
@@ -2343,9 +2343,5 @@
             <anchor>calibrate-method</anchor>
             <arglist>()</arglist>
         </member>
-    </compound>
-    <compound kind="class">
-        <name>qoutputrange</name>
-        <filename>qoutputrange.html</filename>
     </compound>
 </tagfile>

@@ -1,5 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
+    <compound kind="namespace">
+        <name>QtCanBus</name>
+        <filename>qtcanbus.html</filename>
+        <member kind="enumeration">
+            <name>DataFormat</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>SignedInteger</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnsignedInteger</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Float</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Double</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>AsciiString</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>DataSource</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataSource-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Payload</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataSource-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>FrameId</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataSource-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>MultiplexState</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>None</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>MultiplexorSwitch</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>MultiplexedSignal</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SwitchAndSignal</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>UniqueId</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>UniqueId-enum</anchor>
+        </member>
+    </compound>
     <compound kind="class">
         <name>QCanBus</name>
         <filename>qcanbus.html</filename>
@@ -565,6 +655,13 @@
             <name>QCanBusDeviceInfo</name>
             <anchorfile>qcanbusdeviceinfo.html</anchorfile>
             <anchor>QCanBusDeviceInfo</anchor>
+            <arglist>(QCanBusDeviceInfo &amp;&amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QCanBusDeviceInfo</name>
+            <anchorfile>qcanbusdeviceinfo.html</anchorfile>
+            <anchor>QCanBusDeviceInfo-1</anchor>
             <arglist>(const QCanBusDeviceInfo &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -3039,7 +3136,7 @@
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qmodbusrequest.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QModbusRequest &amp;pdu)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -3106,7 +3203,7 @@
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qmodbusresponse.html</anchorfile>
-            <anchor>operator-gt-gt-2</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QModbusResponse &amp;pdu)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -3558,96 +3655,6 @@
             <anchorfile>qmodbustcpserver.html</anchorfile>
             <anchor>dtor.QModbusTcpServer</anchor>
             <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="namespace">
-        <name>QtCanBus</name>
-        <filename>qtcanbus.html</filename>
-        <member kind="enumeration">
-            <name>DataFormat</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>SignedInteger</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnsignedInteger</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Float</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Double</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>AsciiString</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>DataSource</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataSource-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Payload</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataSource-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>FrameId</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataSource-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>MultiplexState</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>None</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>MultiplexorSwitch</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>MultiplexedSignal</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SwitchAndSignal</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>UniqueId</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>UniqueId-enum</anchor>
         </member>
     </compound>
 </tagfile>

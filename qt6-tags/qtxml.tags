@@ -1825,6 +1825,20 @@
             <arglist>(const QDomNodeList &amp;nodeList)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>operator!=</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>operator-not-eq</anchor>
+            <arglist>(const QDomNodeList &amp;lhs, const QDomNodeList &amp;rhs)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>operator==</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>operator-eq-eq</anchor>
+            <arglist>(const QDomNodeList &amp;lhs, const QDomNodeList &amp;rhs)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>~QDomNodeList</name>
             <anchorfile>qdomnodelist.html</anchorfile>
@@ -1846,25 +1860,81 @@
             <arglist>(int index) const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_iterator</type>
+            <name>begin</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>begin</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_iterator</type>
+            <name>cbegin</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>cbegin</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_iterator</type>
+            <name>cend</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>cend</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_iterator</type>
+            <name>constBegin</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>constBegin</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_iterator</type>
+            <name>constEnd</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>constEnd</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_iterator</type>
+            <name>end</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>end</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_reverse_iterator</type>
+            <name>crbegin</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>crbegin</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_reverse_iterator</type>
+            <name>crend</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>crend</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_reverse_iterator</type>
+            <name>rbegin</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>rbegin</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDomNodeList::const_reverse_iterator</type>
+            <name>rend</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>rend</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>isEmpty</name>
             <anchorfile>qdomnodelist.html</anchorfile>
             <anchor>isEmpty</anchor>
             <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>operator!=</name>
-            <anchorfile>qdomnodelist.html</anchorfile>
-            <anchor>operator-not-eq</anchor>
-            <arglist>(const QDomNodeList &amp;other) const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>operator==</name>
-            <anchorfile>qdomnodelist.html</anchorfile>
-            <anchor>operator-eq-eq</anchor>
-            <arglist>(const QDomNodeList &amp;other) const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>int</type>
@@ -1886,6 +1956,54 @@
             <anchorfile>qdomnodelist.html</anchorfile>
             <anchor>size</anchor>
             <arglist>() const const</arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>const_iterator</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>const_iterator-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>const_pointer</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>const_pointer-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>const_reference</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>const_reference-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>const_reverse_iterator</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>const_reverse_iterator-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>difference_type</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>difference_type-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>pointer</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>pointer-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>reference</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>reference-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>value_type</name>
+            <anchorfile>qdomnodelist.html</anchorfile>
+            <anchor>value_type-typedef</anchor>
+            <arglist></arglist>
         </member>
     </compound>
     <compound kind="class">

@@ -1,5 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
+    <compound kind="namespace">
+        <name>QtSvg</name>
+        <filename>qtsvg.html</filename>
+        <member kind="enumeration">
+            <name>Option</name>
+            <anchorfile>qtsvg.html</anchorfile>
+            <anchor>Option-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>NoOption</name>
+            <anchorfile>qtsvg.html</anchorfile>
+            <anchor>Option-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Tiny12FeaturesOnly</name>
+            <anchorfile>qtsvg.html</anchorfile>
+            <anchor>Option-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>AssumeTrustedSource</name>
+            <anchorfile>qtsvg.html</anchorfile>
+            <anchor>Option-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DisableSMILAnimations</name>
+            <anchorfile>qtsvg.html</anchorfile>
+            <anchor>Option-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DisableCSSAnimations</name>
+            <anchorfile>qtsvg.html</anchorfile>
+            <anchor>Option-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>DisableAnimations</name>
+            <anchorfile>qtsvg.html</anchorfile>
+            <anchor>Option-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="QtSvg::Option">
+            <name>Options</name>
+            <anchorfile>qtsvg.html</anchorfile>
+            <anchor>Option-enum</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
     <compound kind="class">
         <name>QGraphicsSvgItem</name>
         <filename>qgraphicssvgitem.html</filename>
@@ -651,39 +702,6 @@
             <anchorfile>qsvgwidget.html</anchorfile>
             <anchor>options</anchor>
             <arglist>() const const</arglist>
-        </member>
-    </compound>
-    <compound kind="namespace">
-        <name>QtSvg</name>
-        <filename>qtsvg.html</filename>
-        <member kind="enumeration">
-            <name>Option</name>
-            <anchorfile>qtsvg.html</anchorfile>
-            <anchor>Option-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>NoOption</name>
-            <anchorfile>qtsvg.html</anchorfile>
-            <anchor>Option-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Tiny12FeaturesOnly</name>
-            <anchorfile>qtsvg.html</anchorfile>
-            <anchor>Option-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>AssumeTrustedSource</name>
-            <anchorfile>qtsvg.html</anchorfile>
-            <anchor>Option-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="typedef" type="QtSvg::Option">
-            <name>Options</name>
-            <anchorfile>qtsvg.html</anchorfile>
-            <anchor>Option-enum</anchor>
-            <arglist></arglist>
         </member>
     </compound>
 </tagfile>

@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
     <compound kind="class">
+        <name>QQuickAttachedPropertyPropagator</name>
+        <filename>qquickattachedpropertypropagator.html</filename>
+        <base>QObject</base>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QQuickAttachedPropertyPropagator</name>
+            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
+            <anchor>QQuickAttachedPropertyPropagator</anchor>
+            <arglist>(QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="protected" virtualness="virtual" static="no">
+            <type>virtual void</type>
+            <name>attachedParentChange</name>
+            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
+            <anchor>attachedParentChange</anchor>
+            <arglist>(QQuickAttachedPropertyPropagator *newParent, QQuickAttachedPropertyPropagator *oldParent)</arglist>
+        </member>
+        <member kind="function" protection="protected" virtualness="non" static="no">
+            <type>void</type>
+            <name>initialize</name>
+            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
+            <anchor>initialize</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="virtual" static="no">
+            <type>virtual </type>
+            <name>~QQuickAttachedPropertyPropagator</name>
+            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
+            <anchor>dtor.QQuickAttachedPropertyPropagator</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;QQuickAttachedPropertyPropagator *&gt;</type>
+            <name>attachedChildren</name>
+            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
+            <anchor>attachedChildren</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QQuickAttachedPropertyPropagator *</type>
+            <name>attachedParent</name>
+            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
+            <anchor>attachedParent</anchor>
+            <arglist>() const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QQuickStyle</name>
+        <filename>qquickstyle.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>QString</type>
+            <name>name</name>
+            <anchorfile>qquickstyle.html</anchorfile>
+            <anchor>name</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>void</type>
+            <name>setFallbackStyle</name>
+            <anchorfile>qquickstyle.html</anchorfile>
+            <anchor>setFallbackStyle</anchor>
+            <arglist>(const QString &amp;style)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="yes">
+            <type>void</type>
+            <name>setStyle</name>
+            <anchorfile>qquickstyle.html</anchorfile>
+            <anchor>setStyle</anchor>
+            <arglist>(const QString &amp;style)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QtQuick.Controls.AbstractButton</name>
         <filename>qml-qtquick-controls-abstractbutton.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -354,6 +426,17 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>QtQuick.Controls.ContextMenu</name>
+        <filename>qml-qtquick-controls-contextmenu.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>requested</name>
+            <anchorfile>qml-qtquick-controls-contextmenu.html</anchorfile>
+            <anchor>requested-signal</anchor>
+            <arglist>(point position)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QtQuick.Controls.Control</name>
         <filename>qml-qtquick-controls-control.html</filename>
     </compound>
@@ -553,6 +636,10 @@
     <compound kind="class">
         <name>QtQuick.Controls.HorizontalHeaderView</name>
         <filename>qml-qtquick-controls-horizontalheaderview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick.Controls.HorizontalHeaderViewDelegate</name>
+        <filename>qml-qtquick-controls-horizontalheaderviewdelegate.html</filename>
     </compound>
     <compound kind="class">
         <name>QtQuick.Controls.ItemDelegate</name>
@@ -912,78 +999,6 @@
         <filename>qml-qtquick-controls-progressbar.html</filename>
     </compound>
     <compound kind="class">
-        <name>QQuickAttachedPropertyPropagator</name>
-        <filename>qquickattachedpropertypropagator.html</filename>
-        <base>QObject</base>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QQuickAttachedPropertyPropagator</name>
-            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
-            <anchor>QQuickAttachedPropertyPropagator</anchor>
-            <arglist>(QObject *parent)</arglist>
-        </member>
-        <member kind="function" protection="protected" virtualness="virtual" static="no">
-            <type>virtual void</type>
-            <name>attachedParentChange</name>
-            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
-            <anchor>attachedParentChange</anchor>
-            <arglist>(QQuickAttachedPropertyPropagator *newParent, QQuickAttachedPropertyPropagator *oldParent)</arglist>
-        </member>
-        <member kind="function" protection="protected" virtualness="non" static="no">
-            <type>void</type>
-            <name>initialize</name>
-            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
-            <anchor>initialize</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="virtual" static="no">
-            <type>virtual </type>
-            <name>~QQuickAttachedPropertyPropagator</name>
-            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
-            <anchor>dtor.QQuickAttachedPropertyPropagator</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QList&lt;QQuickAttachedPropertyPropagator *&gt;</type>
-            <name>attachedChildren</name>
-            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
-            <anchor>attachedChildren</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QQuickAttachedPropertyPropagator *</type>
-            <name>attachedParent</name>
-            <anchorfile>qquickattachedpropertypropagator.html</anchorfile>
-            <anchor>attachedParent</anchor>
-            <arglist>() const const</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QQuickStyle</name>
-        <filename>qquickstyle.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>QString</type>
-            <name>name</name>
-            <anchorfile>qquickstyle.html</anchorfile>
-            <anchor>name</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>void</type>
-            <name>setFallbackStyle</name>
-            <anchorfile>qquickstyle.html</anchorfile>
-            <anchor>setFallbackStyle</anchor>
-            <arglist>(const QString &amp;style)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>void</type>
-            <name>setStyle</name>
-            <anchorfile>qquickstyle.html</anchorfile>
-            <anchor>setStyle</anchor>
-            <arglist>(const QString &amp;style)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
         <name>QtQuick.Controls.RadioButton</name>
         <filename>qml-qtquick-controls-radiobutton.html</filename>
     </compound>
@@ -1080,6 +1095,45 @@
     <compound kind="class">
         <name>QtQuick.Controls.ScrollView</name>
         <filename>qml-qtquick-controls-scrollview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick.Controls.SearchField</name>
+        <filename>qml-qtquick-controls-searchfield.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>accepted</name>
+            <anchorfile>qml-qtquick-controls-searchfield.html</anchorfile>
+            <anchor>accepted-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>activated</name>
+            <anchorfile>qml-qtquick-controls-searchfield.html</anchorfile>
+            <anchor>activated-signal</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>highlighted</name>
+            <anchorfile>qml-qtquick-controls-searchfield.html</anchorfile>
+            <anchor>highlighted-signal</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>searchTriggered</name>
+            <anchorfile>qml-qtquick-controls-searchfield.html</anchorfile>
+            <anchor>searchTriggered-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>textEdited</name>
+            <anchorfile>qml-qtquick-controls-searchfield.html</anchorfile>
+            <anchor>textEdited-signal</anchor>
+            <arglist>()</arglist>
+        </member>
     </compound>
     <compound kind="class">
         <name>QtQuick.Controls.SelectionRectangle</name>
@@ -1389,6 +1443,10 @@
         <filename>qml-qtquick-controls-tabbutton.html</filename>
     </compound>
     <compound kind="class">
+        <name>QtQuick.Controls.TableViewDelegate</name>
+        <filename>qml-qtquick-controls-tableviewdelegate.html</filename>
+    </compound>
+    <compound kind="class">
         <name>QtQuick.Controls.TextArea</name>
         <filename>qml-qtquick-controls-textarea.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1500,6 +1558,10 @@
     <compound kind="class">
         <name>QtQuick.Controls.VerticalHeaderView</name>
         <filename>qml-qtquick-controls-verticalheaderview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick.Controls.VerticalHeaderViewDelegate</name>
+        <filename>qml-qtquick-controls-verticalheaderviewdelegate.html</filename>
     </compound>
     <compound kind="class">
         <name>QtQuick.Controls.WeekNumberColumn</name>

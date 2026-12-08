@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
     <compound kind="class">
-        <name>Qt.labs.qmlmodels.DelegateChoice</name>
-        <filename>qml-qt-labs-qmlmodels-delegatechoice.html</filename>
+        <name>QtQml.Models.DelegateChoice</name>
+        <filename>qml-qtqml-models-delegatechoice.html</filename>
     </compound>
     <compound kind="class">
-        <name>Qt.labs.qmlmodels.DelegateChooser</name>
-        <filename>qml-qt-labs-qmlmodels-delegatechooser.html</filename>
+        <name>QtQml.Models.DelegateChooser</name>
+        <filename>qml-qtqml-models-delegatechooser.html</filename>
     </compound>
     <compound kind="class">
         <name>QtQml.Models.DelegateModel</name>
@@ -120,6 +120,18 @@
             <anchor>setGroups-method</anchor>
             <arglist>(int index, int count, stringlist groups)</arglist>
         </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQml.Models.Filter</name>
+        <filename>qml-qtqml-models-filter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQml.Models.FunctionFilter</name>
+        <filename>qml-qtqml-models-functionfilter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQml.Models.FunctionSorter</name>
+        <filename>qml-qtqml-models-functionsorter.html</filename>
     </compound>
     <compound kind="class">
         <name>QtQml.Models.Instantiator</name>
@@ -384,6 +396,47 @@
         <filename>qml-qtqml-models-package.html</filename>
     </compound>
     <compound kind="class">
+        <name>QtQml.Models.RoleFilter</name>
+        <filename>qml-qtqml-models-rolefilter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQml.Models.RoleSorter</name>
+        <filename>qml-qtqml-models-rolesorter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQml.Models.SortFilterProxyModel</name>
+        <filename>qml-qtqml-models-sortfilterproxymodel.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>invalidate</name>
+            <anchorfile>qml-qtqml-models-sortfilterproxymodel.html</anchorfile>
+            <anchor>invalidate-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>invalidateSorter</name>
+            <anchorfile>qml-qtqml-models-sortfilterproxymodel.html</anchorfile>
+            <anchor>invalidateSorter-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>setPrimarySorter</name>
+            <anchorfile>qml-qtqml-models-sortfilterproxymodel.html</anchorfile>
+            <anchor>setPrimarySorter-method</anchor>
+            <arglist>(sorter)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQml.Models.Sorter</name>
+        <filename>qml-qtqml-models-sorter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQml.Models.StringSorter</name>
+        <filename>qml-qtqml-models-stringsorter.html</filename>
+    </compound>
+    <compound kind="class">
         <name>Qt.labs.qmlmodels.TableModel</name>
         <filename>qml-qt-labs-qmlmodels-tablemodel.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -405,7 +458,7 @@
             <name>setData</name>
             <anchorfile>qml-qt-labs-qmlmodels-tablemodel.html</anchorfile>
             <anchor>setData-method</anchor>
-            <arglist>(QModelIndex index, string role, variant value)</arglist>
+            <arglist>(QModelIndex index, variant value, string role)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
@@ -460,5 +513,83 @@
     <compound kind="class">
         <name>Qt.labs.qmlmodels.TableModelColumn</name>
         <filename>qml-qt-labs-qmlmodels-tablemodelcolumn.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt.labs.qmlmodels.TreeModel</name>
+        <filename>qml-qt-labs-qmlmodels-treemodel.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QModelIndex</type>
+            <name>index</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>index-method</anchor>
+            <arglist>(int row, int column, object parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QModelIndex</type>
+            <name>index</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>index-method</anchor>
+            <arglist>(list&lt;int&gt; treeIndex, int column)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>appendRow</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>appendRow-method</anchor>
+            <arglist>(QModelIndex parent, object treeRow)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>appendRow</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>appendRow-method</anchor>
+            <arglist>(object treeRow)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>setData</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>setData-method</anchor>
+            <arglist>(QModelIndex index, variant value, string role)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>clear</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>clear-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>object</type>
+            <name>getRow</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>getRow-method</anchor>
+            <arglist>(const QModelIndex &amp;rowIndex)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>removeRow</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>removeRow-method</anchor>
+            <arglist>(QModelIndex rowIndex)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>setRow</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>setRow-method</anchor>
+            <arglist>(QModelIndex rowIndex, object treeRow)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>variant</type>
+            <name>data</name>
+            <anchorfile>qml-qt-labs-qmlmodels-treemodel.html</anchorfile>
+            <anchor>data-method</anchor>
+            <arglist>(QModelIndex index, string role)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtQml.Models.ValueFilter</name>
+        <filename>qml-qtqml-models-valuefilter.html</filename>
     </compound>
 </tagfile>

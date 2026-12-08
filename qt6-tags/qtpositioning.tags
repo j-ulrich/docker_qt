@@ -1,65 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
     <compound kind="class">
-        <name>QtPositioning.Address</name>
-        <filename>qml-qtpositioning-address.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtPositioning.CoordinateAnimation</name>
-        <filename>qml-qtpositioning-coordinateanimation.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtPositioning.Location</name>
-        <filename>qml-qtpositioning-location.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtPositioning.PluginParameter</name>
-        <filename>qml-qtpositioning-pluginparameter.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtPositioning.Position</name>
-        <filename>qml-qtpositioning-position.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QtPositioning.PositionSource</name>
-        <filename>qml-qtpositioning-positionsource.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>Variant</type>
-            <name>backendProperty</name>
-            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
-            <anchor>backendProperty-method</anchor>
-            <arglist>(string name)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>setBackendProperty</name>
-            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
-            <anchor>setBackendProperty-method</anchor>
-            <arglist>(string name, Variant value)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>start</name>
-            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
-            <anchor>start-method</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>stop</name>
-            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
-            <anchor>stop-method</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>update</name>
-            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
-            <anchor>update-method</anchor>
-            <arglist>(int timeout)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
         <name>QGeoAddress</name>
         <filename>qgeoaddress.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1101,7 +1042,7 @@
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qgeolocation.html</anchorfile>
-            <anchor>qHash-2</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QGeoLocation &amp;location, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1545,6 +1486,12 @@
             <anchorfile>qgeopolygon.html</anchorfile>
             <anchor>size</anchor>
             <arglist>() const const</arglist>
+        </member>
+        <member kind="property" type="QList&lt;QGeoCoordinate&gt;">
+            <name>perimeter</name>
+            <anchorfile>qgeopolygon.html</anchorfile>
+            <anchor>perimeter-prop</anchor>
+            <arglist></arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -2556,6 +2503,24 @@
             <anchor>attribute</anchor>
             <arglist>(QGeoSatelliteInfo::Attribute attribute) const const</arglist>
         </member>
+        <member kind="property" type="int">
+            <name>satelliteIdentifier</name>
+            <anchorfile>qgeosatelliteinfo.html</anchorfile>
+            <anchor>satelliteIdentifier-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="SatelliteSystem">
+            <name>satelliteSystem</name>
+            <anchorfile>qgeosatelliteinfo.html</anchorfile>
+            <anchor>satelliteSystem-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="qreal">
+            <name>signalStrength</name>
+            <anchorfile>qgeosatelliteinfo.html</anchorfile>
+            <anchor>signalStrength-prop</anchor>
+            <arglist></arglist>
+        </member>
     </compound>
     <compound kind="class">
         <name>QGeoSatelliteInfoSource</name>
@@ -2826,7 +2791,7 @@
             <type>size_t</type>
             <name>qHash</name>
             <anchorfile>qgeoshape.html</anchorfile>
-            <anchor>qHash-1</anchor>
+            <anchor>qHash</anchor>
             <arglist>(const QGeoShape &amp;shape, size_t seed)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -2884,6 +2849,12 @@
             <anchorfile>qgeoshape.html</anchorfile>
             <anchor>isValid</anchor>
             <arglist>() const const</arglist>
+        </member>
+        <member kind="property" type="QGeoCoordinate">
+            <name>center</name>
+            <anchorfile>qgeoshape.html</anchorfile>
+            <anchor>center-prop</anchor>
+            <arglist></arglist>
         </member>
         <member kind="property" type="bool">
             <name>isEmpty</name>
@@ -3189,6 +3160,65 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>QtPositioning.Address</name>
+        <filename>qml-qtpositioning-address.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtPositioning.CoordinateAnimation</name>
+        <filename>qml-qtpositioning-coordinateanimation.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtPositioning.Location</name>
+        <filename>qml-qtpositioning-location.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtPositioning.PluginParameter</name>
+        <filename>qml-qtpositioning-pluginparameter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtPositioning.Position</name>
+        <filename>qml-qtpositioning-position.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtPositioning.PositionSource</name>
+        <filename>qml-qtpositioning-positionsource.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Variant</type>
+            <name>backendProperty</name>
+            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
+            <anchor>backendProperty-method</anchor>
+            <arglist>(string name)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>setBackendProperty</name>
+            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
+            <anchor>setBackendProperty-method</anchor>
+            <arglist>(string name, Variant value)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>start</name>
+            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
+            <anchor>start-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>stop</name>
+            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
+            <anchor>stop-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>update</name>
+            <anchorfile>qml-qtpositioning-positionsource.html</anchorfile>
+            <anchor>update-method</anchor>
+            <arglist>(int timeout)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QtPositioning.QtPositioning</name>
         <filename>qml-qtpositioning-qtpositioning.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -3213,112 +3243,112 @@
             <arglist>(point mercator)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geocircle</type>
+            <type>geoCircle</type>
             <name>circle</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>circle-method</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geocircle</type>
+            <type>geoCircle</type>
             <name>circle</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>circle-method</anchor>
             <arglist>(coordinate center, real radius)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geocircle</type>
+            <type>geoCircle</type>
             <name>shapeToCircle</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>shapeToCircle-method</anchor>
-            <arglist>(geoshape shape)</arglist>
+            <arglist>(geoShape shape)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geopath</type>
+            <type>geoPath</type>
             <name>path</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>path-method</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geopath</type>
+            <type>geoPath</type>
             <name>path</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>path-method</anchor>
             <arglist>(list&lt;coordinate&gt; coordinates, real width)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geopath</type>
+            <type>geoPath</type>
             <name>shapeToPath</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>shapeToPath-method</anchor>
-            <arglist>(geoshape shape)</arglist>
+            <arglist>(geoShape shape)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geopolygon</type>
+            <type>geoPolygon</type>
             <name>polygon</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>polygon-method</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geopolygon</type>
+            <type>geoPolygon</type>
             <name>polygon</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>polygon-method</anchor>
             <arglist>(list&lt;coordinate&gt; coordinates)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geopolygon</type>
+            <type>geoPolygon</type>
             <name>polygon</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>polygon-method</anchor>
             <arglist>(list&lt;coordinate&gt; perimeter, list&lt;list&lt;coordinate&gt;&gt; holes)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geopolygon</type>
+            <type>geoPolygon</type>
             <name>shapeToPolygon</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>shapeToPolygon-method</anchor>
-            <arglist>(geoshape shape)</arglist>
+            <arglist>(geoShape shape)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>georectangle</type>
+            <type>geoRectangle</type>
             <name>rectangle</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>rectangle-method</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>georectangle</type>
+            <type>geoRectangle</type>
             <name>rectangle</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>rectangle-method</anchor>
             <arglist>(coordinate center, real width, real height)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>georectangle</type>
+            <type>geoRectangle</type>
             <name>rectangle</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>rectangle-method</anchor>
             <arglist>(coordinate topLeft, coordinate bottomRight)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>georectangle</type>
+            <type>geoRectangle</type>
             <name>rectangle</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>rectangle-method</anchor>
             <arglist>(list&lt;coordinate&gt; coordinates)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>georectangle</type>
+            <type>geoRectangle</type>
             <name>shapeToRectangle</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>shapeToRectangle-method</anchor>
-            <arglist>(geoshape shape)</arglist>
+            <arglist>(geoShape shape)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type>geoshape</type>
+            <type>geoShape</type>
             <name>shape</name>
             <anchorfile>qml-qtpositioning-qtpositioning.html</anchorfile>
             <anchor>shape-method</anchor>

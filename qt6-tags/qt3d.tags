@@ -1,1167 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
-    <compound kind="class">
-        <name>Qt3D.Input.AbstractActionInput</name>
-        <filename>qml-qt3d-input-abstractactioninput.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.AbstractAnimation</name>
-        <filename>qml-qt3d-animation-abstractanimation.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.AbstractAxisInput</name>
-        <filename>qml-qt3d-input-abstractaxisinput.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.AbstractClipAnimator</name>
-        <filename>qml-qt3d-animation-abstractclipanimator.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.AbstractClipBlendNode</name>
-        <filename>qml-qt3d-animation-abstractclipblendnode.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.AbstractPhysicalDevice</name>
-        <filename>qml-qt3d-input-abstractphysicaldevice.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.AbstractRayCaster</name>
-        <filename>qml-qt3d-render-abstractraycaster.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.AbstractSkeleton</name>
-        <filename>qml-qt3d-core-abstractskeleton.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.AbstractTexture</name>
-        <filename>qml-qt3d-render-abstracttexture.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.AbstractTextureImage</name>
-        <filename>qml-qt3d-render-abstracttextureimage.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.Action</name>
-        <filename>qml-qt3d-input-action.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.ActionInput</name>
-        <filename>qml-qt3d-input-actioninput.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>buttonsChanged</name>
-            <anchorfile>qml-qt3d-input-actioninput.html</anchorfile>
-            <anchor>buttonsChanged-signal</anchor>
-            <arglist>(const QList&lt;int&gt; &amp;buttons)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>sourceDeviceChanged</name>
-            <anchorfile>qml-qt3d-input-actioninput.html</anchorfile>
-            <anchor>sourceDeviceChanged-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.AdditiveClipBlend</name>
-        <filename>qml-qt3d-animation-additiveclipblend.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.AlphaCoverage</name>
-        <filename>qml-qt3d-render-alphacoverage.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.AlphaTest</name>
-        <filename>qml-qt3d-render-alphatest.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.AnalogAxisInput</name>
-        <filename>qml-qt3d-input-analogaxisinput.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.AnimationController</name>
-        <filename>qml-qt3d-animation-animationcontroller.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>AnimationGroup</type>
-            <name>getGroup</name>
-            <anchorfile>qml-qt3d-animation-animationcontroller.html</anchorfile>
-            <anchor>getGroup-method</anchor>
-            <arglist>(index)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>int</type>
-            <name>getAnimationIndex</name>
-            <anchorfile>qml-qt3d-animation-animationcontroller.html</anchorfile>
-            <anchor>getAnimationIndex-method</anchor>
-            <arglist>(name)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.AnimationGroup</name>
-        <filename>qml-qt3d-animation-animationgroup.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.Armature</name>
-        <filename>qml-qt3d-core-armature.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.Attribute</name>
-        <filename>qml-qt3d-core-attribute.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.Axis</name>
-        <filename>qml-qt3d-input-axis.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.AxisAccumulator</name>
-        <filename>qml-qt3d-input-axisaccumulator.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.AxisSetting</name>
-        <filename>qml-qt3d-input-axissetting.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>axisChanged</name>
-            <anchorfile>qml-qt3d-input-axissetting.html</anchorfile>
-            <anchor>axisChanged-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>deadZoneRadiusChanged</name>
-            <anchorfile>qml-qt3d-input-axissetting.html</anchorfile>
-            <anchor>deadZoneRadiusChanged-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>smoothChanged</name>
-            <anchorfile>qml-qt3d-input-axissetting.html</anchorfile>
-            <anchor>smoothChanged-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.BlendEquation</name>
-        <filename>qml-qt3d-render-blendequation.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.BlendEquationArguments</name>
-        <filename>qml-qt3d-render-blendequationarguments.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.BlendedClipAnimator</name>
-        <filename>qml-qt3d-animation-blendedclipanimator.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.BlitFramebuffer</name>
-        <filename>qml-qt3d-render-blitframebuffer.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.BoundingVolume</name>
-        <filename>qml-qt3d-core-boundingvolume.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>updateImplicitBounds</name>
-            <anchorfile>qml-qt3d-core-boundingvolume.html</anchorfile>
-            <anchor>updateImplicitBounds-method</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.Buffer</name>
-        <filename>qml-qt3d-core-buffer.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.BufferCapture</name>
-        <filename>qml-qt3d-render-buffercapture.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.ButtonAxisInput</name>
-        <filename>qml-qt3d-input-buttonaxisinput.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.Camera</name>
-        <filename>qml-qt3d-render-camera.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>quaternion</type>
-            <name>panRotation</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>panRotation-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>quaternion</type>
-            <name>rollRotation</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>rollRotation-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>quaternion</type>
-            <name>rotation</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>rotation-method</anchor>
-            <arglist>(real angle, vector3d axis)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>quaternion</type>
-            <name>tiltRotation</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>tiltRotation-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>pan</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>pan-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>pan</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>pan-method</anchor>
-            <arglist>(real angle, vector3d axis)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>panAboutViewCenter</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>panAboutViewCenter-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>panAboutViewCenter</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>panAboutViewCenter-method</anchor>
-            <arglist>(real angle, vector3d axis)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>roll</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>roll-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>rollAboutViewCenter</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>rollAboutViewCenter-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>rotate</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>rotate-method</anchor>
-            <arglist>(quaternion q)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>rotateAboutViewCenter</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>rotateAboutViewCenter-method</anchor>
-            <arglist>(quaternion q)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>tilt</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>tilt-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>tiltAboutViewCenter</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>tiltAboutViewCenter-method</anchor>
-            <arglist>(real angle)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>translate</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>translate-method</anchor>
-            <arglist>(vector3d vLocal, enumeration option)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>translateWorld</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>translateWorld-method</anchor>
-            <arglist>(vector3d vWorld, enumeration option)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>viewAll</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>viewAll-method</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>viewEntity</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>viewEntity-method</anchor>
-            <arglist>(Entity entity)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>viewSphere</name>
-            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
-            <anchor>viewSphere-method</anchor>
-            <arglist>(vector3d center, real radius)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.CameraLens</name>
-        <filename>qml-qt3d-render-cameralens.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.CameraSelector</name>
-        <filename>qml-qt3d-render-cameraselector.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.ClearBuffers</name>
-        <filename>qml-qt3d-render-clearbuffers.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.ClipAnimator</name>
-        <filename>qml-qt3d-animation-clipanimator.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.ClipBlendValue</name>
-        <filename>qml-qt3d-animation-clipblendvalue.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.ClipPlane</name>
-        <filename>qml-qt3d-render-clipplane.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.ColorMask</name>
-        <filename>qml-qt3d-render-colormask.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.Component3D</name>
-        <filename>qml-qt3d-core-component3d.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.ComputeCommand</name>
-        <filename>qml-qt3d-render-computecommand.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.ConeGeometry</name>
-        <filename>qml-qt3d-extras-conegeometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.ConeGeometryView</name>
-        <filename>qml-qt3d-extras-conegeometryview.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.ConeMesh</name>
-        <filename>qml-qt3d-extras-conemesh.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.CoreSettings</name>
-        <filename>qml-qt3d-core-coresettings.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.CuboidGeometry</name>
-        <filename>qml-qt3d-extras-cuboidgeometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.CuboidGeometryView</name>
-        <filename>qml-qt3d-extras-cuboidgeometryview.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.CuboidMesh</name>
-        <filename>qml-qt3d-extras-cuboidmesh.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.CullFace</name>
-        <filename>qml-qt3d-render-cullface.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.CylinderGeometry</name>
-        <filename>qml-qt3d-extras-cylindergeometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.CylinderGeometryView</name>
-        <filename>qml-qt3d-extras-cylindergeometryview.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.CylinderMesh</name>
-        <filename>qml-qt3d-extras-cylindermesh.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.DebugOverlay</name>
-        <filename>qml-qt3d-render-debugoverlay.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.DepthRange</name>
-        <filename>qml-qt3d-render-depthrange.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.DepthTest</name>
-        <filename>qml-qt3d-render-depthtest.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.DiffuseMapMaterial</name>
-        <filename>qml-qt3d-extras-diffusemapmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.DiffuseSpecularMapMaterial</name>
-        <filename>qml-qt3d-extras-diffusespecularmapmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.DiffuseSpecularMaterial</name>
-        <filename>qml-qt3d-extras-diffusespecularmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.DirectionalLight</name>
-        <filename>qml-qt3d-render-directionallight.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.DispatchCompute</name>
-        <filename>qml-qt3d-render-dispatchcompute.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.Dithering</name>
-        <filename>qml-qt3d-render-dithering.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.Effect</name>
-        <filename>qml-qt3d-render-effect.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.Entity</name>
-        <filename>qml-qt3d-core-entity.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.EntityLoader</name>
-        <filename>qml-qt3d-core-entityloader.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.EnvironmentLight</name>
-        <filename>qml-qt3d-render-environmentlight.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.ExtrudedTextGeometry</name>
-        <filename>qml-qt3d-extras-extrudedtextgeometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.ExtrudedTextMesh</name>
-        <filename>qml-qt3d-extras-extrudedtextmesh.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.FilterKey</name>
-        <filename>qml-qt3d-render-filterkey.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.FirstPersonCameraController</name>
-        <filename>qml-qt3d-extras-firstpersoncameracontroller.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.ForwardRenderer</name>
-        <filename>qml-qt3d-extras-forwardrenderer.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Logic.FrameAction</name>
-        <filename>qml-qt3d-logic-frameaction.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>triggered</name>
-            <anchorfile>qml-qt3d-logic-frameaction.html</anchorfile>
-            <anchor>triggered-signal</anchor>
-            <arglist>(real dt)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.FrameGraphNode</name>
-        <filename>qml-qt3d-render-framegraphnode.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.FrontFace</name>
-        <filename>qml-qt3d-render-frontface.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.FrustumCulling</name>
-        <filename>qml-qt3d-render-frustumculling.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.Geometry</name>
-        <filename>qml-qt3d-core-geometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.GeometryRenderer</name>
-        <filename>qml-qt3d-render-geometryrenderer.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.GeometryView</name>
-        <filename>qml-qt3d-core-geometryview.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.GoochMaterial</name>
-        <filename>qml-qt3d-extras-goochmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.GraphicsApiFilter</name>
-        <filename>qml-qt3d-render-graphicsapifilter.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.InputChord</name>
-        <filename>qml-qt3d-input-inputchord.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.InputSequence</name>
-        <filename>qml-qt3d-input-inputsequence.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>buttonIntervalChanged</name>
-            <anchorfile>qml-qt3d-input-inputsequence.html</anchorfile>
-            <anchor>buttonIntervalChanged-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>timeoutChanged</name>
-            <anchorfile>qml-qt3d-input-inputsequence.html</anchorfile>
-            <anchor>timeoutChanged-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.InputSettings</name>
-        <filename>qml-qt3d-input-inputsettings.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.Joint</name>
-        <filename>qml-qt3d-core-joint.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.KeyEvent</name>
-        <filename>qml-qt3d-input-keyevent.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>matches</name>
-            <anchorfile>qml-qt3d-input-keyevent.html</anchorfile>
-            <anchor>matches-method</anchor>
-            <arglist>(StandardKey key)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.KeyboardDevice</name>
-        <filename>qml-qt3d-input-keyboarddevice.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.KeyboardHandler</name>
-        <filename>qml-qt3d-input-keyboardhandler.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>asteriskPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>asteriskPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>backPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>backPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>backtabPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>backtabPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>callPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>callPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>cancelPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>cancelPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>context1Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>context1Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>context2Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>context2Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>context3Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>context3Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>context4Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>context4Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>deletePressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>deletePressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit0Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit0Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit1Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit1Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit2Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit2Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit3Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit3Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit4Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit4Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit5Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit5Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit6Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit6Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit7Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit7Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit8Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit8Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>digit9Pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>digit9Pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>downPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>downPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>enterPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>enterPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>escapePressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>escapePressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>flipPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>flipPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>hangupPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>hangupPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>leftPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>leftPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>menuPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>menuPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>noPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>noPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>numberSignPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>numberSignPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>pressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>pressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>released</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>released-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>returnPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>returnPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>rightPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>rightPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>selectPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>selectPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>spacePressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>spacePressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>tabPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>tabPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>upPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>upPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>volumeDownPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>volumeDownPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>volumeUpPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>volumeUpPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>yesPressed</name>
-            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
-            <anchor>yesPressed-signal</anchor>
-            <arglist>(KeyEvent event)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.KeyframeAnimation</name>
-        <filename>qml-qt3d-animation-keyframeanimation.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.Layer</name>
-        <filename>qml-qt3d-render-layer.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.LayerFilter</name>
-        <filename>qml-qt3d-render-layerfilter.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.LerpClipBlend</name>
-        <filename>qml-qt3d-animation-lerpclipblend.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.LevelOfDetail</name>
-        <filename>qml-qt3d-render-levelofdetail.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.LevelOfDetailLoader</name>
-        <filename>qml-qt3d-render-levelofdetailloader.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.LevelOfDetailSwitch</name>
-        <filename>qml-qt3d-render-levelofdetailswitch.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.Light</name>
-        <filename>qml-qt3d-render-light.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.LineWidth</name>
-        <filename>qml-qt3d-render-linewidth.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.LogicalDevice</name>
-        <filename>qml-qt3d-input-logicaldevice.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.Material</name>
-        <filename>qml-qt3d-render-material.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.MemoryBarrier</name>
-        <filename>qml-qt3d-render-memorybarrier.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.Mesh</name>
-        <filename>qml-qt3d-render-mesh.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.MetalRoughMaterial</name>
-        <filename>qml-qt3d-extras-metalroughmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.MorphTarget</name>
-        <filename>qml-qt3d-animation-morphtarget.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>MorphTarget</type>
-            <name>fromGeometry</name>
-            <anchorfile>qml-qt3d-animation-morphtarget.html</anchorfile>
-            <anchor>fromGeometry-method</anchor>
-            <arglist>(geometry, stringList)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Animation.MorphingAnimation</name>
-        <filename>qml-qt3d-animation-morphinganimation.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.MouseDevice</name>
-        <filename>qml-qt3d-input-mousedevice.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.MouseEvent</name>
-        <filename>qml-qt3d-input-mouseevent.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Input.MouseHandler</name>
-        <filename>qml-qt3d-input-mousehandler.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>clicked</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>clicked-signal</anchor>
-            <arglist>(MouseEvent mouse)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>doubleClicked</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>doubleClicked-signal</anchor>
-            <arglist>(MouseEvent mouse)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>entered</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>entered-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>exited</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>exited-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>positionChanged</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>positionChanged-signal</anchor>
-            <arglist>(MouseEvent mouse)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>pressAndHold</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>pressAndHold-signal</anchor>
-            <arglist>(MouseEvent mouse)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>pressed</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>pressed-signal</anchor>
-            <arglist>(MouseEvent mouse)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>released</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>released-signal</anchor>
-            <arglist>(MouseEvent mouse)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>wheel</name>
-            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
-            <anchor>wheel-signal</anchor>
-            <arglist>(MouseEvent mouse)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.MultiSampleAntiAliasing</name>
-        <filename>qml-qt3d-render-multisampleantialiasing.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.NoDepthMask</name>
-        <filename>qml-qt3d-render-nodepthmask.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.NoDraw</name>
-        <filename>qml-qt3d-render-nodraw.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.NoPicking</name>
-        <filename>qml-qt3d-render-nopicking.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.Node</name>
-        <filename>qml-qt3d-core-node.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Core.NodeInstantiator</name>
-        <filename>qml-qt3d-core-nodeinstantiator.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QtQml::QtObject</type>
-            <name>objectAt</name>
-            <anchorfile>qml-qt3d-core-nodeinstantiator.html</anchorfile>
-            <anchor>objectAt-method</anchor>
-            <arglist>(int index)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>objectAdded</name>
-            <anchorfile>qml-qt3d-core-nodeinstantiator.html</anchorfile>
-            <anchor>objectAdded-signal</anchor>
-            <arglist>(int index, QtObject object)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>objectRemoved</name>
-            <anchorfile>qml-qt3d-core-nodeinstantiator.html</anchorfile>
-            <anchor>objectRemoved-signal</anchor>
-            <arglist>(int index, QtObject object)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.NormalDiffuseMapAlphaMaterial</name>
-        <filename>qml-qt3d-extras-normaldiffusemapalphamaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.NormalDiffuseMapMaterial</name>
-        <filename>qml-qt3d-extras-normaldiffusemapmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.NormalDiffuseSpecularMapMaterial</name>
-        <filename>qml-qt3d-extras-normaldiffusespecularmapmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.ObjectPicker</name>
-        <filename>qml-qt3d-render-objectpicker.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>clicked</name>
-            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
-            <anchor>clicked-signal</anchor>
-            <arglist>(PickEvent pick)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>entered</name>
-            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
-            <anchor>entered-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>exited</name>
-            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
-            <anchor>exited-signal</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>moved</name>
-            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
-            <anchor>moved-signal</anchor>
-            <arglist>(PickEvent pick)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>pressed</name>
-            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
-            <anchor>pressed-signal</anchor>
-            <arglist>(PickEvent pick)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>released</name>
-            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
-            <anchor>released-signal</anchor>
-            <arglist>(PickEvent pick)</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.OrbitCameraController</name>
-        <filename>qml-qt3d-extras-orbitcameracontroller.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.Parameter</name>
-        <filename>qml-qt3d-render-parameter.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.PerVertexColorMaterial</name>
-        <filename>qml-qt3d-extras-pervertexcolormaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.PhongAlphaMaterial</name>
-        <filename>qml-qt3d-extras-phongalphamaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.PhongMaterial</name>
-        <filename>qml-qt3d-extras-phongmaterial.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PickEvent</name>
-        <filename>qml-qt3d-render-pickevent.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PickLineEvent</name>
-        <filename>qml-qt3d-render-picklineevent.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PickPointEvent</name>
-        <filename>qml-qt3d-render-pickpointevent.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PickTriangleEvent</name>
-        <filename>qml-qt3d-render-picktriangleevent.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PickingProxy</name>
-        <filename>qml-qt3d-render-pickingproxy.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PickingSettings</name>
-        <filename>qml-qt3d-render-pickingsettings.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.PlaneGeometry</name>
-        <filename>qml-qt3d-extras-planegeometry.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.PlaneGeometryView</name>
-        <filename>qml-qt3d-extras-planegeometryview.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Extras.PlaneMesh</name>
-        <filename>qml-qt3d-extras-planemesh.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PointLight</name>
-        <filename>qml-qt3d-render-pointlight.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PointSize</name>
-        <filename>qml-qt3d-render-pointsize.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.PolygonOffset</name>
-        <filename>qml-qt3d-render-polygonoffset.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>Qt3D.Render.ProximityFilter</name>
-        <filename>qml-qt3d-render-proximityfilter.html</filename>
-    </compound>
     <compound kind="namespace">
         <name>Qt3DAnimation</name>
         <filename>qt3danimation.html</filename>
@@ -3145,6 +1983,94 @@
             <anchorfile>qt3dcore-qnode.html</anchorfile>
             <anchor>QNodeVector-typedef</anchor>
             <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="namespace">
+        <name>Qt3DCore::Quick</name>
+        <filename>qt3dcore-quick.html</filename>
+        <class>Qt3DCore::Quick::QQmlAspectEngine</class>
+    </compound>
+    <compound kind="class">
+        <name>Qt3DCore::Quick::QQmlAspectEngine</name>
+        <filename>qt3dcore-quick-qqmlaspectengine.html</filename>
+        <base>QObject</base>
+        <member kind="enumeration">
+            <name>Status</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>Status-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Null</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>Status-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Ready</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>Status-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Loading</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>Status-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Error</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>Status-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QQmlAspectEngine</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>QQmlAspectEngine</anchor>
+            <arglist>(QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>sceneCreated</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>sceneCreated</anchor>
+            <arglist>(QObject *rootObject)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setSource</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>setSource</anchor>
+            <arglist>(const QUrl &amp;source)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>statusChanged</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>statusChanged</anchor>
+            <arglist>(Qt3DCore::Quick::QQmlAspectEngine::Status status)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QQmlEngine *</type>
+            <name>qmlEngine</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>qmlEngine</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt3DCore::QAspectEngine *</type>
+            <name>aspectEngine</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>aspectEngine</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt3DCore::Quick::QQmlAspectEngine::Status</type>
+            <name>status</name>
+            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
+            <anchor>status</anchor>
+            <arglist>() const const</arglist>
         </member>
     </compound>
     <compound kind="class">
@@ -5860,94 +4786,6 @@
             <anchorfile>qt3dcore-qtransform.html</anchorfile>
             <anchor>worldMatrix-prop</anchor>
             <arglist></arglist>
-        </member>
-    </compound>
-    <compound kind="namespace">
-        <name>Qt3DCore::Quick</name>
-        <filename>qt3dcore-quick.html</filename>
-        <class>Qt3DCore::Quick::QQmlAspectEngine</class>
-    </compound>
-    <compound kind="class">
-        <name>Qt3DCore::Quick::QQmlAspectEngine</name>
-        <filename>qt3dcore-quick-qqmlaspectengine.html</filename>
-        <base>QObject</base>
-        <member kind="enumeration">
-            <name>Status</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>Status-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Null</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>Status-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Ready</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>Status-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Loading</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>Status-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Error</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>Status-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QQmlAspectEngine</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>QQmlAspectEngine</anchor>
-            <arglist>(QObject *parent)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>sceneCreated</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>sceneCreated</anchor>
-            <arglist>(QObject *rootObject)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>setSource</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>setSource</anchor>
-            <arglist>(const QUrl &amp;source)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>statusChanged</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>statusChanged</anchor>
-            <arglist>(Qt3DCore::Quick::QQmlAspectEngine::Status status)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QQmlEngine *</type>
-            <name>qmlEngine</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>qmlEngine</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>Qt3DCore::QAspectEngine *</type>
-            <name>aspectEngine</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>aspectEngine</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>Qt3DCore::Quick::QQmlAspectEngine::Status</type>
-            <name>status</name>
-            <anchorfile>qt3dcore-quick-qqmlaspectengine.html</anchorfile>
-            <anchor>status</anchor>
-            <arglist>() const const</arglist>
         </member>
     </compound>
     <compound kind="namespace">
@@ -14438,6 +13276,173 @@
             <anchor>ParameterList-typedef</anchor>
             <arglist></arglist>
         </member>
+    </compound>
+    <compound kind="namespace">
+        <name>Qt3DRender::Quick</name>
+        <filename>qt3drender-quick.html</filename>
+        <class>Qt3DRender::Quick::QScene2D</class>
+    </compound>
+    <compound kind="class">
+        <name>Qt3DRender::Quick::QScene2D</name>
+        <filename>qt3drender-quick-qscene2d.html</filename>
+        <base>QNode</base>
+        <member kind="enumeration">
+            <name>RenderPolicy</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>RenderPolicy-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Continuous</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>RenderPolicy-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SingleShot</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>RenderPolicy-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QScene2D</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>QScene2D</anchor>
+            <arglist>(Qt3DCore::QNode *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>addEntity</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>addEntity</anchor>
+            <arglist>(Qt3DCore::QEntity *entity)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>itemChanged</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>item-prop</anchor>
+            <arglist>(QQuickItem *item)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>mouseEnabledChanged</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>mouseEnabled-prop</anchor>
+            <arglist>(bool enabled)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>outputChanged</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>output-prop</anchor>
+            <arglist>(Qt3DRender::QRenderTargetOutput *output)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>removeEntity</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>removeEntity</anchor>
+            <arglist>(Qt3DCore::QEntity *entity)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>renderPolicyChanged</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>renderPolicy-prop</anchor>
+            <arglist>(Qt3DRender::Quick::QScene2D::RenderPolicy policy)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setItem</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>item-prop</anchor>
+            <arglist>(QQuickItem *item)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setMouseEnabled</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>mouseEnabled-prop</anchor>
+            <arglist>(bool enabled)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setOutput</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>output-prop</anchor>
+            <arglist>(Qt3DRender::QRenderTargetOutput *output)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setRenderPolicy</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>renderPolicy-prop</anchor>
+            <arglist>(Qt3DRender::Quick::QScene2D::RenderPolicy policy)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;Qt3DCore::QEntity *&gt;</type>
+            <name>entities</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>entities</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QQuickItem *</type>
+            <name>item</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>item-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt3DRender::QRenderTargetOutput *</type>
+            <name>output</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>output-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt3DRender::Quick::QScene2D::RenderPolicy</type>
+            <name>renderPolicy</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>renderPolicy-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isMouseEnabled</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>mouseEnabled-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="property" type="QQuickItem*">
+            <name>item</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>item-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="bool">
+            <name>mouseEnabled</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>mouseEnabled-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="Qt3DRender::QRenderTargetOutput*">
+            <name>output</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>output-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="RenderPolicy">
+            <name>renderPolicy</name>
+            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
+            <anchor>renderPolicy-prop</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="namespace">
+        <name>Qt3DRender::Render</name>
+        <filename>qt3drender-render.html</filename>
     </compound>
     <compound kind="class">
         <name>Qt3DRender::QAbstractLight</name>
@@ -26785,172 +25790,1167 @@
             <arglist></arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>Qt3DRender::Quick</name>
-        <filename>qt3drender-quick.html</filename>
-        <class>Qt3DRender::Quick::QScene2D</class>
+    <compound kind="class">
+        <name>Qt3D.Input.AbstractActionInput</name>
+        <filename>qml-qt3d-input-abstractactioninput.html</filename>
     </compound>
     <compound kind="class">
-        <name>Qt3DRender::Quick::QScene2D</name>
-        <filename>qt3drender-quick-qscene2d.html</filename>
-        <base>QNode</base>
-        <member kind="enumeration">
-            <name>RenderPolicy</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>RenderPolicy-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Continuous</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>RenderPolicy-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SingleShot</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>RenderPolicy-enum</anchor>
-            <arglist></arglist>
+        <name>Qt3D.Animation.AbstractAnimation</name>
+        <filename>qml-qt3d-animation-abstractanimation.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.AbstractAxisInput</name>
+        <filename>qml-qt3d-input-abstractaxisinput.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.AbstractClipAnimator</name>
+        <filename>qml-qt3d-animation-abstractclipanimator.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.AbstractClipBlendNode</name>
+        <filename>qml-qt3d-animation-abstractclipblendnode.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.AbstractPhysicalDevice</name>
+        <filename>qml-qt3d-input-abstractphysicaldevice.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.AbstractRayCaster</name>
+        <filename>qml-qt3d-render-abstractraycaster.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.AbstractSkeleton</name>
+        <filename>qml-qt3d-core-abstractskeleton.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.AbstractTexture</name>
+        <filename>qml-qt3d-render-abstracttexture.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.AbstractTextureImage</name>
+        <filename>qml-qt3d-render-abstracttextureimage.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.Action</name>
+        <filename>qml-qt3d-input-action.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.ActionInput</name>
+        <filename>qml-qt3d-input-actioninput.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>buttonsChanged</name>
+            <anchorfile>qml-qt3d-input-actioninput.html</anchorfile>
+            <anchor>buttonsChanged-signal</anchor>
+            <arglist>(const QList&lt;int&gt; &amp;buttons)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
-            <name>QScene2D</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>QScene2D</anchor>
-            <arglist>(Qt3DCore::QNode *parent)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>addEntity</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>addEntity</anchor>
-            <arglist>(Qt3DCore::QEntity *entity)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>itemChanged</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>item-prop</anchor>
-            <arglist>(QQuickItem *item)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>mouseEnabledChanged</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>mouseEnabled-prop</anchor>
-            <arglist>(bool enabled)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>outputChanged</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>output-prop</anchor>
-            <arglist>(Qt3DRender::QRenderTargetOutput *output)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>removeEntity</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>removeEntity</anchor>
-            <arglist>(Qt3DCore::QEntity *entity)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>renderPolicyChanged</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>renderPolicy-prop</anchor>
-            <arglist>(Qt3DRender::Quick::QScene2D::RenderPolicy policy)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>setItem</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>item-prop</anchor>
-            <arglist>(QQuickItem *item)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>setMouseEnabled</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>mouseEnabled-prop</anchor>
-            <arglist>(bool enabled)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>setOutput</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>output-prop</anchor>
-            <arglist>(Qt3DRender::QRenderTargetOutput *output)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>setRenderPolicy</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>renderPolicy-prop</anchor>
-            <arglist>(Qt3DRender::Quick::QScene2D::RenderPolicy policy)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QList&lt;Qt3DCore::QEntity *&gt;</type>
-            <name>entities</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>entities</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QQuickItem *</type>
-            <name>item</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>item-prop</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>Qt3DRender::QRenderTargetOutput *</type>
-            <name>output</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>output-prop</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>Qt3DRender::Quick::QScene2D::RenderPolicy</type>
-            <name>renderPolicy</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>renderPolicy-prop</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>isMouseEnabled</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>mouseEnabled-prop</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="property" type="QQuickItem*">
-            <name>item</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>item-prop</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="property" type="bool">
-            <name>mouseEnabled</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>mouseEnabled-prop</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="property" type="Qt3DRender::QRenderTargetOutput*">
-            <name>output</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>output-prop</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="property" type="RenderPolicy">
-            <name>renderPolicy</name>
-            <anchorfile>qt3drender-quick-qscene2d.html</anchorfile>
-            <anchor>renderPolicy-prop</anchor>
-            <arglist></arglist>
+            <name>sourceDeviceChanged</name>
+            <anchorfile>qml-qt3d-input-actioninput.html</anchorfile>
+            <anchor>sourceDeviceChanged-signal</anchor>
+            <arglist>()</arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>Qt3DRender::Render</name>
-        <filename>qt3drender-render.html</filename>
+    <compound kind="class">
+        <name>Qt3D.Animation.AdditiveClipBlend</name>
+        <filename>qml-qt3d-animation-additiveclipblend.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.AlphaCoverage</name>
+        <filename>qml-qt3d-render-alphacoverage.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.AlphaTest</name>
+        <filename>qml-qt3d-render-alphatest.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.AnalogAxisInput</name>
+        <filename>qml-qt3d-input-analogaxisinput.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.AnimationController</name>
+        <filename>qml-qt3d-animation-animationcontroller.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>AnimationGroup</type>
+            <name>getGroup</name>
+            <anchorfile>qml-qt3d-animation-animationcontroller.html</anchorfile>
+            <anchor>getGroup-method</anchor>
+            <arglist>(index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>int</type>
+            <name>getAnimationIndex</name>
+            <anchorfile>qml-qt3d-animation-animationcontroller.html</anchorfile>
+            <anchor>getAnimationIndex-method</anchor>
+            <arglist>(name)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.AnimationGroup</name>
+        <filename>qml-qt3d-animation-animationgroup.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.Armature</name>
+        <filename>qml-qt3d-core-armature.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.Attribute</name>
+        <filename>qml-qt3d-core-attribute.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.Axis</name>
+        <filename>qml-qt3d-input-axis.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.AxisAccumulator</name>
+        <filename>qml-qt3d-input-axisaccumulator.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.AxisSetting</name>
+        <filename>qml-qt3d-input-axissetting.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>axisChanged</name>
+            <anchorfile>qml-qt3d-input-axissetting.html</anchorfile>
+            <anchor>axisChanged-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>deadZoneRadiusChanged</name>
+            <anchorfile>qml-qt3d-input-axissetting.html</anchorfile>
+            <anchor>deadZoneRadiusChanged-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>smoothChanged</name>
+            <anchorfile>qml-qt3d-input-axissetting.html</anchorfile>
+            <anchor>smoothChanged-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.BlendEquation</name>
+        <filename>qml-qt3d-render-blendequation.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.BlendEquationArguments</name>
+        <filename>qml-qt3d-render-blendequationarguments.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.BlendedClipAnimator</name>
+        <filename>qml-qt3d-animation-blendedclipanimator.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.BlitFramebuffer</name>
+        <filename>qml-qt3d-render-blitframebuffer.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.BoundingVolume</name>
+        <filename>qml-qt3d-core-boundingvolume.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>updateImplicitBounds</name>
+            <anchorfile>qml-qt3d-core-boundingvolume.html</anchorfile>
+            <anchor>updateImplicitBounds-method</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.Buffer</name>
+        <filename>qml-qt3d-core-buffer.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.BufferCapture</name>
+        <filename>qml-qt3d-render-buffercapture.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.ButtonAxisInput</name>
+        <filename>qml-qt3d-input-buttonaxisinput.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.Camera</name>
+        <filename>qml-qt3d-render-camera.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>quaternion</type>
+            <name>panRotation</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>panRotation-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>quaternion</type>
+            <name>rollRotation</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>rollRotation-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>quaternion</type>
+            <name>rotation</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>rotation-method</anchor>
+            <arglist>(real angle, vector3d axis)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>quaternion</type>
+            <name>tiltRotation</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>tiltRotation-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>pan</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>pan-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>pan</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>pan-method</anchor>
+            <arglist>(real angle, vector3d axis)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>panAboutViewCenter</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>panAboutViewCenter-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>panAboutViewCenter</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>panAboutViewCenter-method</anchor>
+            <arglist>(real angle, vector3d axis)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>roll</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>roll-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>rollAboutViewCenter</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>rollAboutViewCenter-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>rotate</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>rotate-method</anchor>
+            <arglist>(quaternion q)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>rotateAboutViewCenter</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>rotateAboutViewCenter-method</anchor>
+            <arglist>(quaternion q)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>tilt</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>tilt-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>tiltAboutViewCenter</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>tiltAboutViewCenter-method</anchor>
+            <arglist>(real angle)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>translate</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>translate-method</anchor>
+            <arglist>(vector3d vLocal, enumeration option)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>translateWorld</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>translateWorld-method</anchor>
+            <arglist>(vector3d vWorld, enumeration option)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>viewAll</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>viewAll-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>viewEntity</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>viewEntity-method</anchor>
+            <arglist>(Entity entity)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>viewSphere</name>
+            <anchorfile>qml-qt3d-render-camera.html</anchorfile>
+            <anchor>viewSphere-method</anchor>
+            <arglist>(vector3d center, real radius)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.CameraLens</name>
+        <filename>qml-qt3d-render-cameralens.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.CameraSelector</name>
+        <filename>qml-qt3d-render-cameraselector.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.ClearBuffers</name>
+        <filename>qml-qt3d-render-clearbuffers.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.ClipAnimator</name>
+        <filename>qml-qt3d-animation-clipanimator.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.ClipBlendValue</name>
+        <filename>qml-qt3d-animation-clipblendvalue.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.ClipPlane</name>
+        <filename>qml-qt3d-render-clipplane.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.ColorMask</name>
+        <filename>qml-qt3d-render-colormask.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.Component3D</name>
+        <filename>qml-qt3d-core-component3d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.ComputeCommand</name>
+        <filename>qml-qt3d-render-computecommand.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.ConeGeometry</name>
+        <filename>qml-qt3d-extras-conegeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.ConeGeometryView</name>
+        <filename>qml-qt3d-extras-conegeometryview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.ConeMesh</name>
+        <filename>qml-qt3d-extras-conemesh.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.CoreSettings</name>
+        <filename>qml-qt3d-core-coresettings.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.CuboidGeometry</name>
+        <filename>qml-qt3d-extras-cuboidgeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.CuboidGeometryView</name>
+        <filename>qml-qt3d-extras-cuboidgeometryview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.CuboidMesh</name>
+        <filename>qml-qt3d-extras-cuboidmesh.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.CullFace</name>
+        <filename>qml-qt3d-render-cullface.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.CylinderGeometry</name>
+        <filename>qml-qt3d-extras-cylindergeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.CylinderGeometryView</name>
+        <filename>qml-qt3d-extras-cylindergeometryview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.CylinderMesh</name>
+        <filename>qml-qt3d-extras-cylindermesh.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.DebugOverlay</name>
+        <filename>qml-qt3d-render-debugoverlay.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.DepthRange</name>
+        <filename>qml-qt3d-render-depthrange.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.DepthTest</name>
+        <filename>qml-qt3d-render-depthtest.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.DiffuseMapMaterial</name>
+        <filename>qml-qt3d-extras-diffusemapmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.DiffuseSpecularMapMaterial</name>
+        <filename>qml-qt3d-extras-diffusespecularmapmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.DiffuseSpecularMaterial</name>
+        <filename>qml-qt3d-extras-diffusespecularmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.DirectionalLight</name>
+        <filename>qml-qt3d-render-directionallight.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.DispatchCompute</name>
+        <filename>qml-qt3d-render-dispatchcompute.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.Dithering</name>
+        <filename>qml-qt3d-render-dithering.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.Effect</name>
+        <filename>qml-qt3d-render-effect.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.Entity</name>
+        <filename>qml-qt3d-core-entity.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.EntityLoader</name>
+        <filename>qml-qt3d-core-entityloader.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.EnvironmentLight</name>
+        <filename>qml-qt3d-render-environmentlight.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.ExtrudedTextGeometry</name>
+        <filename>qml-qt3d-extras-extrudedtextgeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.ExtrudedTextMesh</name>
+        <filename>qml-qt3d-extras-extrudedtextmesh.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.FilterKey</name>
+        <filename>qml-qt3d-render-filterkey.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.FirstPersonCameraController</name>
+        <filename>qml-qt3d-extras-firstpersoncameracontroller.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.ForwardRenderer</name>
+        <filename>qml-qt3d-extras-forwardrenderer.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Logic.FrameAction</name>
+        <filename>qml-qt3d-logic-frameaction.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>triggered</name>
+            <anchorfile>qml-qt3d-logic-frameaction.html</anchorfile>
+            <anchor>triggered-signal</anchor>
+            <arglist>(real dt)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.FrameGraphNode</name>
+        <filename>qml-qt3d-render-framegraphnode.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.FrontFace</name>
+        <filename>qml-qt3d-render-frontface.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.FrustumCulling</name>
+        <filename>qml-qt3d-render-frustumculling.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.Geometry</name>
+        <filename>qml-qt3d-core-geometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.GeometryRenderer</name>
+        <filename>qml-qt3d-render-geometryrenderer.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.GeometryView</name>
+        <filename>qml-qt3d-core-geometryview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.GoochMaterial</name>
+        <filename>qml-qt3d-extras-goochmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.GraphicsApiFilter</name>
+        <filename>qml-qt3d-render-graphicsapifilter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.InputChord</name>
+        <filename>qml-qt3d-input-inputchord.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.InputSequence</name>
+        <filename>qml-qt3d-input-inputsequence.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>buttonIntervalChanged</name>
+            <anchorfile>qml-qt3d-input-inputsequence.html</anchorfile>
+            <anchor>buttonIntervalChanged-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>timeoutChanged</name>
+            <anchorfile>qml-qt3d-input-inputsequence.html</anchorfile>
+            <anchor>timeoutChanged-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.InputSettings</name>
+        <filename>qml-qt3d-input-inputsettings.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.Joint</name>
+        <filename>qml-qt3d-core-joint.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.KeyEvent</name>
+        <filename>qml-qt3d-input-keyevent.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>matches</name>
+            <anchorfile>qml-qt3d-input-keyevent.html</anchorfile>
+            <anchor>matches-method</anchor>
+            <arglist>(StandardKey key)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.KeyboardDevice</name>
+        <filename>qml-qt3d-input-keyboarddevice.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.KeyboardHandler</name>
+        <filename>qml-qt3d-input-keyboardhandler.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>asteriskPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>asteriskPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>backPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>backPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>backtabPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>backtabPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>callPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>callPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>cancelPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>cancelPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>context1Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>context1Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>context2Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>context2Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>context3Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>context3Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>context4Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>context4Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>deletePressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>deletePressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit0Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit0Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit1Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit1Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit2Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit2Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit3Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit3Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit4Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit4Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit5Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit5Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit6Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit6Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit7Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit7Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit8Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit8Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>digit9Pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>digit9Pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>downPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>downPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>enterPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>enterPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>escapePressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>escapePressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>flipPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>flipPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>hangupPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>hangupPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>leftPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>leftPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>menuPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>menuPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>noPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>noPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>numberSignPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>numberSignPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>pressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>pressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>released</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>released-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>returnPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>returnPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>rightPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>rightPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>selectPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>selectPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>spacePressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>spacePressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>tabPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>tabPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>upPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>upPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>volumeDownPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>volumeDownPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>volumeUpPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>volumeUpPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>yesPressed</name>
+            <anchorfile>qml-qt3d-input-keyboardhandler.html</anchorfile>
+            <anchor>yesPressed-signal</anchor>
+            <arglist>(KeyEvent event)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.KeyframeAnimation</name>
+        <filename>qml-qt3d-animation-keyframeanimation.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.Layer</name>
+        <filename>qml-qt3d-render-layer.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.LayerFilter</name>
+        <filename>qml-qt3d-render-layerfilter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.LerpClipBlend</name>
+        <filename>qml-qt3d-animation-lerpclipblend.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.LevelOfDetail</name>
+        <filename>qml-qt3d-render-levelofdetail.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.LevelOfDetailLoader</name>
+        <filename>qml-qt3d-render-levelofdetailloader.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.LevelOfDetailSwitch</name>
+        <filename>qml-qt3d-render-levelofdetailswitch.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.Light</name>
+        <filename>qml-qt3d-render-light.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.LineWidth</name>
+        <filename>qml-qt3d-render-linewidth.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.LogicalDevice</name>
+        <filename>qml-qt3d-input-logicaldevice.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.Material</name>
+        <filename>qml-qt3d-render-material.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.MemoryBarrier</name>
+        <filename>qml-qt3d-render-memorybarrier.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.Mesh</name>
+        <filename>qml-qt3d-render-mesh.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.MetalRoughMaterial</name>
+        <filename>qml-qt3d-extras-metalroughmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.MorphTarget</name>
+        <filename>qml-qt3d-animation-morphtarget.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>MorphTarget</type>
+            <name>fromGeometry</name>
+            <anchorfile>qml-qt3d-animation-morphtarget.html</anchorfile>
+            <anchor>fromGeometry-method</anchor>
+            <arglist>(geometry, stringList)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Animation.MorphingAnimation</name>
+        <filename>qml-qt3d-animation-morphinganimation.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.MouseDevice</name>
+        <filename>qml-qt3d-input-mousedevice.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.MouseEvent</name>
+        <filename>qml-qt3d-input-mouseevent.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Input.MouseHandler</name>
+        <filename>qml-qt3d-input-mousehandler.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>clicked</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>clicked-signal</anchor>
+            <arglist>(MouseEvent mouse)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>doubleClicked</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>doubleClicked-signal</anchor>
+            <arglist>(MouseEvent mouse)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>entered</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>entered-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>exited</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>exited-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>positionChanged</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>positionChanged-signal</anchor>
+            <arglist>(MouseEvent mouse)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>pressAndHold</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>pressAndHold-signal</anchor>
+            <arglist>(MouseEvent mouse)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>pressed</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>pressed-signal</anchor>
+            <arglist>(MouseEvent mouse)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>released</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>released-signal</anchor>
+            <arglist>(MouseEvent mouse)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>wheel</name>
+            <anchorfile>qml-qt3d-input-mousehandler.html</anchorfile>
+            <anchor>wheel-signal</anchor>
+            <arglist>(MouseEvent mouse)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.MultiSampleAntiAliasing</name>
+        <filename>qml-qt3d-render-multisampleantialiasing.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.NoDepthMask</name>
+        <filename>qml-qt3d-render-nodepthmask.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.NoDraw</name>
+        <filename>qml-qt3d-render-nodraw.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.NoPicking</name>
+        <filename>qml-qt3d-render-nopicking.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.Node</name>
+        <filename>qml-qt3d-core-node.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Core.NodeInstantiator</name>
+        <filename>qml-qt3d-core-nodeinstantiator.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QtQml::QtObject</type>
+            <name>objectAt</name>
+            <anchorfile>qml-qt3d-core-nodeinstantiator.html</anchorfile>
+            <anchor>objectAt-method</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>objectAdded</name>
+            <anchorfile>qml-qt3d-core-nodeinstantiator.html</anchorfile>
+            <anchor>objectAdded-signal</anchor>
+            <arglist>(int index, QtObject object)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>objectRemoved</name>
+            <anchorfile>qml-qt3d-core-nodeinstantiator.html</anchorfile>
+            <anchor>objectRemoved-signal</anchor>
+            <arglist>(int index, QtObject object)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.NormalDiffuseMapAlphaMaterial</name>
+        <filename>qml-qt3d-extras-normaldiffusemapalphamaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.NormalDiffuseMapMaterial</name>
+        <filename>qml-qt3d-extras-normaldiffusemapmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.NormalDiffuseSpecularMapMaterial</name>
+        <filename>qml-qt3d-extras-normaldiffusespecularmapmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.ObjectPicker</name>
+        <filename>qml-qt3d-render-objectpicker.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>clicked</name>
+            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
+            <anchor>clicked-signal</anchor>
+            <arglist>(PickEvent pick)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>entered</name>
+            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
+            <anchor>entered-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>exited</name>
+            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
+            <anchor>exited-signal</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>moved</name>
+            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
+            <anchor>moved-signal</anchor>
+            <arglist>(PickEvent pick)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>pressed</name>
+            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
+            <anchor>pressed-signal</anchor>
+            <arglist>(PickEvent pick)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>released</name>
+            <anchorfile>qml-qt3d-render-objectpicker.html</anchorfile>
+            <anchor>released-signal</anchor>
+            <arglist>(PickEvent pick)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.OrbitCameraController</name>
+        <filename>qml-qt3d-extras-orbitcameracontroller.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.Parameter</name>
+        <filename>qml-qt3d-render-parameter.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.PerVertexColorMaterial</name>
+        <filename>qml-qt3d-extras-pervertexcolormaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.PhongAlphaMaterial</name>
+        <filename>qml-qt3d-extras-phongalphamaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.PhongMaterial</name>
+        <filename>qml-qt3d-extras-phongmaterial.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PickEvent</name>
+        <filename>qml-qt3d-render-pickevent.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PickLineEvent</name>
+        <filename>qml-qt3d-render-picklineevent.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PickPointEvent</name>
+        <filename>qml-qt3d-render-pickpointevent.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PickTriangleEvent</name>
+        <filename>qml-qt3d-render-picktriangleevent.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PickingProxy</name>
+        <filename>qml-qt3d-render-pickingproxy.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PickingSettings</name>
+        <filename>qml-qt3d-render-pickingsettings.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.PlaneGeometry</name>
+        <filename>qml-qt3d-extras-planegeometry.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.PlaneGeometryView</name>
+        <filename>qml-qt3d-extras-planegeometryview.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Extras.PlaneMesh</name>
+        <filename>qml-qt3d-extras-planemesh.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PointLight</name>
+        <filename>qml-qt3d-render-pointlight.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PointSize</name>
+        <filename>qml-qt3d-render-pointsize.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.PolygonOffset</name>
+        <filename>qml-qt3d-render-polygonoffset.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>Qt3D.Render.ProximityFilter</name>
+        <filename>qml-qt3d-render-proximityfilter.html</filename>
     </compound>
     <compound kind="class">
         <name>Qt3D.Core.QuaternionAnimation</name>
@@ -27043,6 +27043,17 @@
     <compound kind="class">
         <name>QtQuick.Scene2D.Scene2D</name>
         <filename>qml-qtquick-scene2d-scene2d.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QtQuick.Scene3D.Scene3D</name>
+        <filename>qml-qtquick-scene3d-scene3d.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setItemAreaAndDevicePixelRatio</name>
+            <anchorfile>qml-qtquick-scene3d-scene3d.html</anchorfile>
+            <anchor>setItemAreaAndDevicePixelRatio-method</anchor>
+            <arglist>(size area, real devicePixelRatio)</arglist>
+        </member>
     </compound>
     <compound kind="class">
         <name>Qt3D.Render.SceneLoader</name>

@@ -507,6 +507,13 @@
             <anchor>editorEvent</anchor>
             <arglist>(QEvent *event, QAbstractItemModel *model, const QStyleOptionViewItem &amp;option, const QModelIndex &amp;index)</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>handleEditorEvent</name>
+            <anchorfile>qabstractitemdelegate.html</anchorfile>
+            <anchor>handleEditorEvent</anchor>
+            <arglist>(QObject *editor, QEvent *event)</arglist>
+        </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
             <type>virtual bool</type>
             <name>helpEvent</name>
@@ -1450,6 +1457,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setUpdateThreshold</name>
+            <anchorfile>qabstractitemview.html</anchorfile>
+            <anchor>updateThreshold-prop</anchor>
+            <arglist>(int threshold)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setVerticalScrollMode</name>
             <anchorfile>qabstractitemview.html</anchorfile>
             <anchor>verticalScrollMode-prop</anchor>
@@ -1791,6 +1805,13 @@
             <anchor>sizeHintForRow</anchor>
             <arglist>(int row) const const</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>int</type>
+            <name>updateThreshold</name>
+            <anchorfile>qabstractitemview.html</anchorfile>
+            <anchor>updateThreshold-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
         <member kind="function" protection="protected" virtualness="pure" static="no">
             <type>virtual int</type>
             <name>verticalOffset</name>
@@ -1899,6 +1920,12 @@
             <name>textElideMode</name>
             <anchorfile>qabstractitemview.html</anchorfile>
             <anchor>textElideMode-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="int">
+            <name>updateThreshold</name>
+            <anchorfile>qabstractitemview.html</anchorfile>
+            <anchor>updateThreshold-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="ScrollMode">
@@ -2893,6 +2920,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>returnPressed</name>
+            <anchorfile>qabstractspinbox.html</anchorfile>
+            <anchor>returnPressed</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>selectAll</name>
             <anchorfile>qabstractspinbox.html</anchorfile>
             <anchor>selectAll</anchor>
@@ -3253,6 +3287,13 @@
             <name>QAccessibleWidget</name>
             <anchorfile>qaccessiblewidget.html</anchorfile>
             <anchor>QAccessibleWidget</anchor>
+            <arglist>(QWidget *w, QAccessible::Role role)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QAccessibleWidget</name>
+            <anchorfile>qaccessiblewidget.html</anchorfile>
+            <anchor>QAccessibleWidget-1</anchor>
             <arglist>(QWidget *w, QAccessible::Role role, const QString &amp;name)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
@@ -4900,7 +4941,7 @@
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>stateChanged</name>
-            <anchorfile>qcheckbox.html</anchorfile>
+            <anchorfile>qcheckbox-obsolete.html</anchorfile>
             <anchor>stateChanged</anchor>
             <arglist>(int state)</arglist>
         </member>
@@ -5529,6 +5570,23 @@
             <arglist></arglist>
         </member>
         <member kind="enumeration">
+            <name>LabelDrawingMode</name>
+            <anchorfile>qcombobox.html</anchorfile>
+            <anchor>LabelDrawingMode-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>UseStyle</name>
+            <anchorfile>qcombobox.html</anchorfile>
+            <anchor>LabelDrawingMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UseDelegate</name>
+            <anchorfile>qcombobox.html</anchorfile>
+            <anchor>LabelDrawingMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
             <name>SizeAdjustPolicy</name>
             <anchorfile>qcombobox.html</anchorfile>
             <anchor>SizeAdjustPolicy-enum</anchor>
@@ -5854,6 +5912,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setLabelDrawingMode</name>
+            <anchorfile>qcombobox.html</anchorfile>
+            <anchor>labelDrawingMode-prop</anchor>
+            <arglist>(QComboBox::LabelDrawingMode labelDrawing)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setLineEdit</name>
             <anchorfile>qcombobox.html</anchorfile>
             <anchor>setLineEdit</anchor>
@@ -5997,6 +6062,13 @@
             <name>insertPolicy</name>
             <anchorfile>qcombobox.html</anchorfile>
             <anchor>insertPolicy-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QComboBox::LabelDrawingMode</type>
+            <name>labelDrawingMode</name>
+            <anchorfile>qcombobox.html</anchorfile>
+            <anchor>labelDrawingMode-prop</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -6240,6 +6312,12 @@
             <name>insertPolicy</name>
             <anchorfile>qcombobox.html</anchorfile>
             <anchor>insertPolicy-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="LabelDrawingMode">
+            <name>labelDrawingMode</name>
+            <anchorfile>qcombobox.html</anchorfile>
+            <anchor>labelDrawingMode-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="int">
@@ -7530,7 +7608,7 @@
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>setTimeSpec</name>
-            <anchorfile>qdatetimeedit.html</anchorfile>
+            <anchorfile>qdatetimeedit-obsolete.html</anchorfile>
             <anchor>timeSpec-prop</anchor>
             <arglist>(Qt::TimeSpec spec)</arglist>
         </member>
@@ -7726,7 +7804,7 @@
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>Qt::TimeSpec</type>
             <name>timeSpec</name>
-            <anchorfile>qdatetimeedit.html</anchorfile>
+            <anchorfile>qdatetimeedit-obsolete.html</anchorfile>
             <anchor>timeSpec-prop</anchor>
             <arglist>() const const</arglist>
         </member>
@@ -7863,7 +7941,7 @@
         </member>
         <member kind="property" type="Qt::TimeSpec">
             <name>timeSpec</name>
-            <anchorfile>qdatetimeedit.html</anchorfile>
+            <anchorfile>qdatetimeedit-obsolete.html</anchorfile>
             <anchor>timeSpec-prop</anchor>
             <arglist></arglist>
         </member>
@@ -8809,6 +8887,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setDockLocation</name>
+            <anchorfile>qdockwidget.html</anchorfile>
+            <anchor>setDockLocation</anchor>
+            <arglist>(Qt::DockWidgetArea area)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setFeatures</name>
             <anchorfile>qdockwidget.html</anchorfile>
             <anchor>features-prop</anchor>
@@ -8885,6 +8970,13 @@
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt::DockWidgetArea</type>
+            <name>dockLocation</name>
+            <anchorfile>qdockwidget.html</anchorfile>
+            <anchor>dockLocation-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>Qt::DockWidgetAreas</type>
             <name>allowedAreas</name>
             <anchorfile>qdockwidget.html</anchorfile>
@@ -8922,6 +9014,12 @@
             <name>allowedAreas</name>
             <anchorfile>qdockwidget.html</anchorfile>
             <anchor>allowedAreas-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="Qt::DockWidgetArea">
+            <name>dockLocation</name>
+            <anchorfile>qdockwidget.html</anchorfile>
+            <anchor>dockLocation-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="DockWidgetFeatures">
@@ -20042,7 +20140,7 @@
             <type>void</type>
             <name>resize</name>
             <anchorfile>qgraphicswidget.html</anchorfile>
-            <anchor>resize-1</anchor>
+            <anchor>resize</anchor>
             <arglist>(qreal w, qreal h)</arglist>
         </member>
         <member kind="function" protection="protected" virtualness="virtual" static="no">
@@ -20551,7 +20649,7 @@
             <type>void</type>
             <name>addWidget</name>
             <anchorfile>qgridlayout.html</anchorfile>
-            <anchor>addWidget-2</anchor>
+            <anchor>addWidget-1</anchor>
             <arglist>(QWidget *widget, int fromRow, int fromColumn, int rowSpan, int columnSpan, Qt::Alignment alignment)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -22454,7 +22552,7 @@
             <name>eventFilter</name>
             <anchorfile>qitemdelegate.html</anchorfile>
             <anchor>eventFilter</anchor>
-            <arglist>(QObject *editor, QEvent *event) override</arglist>
+            <arglist>(QObject *object, QEvent *event) override</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -23773,6 +23871,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setHorizontalSizeConstraint</name>
+            <anchorfile>qlayout.html</anchorfile>
+            <anchor>horizontalSizeConstraint-prop</anchor>
+            <arglist>(QLayout::SizeConstraint constraint)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setMenuBar</name>
             <anchorfile>qlayout.html</anchorfile>
             <anchor>setMenuBar</anchor>
@@ -23783,7 +23888,14 @@
             <name>setSizeConstraint</name>
             <anchorfile>qlayout.html</anchorfile>
             <anchor>sizeConstraint-prop</anchor>
-            <arglist>(QLayout::SizeConstraint)</arglist>
+            <arglist>(QLayout::SizeConstraint constraint)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setSizeConstraints</name>
+            <anchorfile>qlayout.html</anchorfile>
+            <anchor>setSizeConstraints</anchor>
+            <arglist>(QLayout::SizeConstraint horizontal, QLayout::SizeConstraint vertical)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
             <type>virtual void</type>
@@ -23791,6 +23903,13 @@
             <anchorfile>qlayout.html</anchorfile>
             <anchor>spacing-prop</anchor>
             <arglist>(int)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setVerticalSizeConstraint</name>
+            <anchorfile>qlayout.html</anchorfile>
+            <anchor>verticalSizeConstraint-prop</anchor>
+            <arglist>(QLayout::SizeConstraint constraint)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -23808,9 +23927,23 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QLayout::SizeConstraint</type>
+            <name>horizontalSizeConstraint</name>
+            <anchorfile>qlayout.html</anchorfile>
+            <anchor>horizontalSizeConstraint-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QLayout::SizeConstraint</type>
             <name>sizeConstraint</name>
             <anchorfile>qlayout.html</anchorfile>
             <anchor>sizeConstraint-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QLayout::SizeConstraint</type>
+            <name>verticalSizeConstraint</name>
+            <anchorfile>qlayout.html</anchorfile>
+            <anchor>verticalSizeConstraint-prop</anchor>
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="pure" static="no">
@@ -23940,6 +24073,12 @@
             <arglist>(int *left, int *top, int *right, int *bottom) const const</arglist>
         </member>
         <member kind="property" type="SizeConstraint">
+            <name>horizontalSizeConstraint</name>
+            <anchorfile>qlayout.html</anchorfile>
+            <anchor>horizontalSizeConstraint-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="SizeConstraint">
             <name>sizeConstraint</name>
             <anchorfile>qlayout.html</anchorfile>
             <anchor>sizeConstraint-prop</anchor>
@@ -23949,6 +24088,12 @@
             <name>spacing</name>
             <anchorfile>qlayout.html</anchorfile>
             <anchor>spacing-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="SizeConstraint">
+            <name>verticalSizeConstraint</name>
+            <anchorfile>qlayout.html</anchorfile>
+            <anchor>verticalSizeConstraint-prop</anchor>
             <arglist></arglist>
         </member>
     </compound>
@@ -25826,6 +25971,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setSupportedDragActions</name>
+            <anchorfile>qlistwidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
+            <arglist>(Qt::DropActions actions)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>sortItems</name>
             <anchorfile>qlistwidget.html</anchorfile>
             <anchor>sortItems</anchor>
@@ -25929,6 +26081,13 @@
             <anchor>itemWidget</anchor>
             <arglist>(QListWidgetItem *item) const const</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt::DropActions</type>
+            <name>supportedDragActions</name>
+            <anchorfile>qlistwidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
         <member kind="function" protection="protected" virtualness="virtual" static="no">
             <type>virtual Qt::DropActions</type>
             <name>supportedDropActions</name>
@@ -25987,6 +26146,12 @@
             <name>sortingEnabled</name>
             <anchorfile>qlistwidget.html</anchorfile>
             <anchor>sortingEnabled-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="Qt::DropActions">
+            <name>supportedDragActions</name>
+            <anchorfile>qlistwidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
             <arglist></arglist>
         </member>
     </compound>
@@ -28794,7 +28959,7 @@
             <type>int</type>
             <name>critical</name>
             <anchorfile>qmessagebox-obsolete.html</anchorfile>
-            <anchor>critical-3</anchor>
+            <anchor>critical-2</anchor>
             <arglist>(QWidget *parent, const QString &amp;title, const QString &amp;text, const QString &amp;button0Text, const QString &amp;button1Text, const QString &amp;button2Text, int defaultButtonNumber, int escapeButtonNumber)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -28815,7 +28980,7 @@
             <type>int</type>
             <name>information</name>
             <anchorfile>qmessagebox-obsolete.html</anchorfile>
-            <anchor>information-3</anchor>
+            <anchor>information-2</anchor>
             <arglist>(QWidget *parent, const QString &amp;title, const QString &amp;text, const QString &amp;button0Text, const QString &amp;button1Text, const QString &amp;button2Text, int defaultButtonNumber, int escapeButtonNumber)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -28829,7 +28994,7 @@
             <type>int</type>
             <name>question</name>
             <anchorfile>qmessagebox-obsolete.html</anchorfile>
-            <anchor>question-3</anchor>
+            <anchor>question-2</anchor>
             <arglist>(QWidget *parent, const QString &amp;title, const QString &amp;text, const QString &amp;button0Text, const QString &amp;button1Text, const QString &amp;button2Text, int defaultButtonNumber, int escapeButtonNumber)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -28843,7 +29008,7 @@
             <type>int</type>
             <name>warning</name>
             <anchorfile>qmessagebox-obsolete.html</anchorfile>
-            <anchor>warning-3</anchor>
+            <anchor>warning-2</anchor>
             <arglist>(QWidget *parent, const QString &amp;title, const QString &amp;text, const QString &amp;button0Text, const QString &amp;button1Text, const QString &amp;button2Text, int defaultButtonNumber, int escapeButtonNumber)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -32266,6 +32431,13 @@
         <filename>qscrollbar.html</filename>
         <base>QAbstractSlider</base>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QMenu *</type>
+            <name>createStandardContextMenu</name>
+            <anchorfile>qscrollbar.html</anchorfile>
+            <anchor>createStandardContextMenu</anchor>
+            <arglist>(QPoint position)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QScrollBar</name>
             <anchorfile>qscrollbar.html</anchorfile>
@@ -33182,14 +33354,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qsizepolicy.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QSizePolicy &amp;policy)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qsizepolicy.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;stream, QSizePolicy &amp;policy)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -33882,7 +34054,7 @@
             <type></type>
             <name>QSplashScreen</name>
             <anchorfile>qsplashscreen.html</anchorfile>
-            <anchor>QSplashScreen-2</anchor>
+            <anchor>QSplashScreen-1</anchor>
             <arglist>(QScreen *screen, const QPixmap &amp;pixmap, Qt::WindowFlags f)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -34489,6 +34661,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>widgetAdded</name>
+            <anchorfile>qstackedlayout.html</anchorfile>
+            <anchor>widgetAdded</anchor>
+            <arglist>(int index)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>widgetRemoved</name>
             <anchorfile>qstackedlayout.html</anchorfile>
             <anchor>widgetRemoved</anchor>
@@ -34649,6 +34828,13 @@
             <anchorfile>qstackedwidget.html</anchorfile>
             <anchor>setCurrentWidget</anchor>
             <arglist>(QWidget *widget)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>widgetAdded</name>
+            <anchorfile>qstackedwidget.html</anchorfile>
+            <anchor>widgetAdded</anchor>
+            <arglist>(int index)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -39944,6 +40130,12 @@
             <anchor>TabFeature-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>MinimumSizeHint</name>
+            <anchorfile>qstyleoptiontab.html</anchorfile>
+            <anchor>TabFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="enumeration">
             <name>TabPosition</name>
             <anchorfile>qstyleoptiontab.html</anchorfile>
@@ -40499,6 +40691,18 @@
             <anchor>ViewItemFeature-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="enumvalue">
+            <name>IsDecoratedRootColumn</name>
+            <anchorfile>qstyleoptionviewitem.html</anchorfile>
+            <anchor>ViewItemFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>IsDecorationForRootColumn</name>
+            <anchorfile>qstyleoptionviewitem.html</anchorfile>
+            <anchor>ViewItemFeature-enum</anchor>
+            <arglist></arglist>
+        </member>
         <member kind="enumeration">
             <name>ViewItemPosition</name>
             <anchorfile>qstyleoptionviewitem.html</anchorfile>
@@ -40686,7 +40890,7 @@
             <name>eventFilter</name>
             <anchorfile>qstyleditemdelegate.html</anchorfile>
             <anchor>eventFilter</anchor>
-            <arglist>(QObject *editor, QEvent *event) override</arglist>
+            <arglist>(QObject *object, QEvent *event) override</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -43309,6 +43513,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setSupportedDragActions</name>
+            <anchorfile>qtablewidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
+            <arglist>(Qt::DropActions actions)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>setVerticalHeaderItem</name>
             <anchorfile>qtablewidget.html</anchorfile>
             <anchor>setVerticalHeaderItem</anchor>
@@ -43447,6 +43658,13 @@
             <anchor>cellWidget</anchor>
             <arglist>(int row, int column) const const</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt::DropActions</type>
+            <name>supportedDragActions</name>
+            <anchorfile>qtablewidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
         <member kind="function" protection="protected" virtualness="virtual" static="no">
             <type>virtual Qt::DropActions</type>
             <name>supportedDropActions</name>
@@ -43536,6 +43754,12 @@
             <anchor>rowCount-prop</anchor>
             <arglist></arglist>
         </member>
+        <member kind="property" type="Qt::DropActions">
+            <name>supportedDragActions</name>
+            <anchorfile>qtablewidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
+            <arglist></arglist>
+        </member>
     </compound>
     <compound kind="class">
         <name>QTableWidgetItem</name>
@@ -43561,14 +43785,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qtablewidgetitem.html</anchorfile>
-            <anchor>operator-lt-lt-2</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;out, const QTableWidgetItem &amp;item)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qtablewidgetitem.html</anchorfile>
-            <anchor>operator-gt-gt-2</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;in, QTableWidgetItem &amp;item)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -45373,24 +45597,6 @@
     <compound kind="class">
         <name>QTextEdit::ExtraSelection</name>
         <filename>qtextedit-extraselection.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QTileRules</name>
-        <filename>qtilerules.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QTileRules</name>
-            <anchorfile>qtilerules.html</anchorfile>
-            <anchor>QTileRules-1</anchor>
-            <arglist>(Qt::TileRule horizontalRule, Qt::TileRule verticalRule)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QTileRules</name>
-            <anchorfile>qtilerules.html</anchorfile>
-            <anchor>QTileRules</anchor>
-            <arglist>(Qt::TileRule rule)</arglist>
-        </member>
     </compound>
     <compound kind="class">
         <name>QTimeEdit</name>
@@ -47295,6 +47501,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
+            <name>setSupportedDragActions</name>
+            <anchorfile>qtreewidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
+            <arglist>(Qt::DropActions actions)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
             <name>sortItems</name>
             <anchorfile>qtreewidget.html</anchorfile>
             <anchor>sortItems</anchor>
@@ -47419,6 +47632,13 @@
             <anchor>itemWidget</anchor>
             <arglist>(QTreeWidgetItem *item, int column) const const</arglist>
         </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>Qt::DropActions</type>
+            <name>supportedDragActions</name>
+            <anchorfile>qtreewidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
         <member kind="function" protection="protected" virtualness="virtual" static="no">
             <type>virtual Qt::DropActions</type>
             <name>supportedDropActions</name>
@@ -47472,6 +47692,12 @@
             <name>columnCount</name>
             <anchorfile>qtreewidget.html</anchorfile>
             <anchor>columnCount-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="Qt::DropActions">
+            <name>supportedDragActions</name>
+            <anchorfile>qtreewidget.html</anchorfile>
+            <anchor>supportedDragActions-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="int">
@@ -47528,14 +47754,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qtreewidgetitem.html</anchorfile>
-            <anchor>operator-lt-lt-3</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;out, const QTreeWidgetItem &amp;item)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qtreewidgetitem.html</anchorfile>
-            <anchor>operator-gt-gt-3</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;in, QTreeWidgetItem &amp;item)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -48908,7 +49134,7 @@
             <type>void</type>
             <name>move</name>
             <anchorfile>qwidget.html</anchorfile>
-            <anchor>move-1</anchor>
+            <anchor>move</anchor>
             <arglist>(int x, int y)</arglist>
         </member>
         <member kind="function" protection="protected" virtualness="virtual" static="no">
@@ -49020,7 +49246,7 @@
             <type>void</type>
             <name>resize</name>
             <anchorfile>qwidget.html</anchorfile>
-            <anchor>resize-1</anchor>
+            <anchor>resize</anchor>
             <arglist>(int w, int h)</arglist>
         </member>
         <member kind="function" protection="protected" virtualness="virtual" static="no">
@@ -49057,6 +49283,13 @@
             <anchorfile>qwidget.html</anchorfile>
             <anchor>accessibleDescription-prop</anchor>
             <arglist>(const QString &amp;description)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setAccessibleIdentifier</name>
+            <anchorfile>qwidget.html</anchorfile>
+            <anchor>accessibleIdentifier-prop</anchor>
+            <arglist>(const QString &amp;identifier)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
@@ -49097,7 +49330,7 @@
             <type>void</type>
             <name>setBaseSize</name>
             <anchorfile>qwidget.html</anchorfile>
-            <anchor>setBaseSize-1</anchor>
+            <anchor>setBaseSize</anchor>
             <arglist>(int basew, int baseh)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -49230,7 +49463,7 @@
             <type>void</type>
             <name>setGeometry</name>
             <anchorfile>qwidget.html</anchorfile>
-            <anchor>setGeometry-1</anchor>
+            <anchor>setGeometry</anchor>
             <arglist>(int x, int y, int w, int h)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -49307,7 +49540,7 @@
             <type>void</type>
             <name>setMaximumSize</name>
             <anchorfile>qwidget.html</anchorfile>
-            <anchor>setMaximumSize-1</anchor>
+            <anchor>setMaximumSize</anchor>
             <arglist>(int maxw, int maxh)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -49335,7 +49568,7 @@
             <type>void</type>
             <name>setMinimumSize</name>
             <anchorfile>qwidget.html</anchorfile>
-            <anchor>setMinimumSize-1</anchor>
+            <anchor>setMinimumSize</anchor>
             <arglist>(int minw, int minh)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -49405,7 +49638,7 @@
             <type>void</type>
             <name>setSizeIncrement</name>
             <anchorfile>qwidget.html</anchorfile>
-            <anchor>setSizeIncrement-1</anchor>
+            <anchor>setSizeIncrement</anchor>
             <arglist>(int w, int h)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -49419,7 +49652,7 @@
             <type>void</type>
             <name>setSizePolicy</name>
             <anchorfile>qwidget.html</anchorfile>
-            <anchor>setSizePolicy-1</anchor>
+            <anchor>setSizePolicy</anchor>
             <arglist>(QSizePolicy::Policy horizontal, QSizePolicy::Policy vertical)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -50075,6 +50308,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QString</type>
+            <name>accessibleIdentifier</name>
+            <anchorfile>qwidget.html</anchorfile>
+            <anchor>accessibleIdentifier-prop</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QString</type>
             <name>accessibleName</name>
             <anchorfile>qwidget.html</anchorfile>
             <anchor>accessibleName-prop</anchor>
@@ -50607,6 +50847,12 @@
             <name>accessibleDescription</name>
             <anchorfile>qwidget.html</anchorfile>
             <anchor>accessibleDescription-prop</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="property" type="QString">
+            <name>accessibleIdentifier</name>
+            <anchorfile>qwidget.html</anchorfile>
+            <anchor>accessibleIdentifier-prop</anchor>
             <arglist></arglist>
         </member>
         <member kind="property" type="QString">
@@ -52011,6 +52257,24 @@
             <anchorfile>qwizardpage.html</anchorfile>
             <anchor>title-prop</anchor>
             <arglist></arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QTileRules</name>
+        <filename>qtilerules.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QTileRules</name>
+            <anchorfile>qtilerules.html</anchorfile>
+            <anchor>QTileRules-1</anchor>
+            <arglist>(Qt::TileRule horizontalRule, Qt::TileRule verticalRule)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QTileRules</name>
+            <anchorfile>qtilerules.html</anchorfile>
+            <anchor>QTileRules</anchor>
+            <arglist>(Qt::TileRule rule)</arglist>
         </member>
     </compound>
 </tagfile>

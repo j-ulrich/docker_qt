@@ -81,7 +81,7 @@
             <type>QDBusMessage</type>
             <name>call</name>
             <anchorfile>qdbusabstractinterface.html</anchorfile>
-            <anchor>call-3</anchor>
+            <anchor>call-1</anchor>
             <arglist>(QDBus::CallMode mode, const QString &amp;method, Args &amp;&amp;... args)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1189,6 +1189,13 @@
             <arglist>() const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDBusReply&lt;QVariantMap&gt;</type>
+            <name>serviceCredentials</name>
+            <anchorfile>qdbusconnectioninterface.html</anchorfile>
+            <anchor>serviceCredentials</anchor>
+            <arglist>(const QString &amp;serviceName) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDBusReply&lt;bool&gt;</type>
             <name>isServiceRegistered</name>
             <anchorfile>qdbusconnectioninterface.html</anchorfile>
@@ -1914,6 +1921,13 @@
             <name>QDBusPendingCall</name>
             <anchorfile>qdbuspendingcall.html</anchorfile>
             <anchor>QDBusPendingCall</anchor>
+            <arglist>(QDBusPendingCall &amp;&amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QDBusPendingCall</name>
+            <anchorfile>qdbuspendingcall.html</anchorfile>
+            <anchor>QDBusPendingCall-1</anchor>
             <arglist>(const QDBusPendingCall &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1999,20 +2013,27 @@
             <name>QDBusPendingReply</name>
             <anchorfile>qdbuspendingreply.html</anchorfile>
             <anchor>QDBusPendingReply-1</anchor>
-            <arglist>(const QDBusMessage &amp;message)</arglist>
+            <arglist>(QDBusPendingReply&lt;Types...&gt; &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QDBusPendingReply</name>
             <anchorfile>qdbuspendingreply.html</anchorfile>
             <anchor>QDBusPendingReply-2</anchor>
-            <arglist>(const QDBusPendingCall &amp;call)</arglist>
+            <arglist>(const QDBusMessage &amp;message)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QDBusPendingReply</name>
             <anchorfile>qdbuspendingreply.html</anchorfile>
             <anchor>QDBusPendingReply-3</anchor>
+            <arglist>(const QDBusPendingCall &amp;call)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QDBusPendingReply</name>
+            <anchorfile>qdbuspendingreply.html</anchorfile>
+            <anchor>QDBusPendingReply-4</anchor>
             <arglist>(const QDBusPendingReply&lt;Types...&gt; &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -2020,20 +2041,27 @@
             <name>operator=</name>
             <anchorfile>qdbuspendingreply.html</anchorfile>
             <anchor>operator-eq</anchor>
-            <arglist>(const QDBusMessage &amp;message)</arglist>
+            <arglist>(QDBusPendingReply&lt;Types...&gt; &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDBusPendingReply&lt;Types...&gt; &amp;</type>
             <name>operator=</name>
             <anchorfile>qdbuspendingreply.html</anchorfile>
             <anchor>operator-eq-1</anchor>
-            <arglist>(const QDBusPendingCall &amp;call)</arglist>
+            <arglist>(const QDBusMessage &amp;message)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDBusPendingReply&lt;Types...&gt; &amp;</type>
             <name>operator=</name>
             <anchorfile>qdbuspendingreply.html</anchorfile>
             <anchor>operator-eq-2</anchor>
+            <arglist>(const QDBusPendingCall &amp;call)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QDBusPendingReply&lt;Types...&gt; &amp;</type>
+            <name>operator=</name>
+            <anchorfile>qdbuspendingreply.html</anchorfile>
+            <anchor>operator-eq-3</anchor>
             <arglist>(const QDBusPendingReply&lt;Types...&gt; &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -2139,13 +2167,6 @@
             <arglist>(const QDBusPendingReply&lt;T&gt; &amp;reply)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QDBusReply</name>
-            <anchorfile>qdbusreply.html</anchorfile>
-            <anchor>QDBusReply-4</anchor>
-            <arglist>(const QDBusReply&lt;T&gt; &amp;other)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDBusReply&lt;T&gt; &amp;</type>
             <name>operator=</name>
             <anchorfile>qdbusreply.html</anchorfile>
@@ -2165,20 +2186,6 @@
             <anchorfile>qdbusreply.html</anchorfile>
             <anchor>operator-eq-2</anchor>
             <arglist>(const QDBusPendingCall &amp;pcall)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QDBusReply&lt;T&gt; &amp;</type>
-            <name>operator=</name>
-            <anchorfile>qdbusreply.html</anchorfile>
-            <anchor>operator-eq-3</anchor>
-            <arglist>(const QDBusReply&lt;T&gt; &amp;other)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>const QDBusError &amp;</type>
-            <name>error</name>
-            <anchorfile>qdbusreply.html</anchorfile>
-            <anchor>error-1</anchor>
-            <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDBusReply&lt;T&gt;::Type</type>

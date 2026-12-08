@@ -1,133 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
-    <compound kind="class">
-        <name>QAbstractItemModelTester</name>
-        <filename>qabstractitemmodeltester.html</filename>
-        <base>QObject</base>
-        <member kind="enumeration">
-            <name>FailureReportingMode</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>FailureReportingMode-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>QtTest</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>FailureReportingMode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Warning</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>FailureReportingMode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Fatal</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>FailureReportingMode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QAbstractItemModelTester</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>QAbstractItemModelTester-1</anchor>
-            <arglist>(QAbstractItemModel *model, QAbstractItemModelTester::FailureReportingMode mode, QObject *parent)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QAbstractItemModelTester</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>QAbstractItemModelTester</anchor>
-            <arglist>(QAbstractItemModel *model, QObject *parent)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>void</type>
-            <name>setUseFetchMore</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>setUseFetchMore</anchor>
-            <arglist>(bool value)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QAbstractItemModel *</type>
-            <name>model</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>model</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QAbstractItemModelTester::FailureReportingMode</type>
-            <name>failureReportingMode</name>
-            <anchorfile>qabstractitemmodeltester.html</anchorfile>
-            <anchor>failureReportingMode</anchor>
-            <arglist>() const const</arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QSignalSpy</name>
-        <filename>qsignalspy.html</filename>
-        <base>QList</base>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QSignalSpy</name>
-            <anchorfile>qsignalspy.html</anchorfile>
-            <anchor>QSignalSpy-1</anchor>
-            <arglist>(const QObject *obj, QMetaMethod signal)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QSignalSpy</name>
-            <anchorfile>qsignalspy.html</anchorfile>
-            <anchor>QSignalSpy</anchor>
-            <arglist>(const QObject *object, PointerToMemberFunction signal)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>QSignalSpy</name>
-            <anchorfile>qsignalspy.html</anchorfile>
-            <anchor>QSignalSpy-2</anchor>
-            <arglist>(const QObject *object, const char *signal)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>wait</name>
-            <anchorfile>qsignalspy.html</anchorfile>
-            <anchor>wait</anchor>
-            <arglist>(int timeout)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>wait</name>
-            <anchorfile>qsignalspy.html</anchorfile>
-            <anchor>wait-1</anchor>
-            <arglist>(std::chrono::milliseconds timeout)</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>~QSignalSpy</name>
-            <anchorfile>qsignalspy.html</anchorfile>
-            <anchor>dtor.QSignalSpy</anchor>
-            <arglist>()</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>QByteArray</type>
-            <name>signal</name>
-            <anchorfile>qsignalspy.html</anchorfile>
-            <anchor>signal</anchor>
-            <arglist>() const const</arglist>
-        </member>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type>bool</type>
-            <name>isValid</name>
-            <anchorfile>qsignalspy.html</anchorfile>
-            <anchor>isValid</anchor>
-            <arglist>() const const</arglist>
-        </member>
-    </compound>
     <compound kind="namespace">
         <name>QTest</name>
         <filename>qtest.html</filename>
         <class>QTest::QTouchEventSequence</class>
+        <class>QTest::QTouchEventWidgetSequence</class>
         <class>QTest::ThrowOnFailDisabler</class>
         <class>QTest::ThrowOnFailEnabler</class>
         <class>QTest::ThrowOnSkipDisabler</class>
@@ -427,6 +304,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
+            <name>QCOMPARE_3WAY</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>QCOMPARE_3WAY</anchor>
+            <arglist>(lhs, rhs, order)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
             <name>QCOMPARE_EQ</name>
             <anchorfile>qtest.html</anchorfile>
             <anchor>QCOMPARE_EQ</anchor>
@@ -550,6 +434,20 @@
             <anchorfile>qtest.html</anchorfile>
             <anchor>QTEST_MAIN</anchor>
             <arglist>(TestClass)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QTEST_THROW_ON_FAIL</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>QTEST_THROW_ON_FAIL</anchor>
+            <arglist>QTEST_THROW_ON_FAIL</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QTEST_THROW_ON_SKIP</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>QTEST_THROW_ON_SKIP</anchor>
+            <arglist>QTEST_THROW_ON_SKIP</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
@@ -779,29 +677,92 @@
             <type>bool</type>
             <name>qWaitForWindowActive</name>
             <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowActive-2</anchor>
+            <arglist>(QWidget *widget)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowActive</name>
+            <anchorfile>qtest.html</anchorfile>
             <anchor>qWaitForWindowActive</anchor>
+            <arglist>(QWidget *widget, QDeadlineTimer timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowActive</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowActive-4</anchor>
             <arglist>(QWidget *widget, int timeout)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>qWaitForWindowActive</name>
             <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowActive-3</anchor>
+            <arglist>(QWindow *window)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowActive</name>
+            <anchorfile>qtest.html</anchorfile>
             <anchor>qWaitForWindowActive-1</anchor>
+            <arglist>(QWindow *window, QDeadlineTimer timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowActive</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowActive-5</anchor>
             <arglist>(QWindow *window, int timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowExposed</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowExposed-2</anchor>
+            <arglist>(QWidget *widget)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>qWaitForWindowExposed</name>
             <anchorfile>qtest.html</anchorfile>
             <anchor>qWaitForWindowExposed</anchor>
+            <arglist>(QWidget *widget, QDeadlineTimer timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowExposed</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowExposed-4</anchor>
             <arglist>(QWidget *widget, int timeout)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>qWaitForWindowExposed</name>
             <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowExposed-3</anchor>
+            <arglist>(QWindow *window)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowExposed</name>
+            <anchorfile>qtest.html</anchorfile>
             <anchor>qWaitForWindowExposed-1</anchor>
+            <arglist>(QWindow *window, QDeadlineTimer timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowExposed</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowExposed-5</anchor>
             <arglist>(QWindow *window, int timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowFocused</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowFocused-2</anchor>
+            <arglist>(QWidget *widget)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
@@ -809,6 +770,13 @@
             <anchorfile>qtest.html</anchorfile>
             <anchor>qWaitForWindowFocused</anchor>
             <arglist>(QWidget *widget, QDeadlineTimer timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>qWaitForWindowFocused</name>
+            <anchorfile>qtest.html</anchorfile>
+            <anchor>qWaitForWindowFocused-3</anchor>
+            <arglist>(QWindow *window)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
@@ -835,175 +803,175 @@
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-12</anchor>
+            <anchor>toString-2</anchor>
             <arglist>(QSizePolicy::ControlType ct)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-13</anchor>
+            <anchor>toString-3</anchor>
             <arglist>(QSizePolicy::ControlTypes cts)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-14</anchor>
+            <anchor>toString-4</anchor>
             <arglist>(QSizePolicy::Policy p)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-15</anchor>
+            <anchor>toString-5</anchor>
             <arglist>(const QByteArray &amp;ba)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-16</anchor>
+            <anchor>toString-6</anchor>
             <arglist>(const QCborError &amp;c)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-17</anchor>
+            <anchor>toString-7</anchor>
             <arglist>(const QChar &amp;character)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-18</anchor>
+            <anchor>toString-8</anchor>
             <arglist>(const QDate &amp;date)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-19</anchor>
+            <anchor>toString-9</anchor>
             <arglist>(const QDateTime &amp;dateTime)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-20</anchor>
+            <anchor>toString-10</anchor>
             <arglist>(const QKeySequence &amp;ks)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-21</anchor>
+            <anchor>toString-11</anchor>
             <arglist>(const QLatin1StringView &amp;string)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-22</anchor>
+            <anchor>toString-12</anchor>
             <arglist>(const QPoint &amp;point)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-23</anchor>
+            <anchor>toString-13</anchor>
             <arglist>(const QPointF &amp;point)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-24</anchor>
+            <anchor>toString-14</anchor>
             <arglist>(const QRect &amp;rectangle)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-25</anchor>
+            <anchor>toString-15</anchor>
             <arglist>(const QRectF &amp;rectangle)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-26</anchor>
+            <anchor>toString-16</anchor>
             <arglist>(const QSize &amp;size)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-27</anchor>
+            <anchor>toString-17</anchor>
             <arglist>(const QSizeF &amp;size)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-28</anchor>
+            <anchor>toString-18</anchor>
             <arglist>(const QString &amp;string)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-29</anchor>
+            <anchor>toString-19</anchor>
             <arglist>(const QStringView &amp;string)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-30</anchor>
+            <anchor>toString-20</anchor>
             <arglist>(const QTime &amp;time)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-31</anchor>
+            <anchor>toString-21</anchor>
             <arglist>(const QUrl &amp;url)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-32</anchor>
+            <anchor>toString-22</anchor>
             <arglist>(const QUuid &amp;uuid)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-33</anchor>
+            <anchor>toString-23</anchor>
             <arglist>(const QVariant &amp;variant)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-34</anchor>
+            <anchor>toString-24</anchor>
             <arglist>(const QVector2D &amp;v)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-35</anchor>
+            <anchor>toString-25</anchor>
             <arglist>(const QVector3D &amp;v)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-36</anchor>
+            <anchor>toString-26</anchor>
             <arglist>(const QVector4D &amp;v)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1017,21 +985,21 @@
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-37</anchor>
+            <anchor>toString-27</anchor>
             <arglist>(const std::pair&lt;T1, T2&gt; &amp;pair)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-38</anchor>
+            <anchor>toString-28</anchor>
             <arglist>(const std::tuple&lt;Types...&gt; &amp;tuple)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>char *</type>
             <name>toString</name>
             <anchorfile>qtest.html</anchorfile>
-            <anchor>toString-39</anchor>
+            <anchor>toString-29</anchor>
             <arglist>(std::nullptr_t)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1439,6 +1407,32 @@
         </member>
     </compound>
     <compound kind="class">
+        <name>QTest::QTouchEventWidgetSequence</name>
+        <filename>qtest-qtoucheventwidgetsequence.html</filename>
+        <base>QTouchEventSequence</base>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QTest::QTouchEventWidgetSequence &amp;</type>
+            <name>move</name>
+            <anchorfile>qtest-qtoucheventwidgetsequence.html</anchorfile>
+            <anchor>move</anchor>
+            <arglist>(int touchId, const QPoint &amp;pt, QWidget *widget)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QTest::QTouchEventWidgetSequence &amp;</type>
+            <name>press</name>
+            <anchorfile>qtest-qtoucheventwidgetsequence.html</anchorfile>
+            <anchor>press</anchor>
+            <arglist>(int touchId, const QPoint &amp;pt, QWidget *widget)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QTest::QTouchEventWidgetSequence &amp;</type>
+            <name>release</name>
+            <anchorfile>qtest-qtoucheventwidgetsequence.html</anchorfile>
+            <anchor>release</anchor>
+            <arglist>(int touchId, const QPoint &amp;pt, QWidget *widget)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
         <name>QTest::ThrowOnFailDisabler</name>
         <filename>qtest-throwonfaildisabler.html</filename>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1508,6 +1502,130 @@
             <anchorfile>qtest-throwonskipenabler.html</anchorfile>
             <anchor>dtor.ThrowOnSkipEnabler</anchor>
             <arglist>()</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QAbstractItemModelTester</name>
+        <filename>qabstractitemmodeltester.html</filename>
+        <base>QObject</base>
+        <member kind="enumeration">
+            <name>FailureReportingMode</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>FailureReportingMode-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>QtTest</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>FailureReportingMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Warning</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>FailureReportingMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Fatal</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>FailureReportingMode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QAbstractItemModelTester</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>QAbstractItemModelTester-1</anchor>
+            <arglist>(QAbstractItemModel *model, QAbstractItemModelTester::FailureReportingMode mode, QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QAbstractItemModelTester</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>QAbstractItemModelTester</anchor>
+            <arglist>(QAbstractItemModel *model, QObject *parent)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>setUseFetchMore</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>setUseFetchMore</anchor>
+            <arglist>(bool value)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QAbstractItemModel *</type>
+            <name>model</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>model</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QAbstractItemModelTester::FailureReportingMode</type>
+            <name>failureReportingMode</name>
+            <anchorfile>qabstractitemmodeltester.html</anchorfile>
+            <anchor>failureReportingMode</anchor>
+            <arglist>() const const</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QSignalSpy</name>
+        <filename>qsignalspy.html</filename>
+        <base>QList</base>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QSignalSpy</name>
+            <anchorfile>qsignalspy.html</anchorfile>
+            <anchor>QSignalSpy-1</anchor>
+            <arglist>(const QObject *obj, QMetaMethod signal)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QSignalSpy</name>
+            <anchorfile>qsignalspy.html</anchorfile>
+            <anchor>QSignalSpy</anchor>
+            <arglist>(const QObject *object, PointerToMemberFunction signal)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QSignalSpy</name>
+            <anchorfile>qsignalspy.html</anchorfile>
+            <anchor>QSignalSpy-2</anchor>
+            <arglist>(const QObject *object, const char *signal)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>wait</name>
+            <anchorfile>qsignalspy.html</anchorfile>
+            <anchor>wait</anchor>
+            <arglist>(int timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>wait</name>
+            <anchorfile>qsignalspy.html</anchorfile>
+            <anchor>wait-1</anchor>
+            <arglist>(std::chrono::milliseconds timeout)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>~QSignalSpy</name>
+            <anchorfile>qsignalspy.html</anchorfile>
+            <anchor>dtor.QSignalSpy</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QByteArray</type>
+            <name>signal</name>
+            <anchorfile>qsignalspy.html</anchorfile>
+            <anchor>signal</anchor>
+            <arglist>() const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>isValid</name>
+            <anchorfile>qsignalspy.html</anchorfile>
+            <anchor>isValid</anchor>
+            <arglist>() const const</arglist>
         </member>
     </compound>
     <compound kind="class">
