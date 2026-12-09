@@ -1,11 +1,11 @@
-# Dockerfile: Ubuntu Plucky, Qt 6.8
+# Dockerfile: Ubuntu Resolute, Qt 6.10
 
 Docker image for building and testing of Qt 6 applications.
 
 Image configuration:
-- Ubuntu Plucky (25.04)
-- Python 3.13.3
-- Qt 6.8.3
+- Ubuntu Resolute (26.04)
+- Python 3.14.3
+- Qt 6.10.2
 	- qmake6
 	- qt6-base-dev
 	- qt6-base-dev-tools
@@ -15,17 +15,17 @@ Image configuration:
 	- qt6-image-formats-plugins
 	- qt6-l10n-tools
 	- qt6-translations-l10n
-- GCC/G++ 14.2.0
-- CMake 3.31.6
-- Conan 2.18.1
-- Qbs 2.5.1 (default profile: qt-6-8-3-bin)
-- Doxygen 1.9.8
+- GCC/G++ 15.2.0
+- CMake 4.2.3
+- Conan 2.35.0
+- Qbs 3.1.2 (default profile: qt-6-10-2-bin)
+- Doxygen 1.15.0
 - gcovr 7.2
-- lcov 2.3
-- coverxygen 1.8.1
-- Tags files for Qt 6.8 (to link in Doxygen documentation)
-- OpenJDK 17 JRE
-- SonarQube Scanner 7.1.0.4889 (located at `/opt/sonar-scanner`)
+- lcov 2.4
+- coverxygen 1.8.2
+- Tags files for Qt 6.10 (to link in Doxygen documentation)
+- OpenJDK 21 JRE
+- SonarQube Scanner 8.5.0.16571 (located at `/opt/sonar-scanner`)
 
 
 ### Other Versions ###
