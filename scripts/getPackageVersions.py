@@ -7,15 +7,15 @@ from typing import List
 installedPackagesList: List[str] = subprocess.run(['apt', 'list', '--installed'], capture_output=True, check=True, encoding='utf-8').stdout.split('\n')[ : -1]
 
 interestedPackages = {
+	'python3': 'Python',
+	'qt6-base-dev': 'Qt',
+	'g++': 'GCC/G++',
 	'cmake': 'CMake',
+	'qbs': 'Qbs',
+	'doxygen': 'Doxygen',
 	'gcovr': 'gcovr',
 	'lcov': 'lcov',
-	'g++': 'GCC/G++',
-	'doxygen': 'Doxygen',
-	'qt6-base-dev': 'Qt',
-	'python3': 'Python',
-	'qbs': 'Qbs',
-	'openjdk21-jre-headless': 'OpenJDK JRE',
+	'openjdk-21-jre-headless': 'OpenJDK JRE',
 }
 
 skipPreamble = True
